@@ -1,0 +1,159 @@
+{
+  "actualizado": "2026-12-07T17:45:00-05:00",
+  "eventos": [
+    {
+      "id": "teatro-jorge-eliecer-gaitan-2026-12-09-gaitan-al-aire-60",
+      "bar_id": "teatro-jorge-eliecer-gaitan",
+      "fecha": "2026-12-09",
+      "hora": "18:00",
+      "titulo": "Gaitán al Aire Vol. 60",
+      "artista": "Coroncoro Ensamble Vocal y Discos Guacharaca",
+      "genero": "cumbia",
+      "precio": "Entrada libre",
+      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-11/navidad-con-musica-y-baile-en-el-teatro-jorge-eliecer-gaitan"
+    },
+    {
+      "id": "galeria-cafe-libro-parque-93-2026-12-10-nick-salas",
+      "bar_id": "galeria-cafe-libro-parque-93",
+      "fecha": "2026-12-10",
+      "hora": "22:30",
+      "titulo": "Nick Salas Orquesta en vivo",
+      "artista": "Nick Salas Orquesta",
+      "genero": "salsa",
+      "precio": "$20.000",
+      "fuente": "https://www.salsavida.com/event/colombia/bogota/nick-salas-orquesta-at-galeria-cafe-libro-parque-93/"
+    },
+    {
+      "id": "la-terraza-salsera-2026-12-11-viernes-de-acetato",
+      "bar_id": "la-terraza-salsera",
+      "fecha": "2026-12-11",
+      "hora": "19:00",
+      "titulo": "Viernes de Acetato",
+      "artista": null,
+      "genero": "salsa",
+      "precio": "Entrada libre",
+      "fuente": "https://www.salsavida.com/event/colombia/bogota/viernes-de-acetato-at-la-terraza-salsera/"
+    },
+    {
+      "id": "bogota-dance-club-2026-12-12-tardeo-solos-y-solas",
+      "bar_id": "bogota-dance-club",
+      "fecha": "2026-12-12",
+      "hora": "16:00",
+      "titulo": "Tardeo Latino Solos y Solas",
+      "artista": null,
+      "genero": "salsa",
+      "precio": "$20.000",
+      "fuente": "https://www.salsavida.com/event/colombia/bogota/tardeo-latino-solos-y-solas-at-bogota-dance-club/"
+    },
+    {
+      "id": "la-terraza-salsera-2026-12-12-tornamesa-abierta",
+      "bar_id": "la-terraza-salsera",
+      "fecha": "2026-12-12",
+      "hora": "20:00",
+      "titulo": "Tornamesa abierta pa'l bailador",
+      "artista": "Orquesta invitada y DJ",
+      "genero": "salsa",
+      "precio": null,
+      "fuente": "https://www.salsavida.com/event/colombia/bogota/tornamesa-abierta-pal-bailador-at-la-terraza-salsera/"
+    },
+    {
+      "id": "galeria-cafe-libro-parque-93-2026-12-12-nick-salas",
+      "bar_id": "galeria-cafe-libro-parque-93",
+      "fecha": "2026-12-12",
+      "hora": "22:30",
+      "titulo": "Nick Salas Orquesta en vivo",
+      "artista": "Nick Salas Orquesta",
+      "genero": "salsa",
+      "precio": "$25.000 + consumo mínimo $70.000",
+      "fuente": "https://www.salsavida.com/event/colombia/bogota/nick-salas-orquesta-at-galeria-cafe-libro-parque-93/"
+    },
+    {
+      "id": "bogota-dance-club-2026-12-13-domingo-superbailable",
+      "bar_id": "bogota-dance-club",
+      "fecha": "2026-12-13",
+      "hora": "15:00",
+      "titulo": "Domingo Superbailable",
+      "artista": null,
+      "genero": "salsa",
+      "precio": "$20.000 (incluye una bebida)",
+      "fuente": "https://www.salsavida.com/event/colombia/bogota/domingo-superbailable-at-bogota-dance-club/"
+    },
+    {
+      "id": "galeria-cafe-libro-parque-93-2026-12-17-clan-del-solar",
+      "bar_id": "galeria-cafe-libro-parque-93",
+      "fecha": "2026-12-17",
+      "hora": "22:30",
+      "titulo": "El Clan del Solar en vivo",
+      "artista": "El Clan del Solar",
+      "genero": "salsa",
+      "precio": "$25.000",
+      "fuente": "https://www.salsavida.com/event/colombia/bogota/el-clan-del-solar-at-galeria-cafe-libro-parque-93/"
+    },
+    {
+      "id": "la-terraza-salsera-2026-12-18-viernes-de-acetato",
+      "bar_id": "la-terraza-salsera",
+      "fecha": "2026-12-18",
+      "hora": "19:00",
+      "titulo": "Viernes de Acetato",
+      "artista": null,
+      "genero": "salsa",
+      "precio": "Entrada libre",
+      "fuente": "https://www.salsavida.com/event/colombia/bogota/viernes-de-acetato-at-la-terraza-salsera/"
+    },
+    {
+      "id": "bogota-dance-club-2026-12-19-tardeo-solos-y-solas",
+      "bar_id": "bogota-dance-club",
+      "fecha": "2026-12-19",
+      "hora": "16:00",
+      "titulo": "Tardeo Latino Solos y Solas",
+      "artista": null,
+      "genero": "salsa",
+      "precio": "$20.000",
+      "fuente": "https://www.salsavida.com/event/colombia/bogota/tardeo-latino-solos-y-solas-at-bogota-dance-club/"
+    },
+    {
+      "id": "la-terraza-salsera-2026-12-19-tornamesa-abierta",
+      "bar_id": "la-terraza-salsera",
+      "fecha": "2026-12-19",
+      "hora": "20:00",
+      "titulo": "Tornamesa abierta pa'l bailador",
+      "artista": "Orquesta invitada y DJ",
+      "genero": "salsa",
+      "precio": null,
+      "fuente": "https://www.salsavida.com/event/colombia/bogota/tornamesa-abierta-pal-bailador-at-la-terraza-salsera/"
+    },
+    {
+      "id": "galeria-cafe-libro-parque-93-2026-12-19-los-melodicos",
+      "bar_id": "galeria-cafe-libro-parque-93",
+      "fecha": "2026-12-19",
+      "hora": "23:30",
+      "titulo": "Los Melódicos en concierto",
+      "artista": "Los Melódicos",
+      "genero": "salsa",
+      "precio": "$150.000 + $9.000 de servicio (consumo mínimo $70.000)",
+      "fuente": "https://www.salsavida.com/event/colombia/bogota/los-melodicos-at-galeria-cafe-libro-parque-93/"
+    },
+    {
+      "id": "bogota-dance-club-2026-12-20-domingo-superbailable",
+      "bar_id": "bogota-dance-club",
+      "fecha": "2026-12-20",
+      "hora": "15:00",
+      "titulo": "Domingo Superbailable",
+      "artista": null,
+      "genero": "salsa",
+      "precio": "$20.000 (incluye una bebida)",
+      "fuente": "https://www.salsavida.com/event/colombia/bogota/domingo-superbailable-at-bogota-dance-club/"
+    },
+    {
+      "id": "galeria-cafe-libro-parque-93-2026-12-24-fiesta-navidena",
+      "bar_id": "galeria-cafe-libro-parque-93",
+      "fecha": "2026-12-24",
+      "hora": "22:30",
+      "titulo": "Fiesta Navideña",
+      "artista": "Punto Baré Orquesta",
+      "genero": "salsa",
+      "precio": "$43.000 solo baile | $260.000 con cena",
+      "fuente": "https://www.salsavida.com/?p=111813"
+    }
+  ]
+}

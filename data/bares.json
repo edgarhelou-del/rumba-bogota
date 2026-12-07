@@ -1,0 +1,588 @@
+[
+  {
+    "id": "bogota-dance-club",
+    "nombre": "Bogotá Dance Club",
+    "generos": [
+      "salsa"
+    ],
+    "descripcion": "Salón de baile en Teusaquillo con tardeos sociales de salsa y ritmos tropicales. Muy recomendado para quien va solo o quiere practicar sin pareja fija.",
+    "barrio": "Teusaquillo",
+    "zona": "Teusaquillo",
+    "direccion": "Cl 25F # 36-15, piso 2",
+    "horario": "Sáb 4–9 p. m.; Dom 3–10 p. m.",
+    "programacion_fija": [
+      {
+        "dia": "sábado",
+        "descripcion": "Tardeo Latino Solos y Solas"
+      },
+      {
+        "dia": "domingo",
+        "descripcion": "Domingo Superbailable con música en vivo y DJ"
+      }
+    ],
+    "cover": "$20.000 (domingo incluye una bebida)",
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Bogota+Dance+Club+Cl+25F+36-15+Bogota",
+    "fuentes": [
+      "https://www.salsavida.com/event/colombia/bogota/domingo-superbailable-at-bogota-dance-club/",
+      "https://www.salsavida.com/event/colombia/bogota/tardeo-latino-solos-y-solas-at-bogota-dance-club/"
+    ],
+    "verificado": "2026-12-07"
+  },
+  {
+    "id": "la-pilona-10",
+    "nombre": "Centro Cultural Compartir La Pilona 10",
+    "generos": [
+      "currulao",
+      "andina",
+      "caribe",
+      "salsa"
+    ],
+    "descripcion": "Centro cultural de Idartes en Ciudad Bolívar con conciertos gratuitos de músicas colombianas: marimba del Pacífico, carranga, aires del Caribe y salsa. Ambiente familiar y de barrio.",
+    "barrio": null,
+    "zona": "Sur",
+    "direccion": "Cl 66A Sur # 18U-12 (Ciudad Bolívar)",
+    "horario": null,
+    "programacion_fija": [
+      {
+        "dia": "sábado",
+        "descripcion": "Noches Pilona: concierto gratuito a las 7 p. m. (no todas las semanas)"
+      }
+    ],
+    "cover": "Entrada libre",
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Centro+Cultural+Compartir+La+Pilona+10+Ciudad+Bolivar+Bogota",
+    "fuentes": [
+      "https://bogota.gov.co/que-hacer/cultura/planes-gratis-ciudad-bolivar-bogota-concierto-raices-tumaquenas-2026",
+      "https://bogota.gov.co/que-hacer/cultura/2026-10/planes-gratis-ciudad-bolivar-bogota-carranga-y-ritmos-colombianos",
+      "https://bogota.gov.co/que-hacer/cultura/2026-11/planes-gratis-ciudad-bolivar-bogota-concierto-tropical-diciembre-5"
+    ],
+    "verificado": "2026-12-07"
+  },
+  {
+    "id": "chan-chan-latino",
+    "nombre": "Chan Chan Latino",
+    "generos": [
+      "salsa"
+    ],
+    "descripcion": "Restaurante-bar abierto en 2025 cerca del Parque de la 93, con salsa y son cubano en vivo todos los días y cocina del Caribe y el Pacífico. Más para cenar y bailar un rato que para rumba hasta tarde.",
+    "barrio": "Chicó",
+    "zona": "Norte",
+    "direccion": "Cra 14 # 93-14",
+    "horario": "Lun–Vie 12 m.–12 a. m.; Sáb–Dom 8 a. m.–12 a. m.",
+    "programacion_fija": [
+      {
+        "dia": "lunes",
+        "descripcion": "Banda acústica"
+      },
+      {
+        "dia": "martes",
+        "descripcion": "Banda acústica"
+      },
+      {
+        "dia": "miércoles",
+        "descripcion": "Banda acústica"
+      },
+      {
+        "dia": "jueves",
+        "descripcion": "Banda grande de salsa y son"
+      },
+      {
+        "dia": "viernes",
+        "descripcion": "Banda grande de salsa y son"
+      },
+      {
+        "dia": "sábado",
+        "descripcion": "Brunch con salsa y violín; banda grande en la noche"
+      },
+      {
+        "dia": "domingo",
+        "descripcion": "Brunch con salsa y violín"
+      }
+    ],
+    "cover": null,
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Chan+Chan+Latino+Cra+14+93-14+Bogota",
+    "fuentes": [
+      "https://www.portafolio.co/tendencias/sociales/cocina-regional-y-musica-en-vivo-ganan-espacio-en-la-oferta-gastronomica-de-bogota-487434"
+    ],
+    "verificado": "2026-12-07"
+  },
+  {
+    "id": "disco-jaguar",
+    "nombre": "Disco Jaguar",
+    "generos": [
+      "salsa",
+      "cumbia"
+    ],
+    "descripcion": "Discoteca de dos salas en Chapinero: la sala Jaguar va con salsa, merengue y cumbia. Público joven y ambiente de fiesta.",
+    "barrio": "Chapinero",
+    "zona": "Chapinero",
+    "direccion": "Cra 7 # 59-30",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": "$25.000–$30.000",
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Disco+Jaguar+Cra+7+59-30+Bogota",
+    "fuentes": [
+      "https://www.las2orillas.co/los-tres-mejores-bares-alternativos-en-bogota-que-le-haran-salir-de-la-rutina/",
+      "https://www.infobae.com/colombia/2026/09/28/bogota-tendra-dos-meses-de-musica-en-vivo-mas-de-500-artistas-llegaran-a-33-espacios-en-7-localidades-conozca-la-programacion/"
+    ],
+    "verificado": "2026-12-07"
+  },
+  {
+    "id": "el-goce-pagano",
+    "nombre": "El Goce Pagano",
+    "generos": [
+      "salsa"
+    ],
+    "descripcion": "Leyenda salsera junto a la Universidad de los Andes, manejada por la misma familia hace tres generaciones. DJ con acetatos, orquestas ocasionales y público fiel de varias edades.",
+    "barrio": "Las Aguas",
+    "zona": "Centro",
+    "direccion": "Dg 20A # 0-82",
+    "horario": "Vie–Sáb 7 p. m.–3 a. m.",
+    "programacion_fija": [
+      {
+        "dia": "viernes",
+        "descripcion": "Salsa con DJ en vinilo"
+      },
+      {
+        "dia": "sábado",
+        "descripcion": "Salsa con DJ en vinilo"
+      }
+    ],
+    "cover": null,
+    "instagram": "https://www.instagram.com/elgocepagano/",
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=El+Goce+Pagano+Bogota",
+    "fuentes": [
+      "https://www.eltiempo.com/bogota/es-un-mito-que-al-rolo-no-le-gusta-bailar-salsa-3545775",
+      "https://www.salsavida.com/event/colombia/bogota/el-goce-pagano-salsa-nights/"
+    ],
+    "verificado": "2026-12-07"
+  },
+  {
+    "id": "cumbia-house",
+    "nombre": "Gaira Café Cumbia House",
+    "generos": [
+      "cumbia",
+      "caribe"
+    ],
+    "descripcion": "Restaurante y bar de la familia de Carlos Vives con cocina costeña y shows en vivo de cumbia, vallenato y ritmos del Caribe. La rumba se prende después de las 11:30 p. m.",
+    "barrio": "Chicó",
+    "zona": "Norte",
+    "direccion": "Cra 13 # 96-11",
+    "horario": "Lun–Mié 12 m.–11 p. m.; Jue–Sáb 12 m.–1 a. m.; Dom desde 12 m.",
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": null,
+    "web": "https://www.cumbiahouse.com/",
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Gaira+Cafe+Cumbia+House+Bogota",
+    "fuentes": [
+      "https://wanderlog.com/place/details/759050/cumbia-house-de-gaira",
+      "https://wanderlog.com/es/list/geoCategory/815193/los-mejores-lugares-de-m%C3%BAsica-en-vivo-y-salas-de-conciertos-en-bogota"
+    ],
+    "verificado": "2026-12-07"
+  },
+  {
+    "id": "galeria-cafe-libro-palermo",
+    "nombre": "Galería Café Libro Palermo",
+    "generos": [
+      "salsa"
+    ],
+    "descripcion": "La sede original de Galería Café Libro, en Teusaquillo: ambiente más bohemio y veterano, con salsa clásica para bailar y conversar. Al lado funciona el Salón Café Bohemia de la misma casa.",
+    "barrio": "Palermo",
+    "zona": "Teusaquillo",
+    "direccion": "Tv 15B # 46-38",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": "https://www.instagram.com/galeriacafelibro/",
+    "web": "https://www.galeriacafelibro.com.co/",
+    "facebook": "https://www.facebook.com/galeriacafelibro/",
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Galeria+Cafe+Libro+Palermo+Bogota",
+    "fuentes": [
+      "https://www.galeriacafelibro.com.co/",
+      "https://bogota.gov.co/mi-ciudad/cultura-deporte-y-recreacion/donde-bailar-salsa-en-bogota"
+    ],
+    "verificado": "2026-12-07"
+  },
+  {
+    "id": "galeria-cafe-libro-parque-93",
+    "nombre": "Galería Café Libro Parque 93",
+    "generos": [
+      "salsa"
+    ],
+    "descripcion": "La sede más concurrida de la casa salsera más reconocida de Bogotá: orquestas en vivo casi todas las semanas, comida y pista amplia. Plan para bailar en grupo y ver agrupaciones clásicas de cerca.",
+    "barrio": "Chicó (Parque de la 93)",
+    "zona": "Norte",
+    "direccion": "Cra 11A # 93-42",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": "Varía según la orquesta (de $20.000 a $150.000; algunas noches con consumo mínimo)",
+    "instagram": "https://www.instagram.com/galeriacafelibro/",
+    "web": "https://www.galeriacafelibro.com.co/",
+    "facebook": "https://www.facebook.com/galeriacafelibro/",
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Galeria+Cafe+Libro+Parque+93+Bogota",
+    "fuentes": [
+      "https://www.galeriacafelibro.com.co/",
+      "https://www.salsavida.com/event/colombia/bogota/nick-salas-orquesta-at-galeria-cafe-libro-parque-93/",
+      "https://bogota.gov.co/mi-ciudad/cultura-deporte-y-recreacion/donde-bailar-salsa-en-bogota"
+    ],
+    "verificado": "2026-12-07"
+  },
+  {
+    "id": "la-negra",
+    "nombre": "La Negra",
+    "generos": [
+      "caribe",
+      "salsa"
+    ],
+    "descripcion": "Sótano tropical en plena Séptima donde suenan champeta, salsa, cumbia y otros ritmos del Caribe. Se llena temprano; se paga en efectivo.",
+    "barrio": "Chapinero",
+    "zona": "Chapinero",
+    "direccion": "Cra 7 # 47-63",
+    "horario": "Vie 9 p. m.–4:30 a. m.; Sáb 9 p. m.–5 a. m.",
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": "https://www.instagram.com/lanegra.bar/",
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Bar+La+Negra+Cra+7+47-63+Bogota",
+    "fuentes": [
+      "https://wanderlog.com/place/details/1464519/bar-la-negra",
+      "https://theculturetrip.com/south-america/colombia/bogota/articles/the-best-bars-with-live-music-in-bogota-colombia"
+    ],
+    "verificado": "2026-12-07"
+  },
+  {
+    "id": "la-terraza-salsera",
+    "nombre": "La Terraza Salsera",
+    "generos": [
+      "salsa"
+    ],
+    "descripcion": "Terraza en un cuarto piso de Bosa con pista ajedrezada y salsa dura, son y guaguancó en vinilo original. Referente salsero del sur, con noches gratuitas de acetato.",
+    "barrio": "Bosa Centro",
+    "zona": "Sur",
+    "direccion": "Cl 65D Sur # 80A-37, piso 4",
+    "horario": null,
+    "programacion_fija": [
+      {
+        "dia": "viernes",
+        "descripcion": "Viernes de Acetato: salsa dura en vinilo (entrada libre)"
+      },
+      {
+        "dia": "sábado",
+        "descripcion": "Tornamesa abierta pa'l bailador: orquesta invitada y DJ"
+      }
+    ],
+    "cover": "Viernes sin cover; sábados con cover consumible",
+    "instagram": null,
+    "web": "https://laterrazasalsera.com/",
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=La+Terraza+Salsera+Bosa+Bogota",
+    "fuentes": [
+      "https://www.salsavida.com/event/colombia/bogota/viernes-de-acetato-at-la-terraza-salsera/",
+      "https://www.salsavida.com/event/colombia/bogota/tornamesa-abierta-pal-bailador-at-la-terraza-salsera/"
+    ],
+    "verificado": "2026-12-07"
+  },
+  {
+    "id": "latino-power",
+    "nombre": "Latino Power",
+    "generos": [
+      "cumbia"
+    ],
+    "descripcion": "Sala de conciertos de Chapinero, antes llamada Boogaloop, conocida por mezclar ritmos afrocolombianos y folclor con sonidos electrónicos y DJ. Para descubrir bandas de nueva música colombiana.",
+    "barrio": "Chapinero",
+    "zona": "Chapinero",
+    "direccion": "Cl 58 # 13-88",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Latino+Power+Cl+58+13-88+Bogota",
+    "fuentes": [
+      "https://wanderlog.com/es/list/geoCategory/815193/los-mejores-lugares-de-m%C3%BAsica-en-vivo-y-salas-de-conciertos-en-bogota",
+      "https://theculturetrip.com/articles/the-best-clubs-for-traditional-music-in-colombia",
+      "https://radionica.rocks/analisis/ecos-de-la-noche-lugares-que-han-forjado-la-cultura-bogotana"
+    ],
+    "verificado": "2026-12-07"
+  },
+  {
+    "id": "quiebracanto",
+    "nombre": "Quiebracanto",
+    "generos": [
+      "salsa"
+    ],
+    "descripcion": "Templo salsero fundado en 1979 en el centro: colección enorme de discos, luz baja, buena pista y bandas en vivo algunas noches. Ideal para bailar salsa clásica entre conocedores.",
+    "barrio": "Las Aguas",
+    "zona": "Centro",
+    "direccion": "Cra 5 # 17-76",
+    "horario": "Mié–Sáb 7 p. m.–3 a. m.",
+    "programacion_fija": [
+      {
+        "dia": "miércoles",
+        "descripcion": "Noche de salsa (DJ y, a veces, música en vivo)"
+      },
+      {
+        "dia": "jueves",
+        "descripcion": "Noche de salsa (DJ y, a veces, música en vivo)"
+      },
+      {
+        "dia": "viernes",
+        "descripcion": "Noche de salsa (DJ y, a veces, música en vivo)"
+      },
+      {
+        "dia": "sábado",
+        "descripcion": "Noche de salsa (DJ y, a veces, música en vivo)"
+      }
+    ],
+    "cover": "$20.000",
+    "instagram": null,
+    "web": "https://quiebracanto.com/",
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Quiebracanto+Cra+5+17-76+Bogota",
+    "fuentes": [
+      "https://www.salsavida.com/event/colombia/bogota/quiebracanto-salsa-nights-bogota/",
+      "https://bogota.gov.co/mi-ciudad/cultura-deporte-y-recreacion/donde-bailar-salsa-en-bogota"
+    ],
+    "verificado": "2026-12-07"
+  },
+  {
+    "id": "ritmo-moderno",
+    "nombre": "Ritmo Moderno",
+    "generos": [
+      "salsa",
+      "caribe"
+    ],
+    "descripcion": "Bar pequeño y laboratorio cultural junto al Parque de los Periodistas, con salsa en vinilo y noches de gaitas y tambores con rueda abierta. Ambiente joven y curioso.",
+    "barrio": "Las Aguas",
+    "zona": "Centro",
+    "direccion": "Cra 4 # 17-39",
+    "horario": "Mié–Sáb 5 p. m.–2:30 a. m.",
+    "programacion_fija": [
+      {
+        "dia": "miércoles",
+        "descripcion": "Rockola: el público elige la música"
+      }
+    ],
+    "cover": null,
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Ritmo+Moderno+Cra+4+17-39+Bogota",
+    "fuentes": [
+      "https://www.las2orillas.co/los-tres-mejores-bares-alternativos-en-bogota-que-le-haran-salir-de-la-rutina/",
+      "https://eventario.co/events/rueda/",
+      "https://www.eltiempo.com/bogota/es-un-mito-que-al-rolo-no-le-gusta-bailar-salsa-3545775"
+    ],
+    "verificado": "2026-12-07"
+  },
+  {
+    "id": "salsa-camara",
+    "nombre": "Salsa Camará",
+    "generos": [
+      "salsa"
+    ],
+    "descripcion": "Bar salsero abierto desde 1988, con salsa, son y rumba; reúne bailadores expertos y principiantes. Cerca de la estación Calle 72 de TransMilenio.",
+    "barrio": "Quinta Camacho",
+    "zona": "Chapinero",
+    "direccion": "Cra 11 # 70A-22",
+    "horario": "Jue–Sáb 6 p. m.–3 a. m.",
+    "programacion_fija": [
+      {
+        "dia": "jueves",
+        "descripcion": "Noche de salsa y son"
+      },
+      {
+        "dia": "viernes",
+        "descripcion": "Noche de salsa y son"
+      },
+      {
+        "dia": "sábado",
+        "descripcion": "Noche de salsa y son"
+      }
+    ],
+    "cover": "$10.000–$20.000",
+    "instagram": null,
+    "web": null,
+    "facebook": "https://www.facebook.com/salsacamarabar",
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Salsa+Camara+Cra+11+70A-22+Bogota",
+    "fuentes": [
+      "https://www.salsavida.com/event/colombia/bogota/salsa-camara-salsa-nights-bogota/",
+      "https://wanderlog.com/place/details/1830141"
+    ],
+    "verificado": "2026-12-07"
+  },
+  {
+    "id": "salsa-y-son",
+    "nombre": "Salsa y Son",
+    "generos": [
+      "salsa"
+    ],
+    "descripcion": "Bar de salsa en la zona de la calle 83 que abre todos los días, con música en vivo, DJ y coctelería. Opción segura para bailar entre semana en el norte.",
+    "barrio": "El Lago (Zona Rosa)",
+    "zona": "Norte",
+    "direccion": "Cl 83 # 14-13",
+    "horario": "Todos los días 5 p. m.–3 a. m.",
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": null,
+    "web": "https://www.salsayson.com.co/",
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Salsa+y+Son+Cl+83+14-13+Bogota",
+    "fuentes": [
+      "https://www.salsavida.com/event/colombia/bogota/salsa-y-son-nightly-salsa-experience/",
+      "https://www.salsavida.com/guides/colombia/bogota/socials/"
+    ],
+    "verificado": "2026-12-07"
+  },
+  {
+    "id": "sandunguera",
+    "nombre": "Sandunguera",
+    "generos": [
+      "salsa"
+    ],
+    "descripcion": "Bar de salsa clásica en Chapinero que se extiende hasta la madrugada. Buen lugar para bailar duro el fin de semana.",
+    "barrio": "Chapinero Central",
+    "zona": "Chapinero",
+    "direccion": "Cl 64 # 13-52",
+    "horario": "Jue–Sáb y vísperas de festivo 9 p. m.–5 a. m.",
+    "programacion_fija": [
+      {
+        "dia": "jueves",
+        "descripcion": "Noche de salsa"
+      },
+      {
+        "dia": "viernes",
+        "descripcion": "Noche de salsa"
+      },
+      {
+        "dia": "sábado",
+        "descripcion": "Noche de salsa"
+      }
+    ],
+    "cover": null,
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Sandunguera+Salsa+Bar+Cl+64+13-52+Bogota",
+    "fuentes": [
+      "https://www.salsavida.com/event/colombia/bogota/sandunguera-salsa-nights-bogota/",
+      "https://www.salsavida.com/guides/colombia/bogota/socials/"
+    ],
+    "verificado": "2026-12-07"
+  },
+  {
+    "id": "selvatiko-by-petronio",
+    "nombre": "Selvátiko by Petronio",
+    "generos": [
+      "currulao"
+    ],
+    "descripcion": "Restaurante de cocina regional inspirada en el Pacífico con marimba en vivo los viernes. Más para cenar escuchando currulao que para rumba de pista.",
+    "barrio": null,
+    "zona": "Norte",
+    "direccion": "Cra 22 # 84-77, piso 2",
+    "horario": "Mar–Mié 12 m.–10 p. m.; Jue–Sáb 12 m.–12 a. m.; Dom y festivos 12 m.–10 p. m.",
+    "programacion_fija": [
+      {
+        "dia": "viernes",
+        "descripcion": "Viernes de marimba en vivo"
+      }
+    ],
+    "cover": null,
+    "instagram": null,
+    "web": "https://www.restauranteselvatiko.com/",
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Selvatiko+by+Petronio+Bogota",
+    "fuentes": [
+      "https://www.restauranteselvatiko.com/detalles-y-registro/viernes-de-marimba-en-vivo",
+      "https://www.restauranteselvatiko.com/"
+    ],
+    "verificado": "2026-12-07"
+  },
+  {
+    "id": "la-media-torta",
+    "nombre": "Teatro al Aire Libre La Media Torta",
+    "generos": [
+      "andina",
+      "cumbia"
+    ],
+    "descripcion": "Escenario al aire libre en los cerros orientales donde Idartes hace los 'Tortazos', conciertos gratuitos temáticos; en 2026 recibió el primer Festival Carranguero y también tiene ediciones de cumbia y salsa.",
+    "barrio": null,
+    "zona": "Centro",
+    "direccion": "Cl 18 # 1-05 Este",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": "Entrada libre",
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Teatro+al+Aire+Libre+La+Media+Torta+Bogota",
+    "fuentes": [
+      "https://bogota.gov.co/que-hacer/cultura/2026-11/festival-carranguero-de-bogota-llega-gratis-la-media-torta",
+      "https://bogota.gov.co/que-hacer/cultura/conciertos-gratis-en-bogota-tortazo-cumbia-sabado-8-de-noviembre-2025"
+    ],
+    "verificado": "2026-12-07"
+  },
+  {
+    "id": "teatro-el-ensueno",
+    "nombre": "Teatro El Ensueño",
+    "generos": [
+      "currulao",
+      "caribe"
+    ],
+    "descripcion": "Teatro de Idartes en Ciudad Bolívar que programa conciertos de músicas del Caribe y el Pacífico, del tambor tradicional al electrofolclor.",
+    "barrio": null,
+    "zona": "Sur",
+    "direccion": "Tv 70D # 60-90 Sur",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Teatro+El+Ensueno+Bogota",
+    "fuentes": [
+      "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/concierto-de-musica-del-caribe-y-el-pacifico-teatro-el-ensueno-bogota"
+    ],
+    "verificado": "2026-12-07"
+  },
+  {
+    "id": "teatro-jorge-eliecer-gaitan",
+    "nombre": "Teatro Jorge Eliécer Gaitán (Gaitán al Aire)",
+    "generos": [
+      "caribe",
+      "cumbia"
+    ],
+    "descripcion": "En la bahía del teatro se hace 'Gaitán al Aire', ciclo gratuito casi mensual con selectores y agrupaciones de champeta, cumbia y sonidos tropicales. Buen plan de tarde en el centro.",
+    "barrio": "Santa Fe",
+    "zona": "Centro",
+    "direccion": "Cra 7 # 22-47",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": "Entrada libre (Gaitán al Aire)",
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Teatro+Jorge+Eliecer+Gaitan+Bogota",
+    "fuentes": [
+      "https://bogota.gov.co/que-hacer/cultura/2026-11/navidad-con-musica-y-baile-en-el-teatro-jorge-eliecer-gaitan",
+      "https://bogota.gov.co/que-hacer/cultura/planes-bogota-sonidos-territorios-de-champeta-teatro-gaitan-julio-8"
+    ],
+    "verificado": "2026-12-07"
+  }
+]
