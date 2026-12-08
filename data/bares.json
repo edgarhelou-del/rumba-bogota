@@ -483,6 +483,39 @@
     "verificado": "2026-12-08"
   },
   {
+    "id": "mulenze",
+    "nombre": "Mulenze Salsa Club",
+    "tipo": "bar",
+    "generos": [
+      "salsa"
+    ],
+    "descripcion": "Club de salsa sobre la carrera Séptima en Chapinero, pensado para bailar: los fines de semana pone salsa clásica y actual con DJ, arma noches temáticas y de vez en cuando trae shows.",
+    "barrio": null,
+    "zona": "Chapinero",
+    "direccion": "Ak 7 # 50-61",
+    "horario": "Vie–Sáb 6 p. m.–3 a. m.",
+    "programacion_fija": [
+      {
+        "dia": "viernes",
+        "descripcion": "Salsa con DJ y noches temáticas"
+      },
+      {
+        "dia": "sábado",
+        "descripcion": "Salsa con DJ y noches temáticas"
+      }
+    ],
+    "cover": null,
+    "instagram": "https://www.instagram.com/mulenzesalsaclub/",
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Mulenze+Salsa+Club+Carrera+7+50-61+Bogota",
+    "fuentes": [
+      "https://hardsalsabogota.com/bares-salsa/",
+      "https://dancetomic.com/eventos/bogota/golazo-salsero-mulenze-18504"
+    ],
+    "verificado": "2026-12-08"
+  },
+  {
     "id": "planetario-de-bogota",
     "nombre": "Planetario de Bogotá",
     "tipo": "escenario",

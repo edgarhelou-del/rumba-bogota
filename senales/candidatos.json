@@ -436,7 +436,7 @@
     "id": "mulenze",
     "clase": "lugar",
     "nombre": "Mulenze Salsa Club",
-    "hipotesis": "Bar de salsa en Chapinero, Cra. 7 #50-61, vie–sáb.",
+    "hipotesis": "Mulenze Salsa Club es un bar de salsa en Ak./Cra. 7 #50-61 (localidad de Chapinero) que abre viernes y sábado con DJ y noches temáticas; la sugerencia \"Mulense\" del formulario es este mismo lugar escrito de oído.",
     "generos_probables": [
       "salsa"
     ],
@@ -451,15 +451,50 @@
         "url": "https://pulsin.app/venue/mulenze-salsa-club",
         "plataforma": "otro",
         "fecha": "",
-        "nota": "Ficha en Pulsin (no abrió)"
+        "nota": "Ficha en Pulsin (no abrió al consultarla, 2026-12-08)"
+      },
+      {
+        "url": "",
+        "plataforma": "usuario",
+        "fecha": "2026-12-08",
+        "nota": "Formulario 8/12/2026 17:38:22 — Tipo: Bar | Nombre: \"Mulense\" | Géneros: Salsa | sin lugar, enlace ni comentario (probablemente Mulenze)"
+      },
+      {
+        "url": "https://dancetomic.com/eventos/bogota/golazo-salsero-mulenze-18504",
+        "plataforma": "otro",
+        "fecha": "2026-12",
+        "nota": "Evento 'Golazo Salsero' publicado por la cuenta mulenzesalsaclub (enlaza su post de Instagram), sábados 12, 19 y 26 dic y enero"
+      },
+      {
+        "url": "https://yandex.com/maps/org/mulenze_salsa_club/114811114593/",
+        "plataforma": "otro",
+        "fecha": "",
+        "nota": "Ficha de mapa sin aviso de cierre; mismo teléfono 311 233 5259 e Instagram"
+      },
+      {
+        "url": "https://www.instagram.com/mulenzesalsaclub/",
+        "plataforma": "instagram",
+        "fecha": "",
+        "nota": "Cuenta propia del lugar (aparece en buscador; no se pudo leer directo)"
       }
     ],
-    "evidencia": [],
-    "confianza": "media",
-    "estado": "pendiente",
+    "evidencia": [
+      {
+        "url": "https://dancetomic.com/eventos/bogota/golazo-salsero-mulenze-18504",
+        "fecha": "2026-12-08",
+        "dice": "Evento del propio lugar (organizador: mulenzesalsaclub, con enlace a su post de Instagram): 'Golazo Salsero' en Mulenze, Ak 7 #50-61, Bogotá; sábado 12 dic (cae en sábado en 2026) y siguientes sábados hasta el 30 ene; cover $30.000, se permite llevar bebida; salsa y baile social."
+      },
+      {
+        "url": "https://hardsalsabogota.com/bares-salsa/",
+        "fecha": "2026-12-08",
+        "dice": "Guía Hard Salsa: Mulenze Salsa Club, Carrera 7 #50-61; viernes y sábado 6:00 p. m.–3:00 a. m.; efectivo y tarjetas; Instagram @mulenzesalsaclub; DJ, noches temáticas y fiestas sociales, shows ocasionales."
+      }
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
     "detectado": "2026-12-08",
     "revisado": "2026-12-08",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
+    "motivo": "Dos fuentes independientes recientes coinciden en nombre y dirección (Hard Salsa y evento de Dancetomic publicado por la cuenta del lugar con fechas de dic 2026–ene 2027). Sin señales de cierre. 'Mulense' = Mulenze (no hay otro lugar con ese nombre en Bogotá; Mulenze Popayán es otro negocio)."
   },
   {
     "id": "bilongo",

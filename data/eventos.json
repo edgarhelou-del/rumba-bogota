@@ -123,6 +123,17 @@
       "fuente": "https://www.salsavida.com/event/colombia/bogota/nick-salas-orquesta-at-galeria-cafe-libro-parque-93/"
     },
     {
+      "id": "mulenze-2026-12-12-golazo-salsero",
+      "bar_id": "mulenze",
+      "fecha": "2026-12-12",
+      "hora": null,
+      "titulo": "Golazo Salsero",
+      "artista": null,
+      "genero": "salsa",
+      "precio": "Desde $30.000",
+      "fuente": "https://dancetomic.com/eventos/bogota/golazo-salsero-mulenze-18504"
+    },
+    {
       "id": "bogota-dance-club-2026-12-13-domingo-superbailable",
       "bar_id": "bogota-dance-club",
       "fecha": "2026-12-13",
@@ -211,6 +222,17 @@
       "fuente": "https://www.salsavida.com/event/colombia/bogota/los-melodicos-at-galeria-cafe-libro-parque-93/"
     },
     {
+      "id": "mulenze-2026-12-19-golazo-salsero",
+      "bar_id": "mulenze",
+      "fecha": "2026-12-19",
+      "hora": null,
+      "titulo": "Golazo Salsero",
+      "artista": null,
+      "genero": "salsa",
+      "precio": "Desde $30.000",
+      "fuente": "https://dancetomic.com/eventos/bogota/golazo-salsero-mulenze-18504"
+    },
+    {
       "id": "bogota-dance-club-2026-12-20-domingo-superbailable",
       "bar_id": "bogota-dance-club",
       "fecha": "2026-12-20",
@@ -244,6 +266,17 @@
       "fuente": "https://www.salsavida.com/?p=111813"
     },
     {
+      "id": "mulenze-2026-12-26-golazo-salsero",
+      "bar_id": "mulenze",
+      "fecha": "2026-12-26",
+      "hora": null,
+      "titulo": "Golazo Salsero",
+      "artista": null,
+      "genero": "salsa",
+      "precio": "Desde $30.000",
+      "fuente": "https://dancetomic.com/eventos/bogota/golazo-salsero-mulenze-18504"
+    },
+    {
       "id": "galeria-cafe-libro-parque-93-2026-12-31-punto-bare",
       "bar_id": "galeria-cafe-libro-parque-93",
       "fecha": "2026-12-31",
@@ -253,6 +286,17 @@
       "genero": "salsa",
       "precio": "$43.000 solo baile | $260.000 con cena",
       "fuente": "https://www.salsavida.com/event/colombia/bogota/fiesta-de-ano-nuevo-with-punto-bare-orquesta/"
+    },
+    {
+      "id": "mulenze-2027-01-02-golazo-salsero",
+      "bar_id": "mulenze",
+      "fecha": "2027-01-02",
+      "hora": null,
+      "titulo": "Golazo Salsero",
+      "artista": null,
+      "genero": "salsa",
+      "precio": "Desde $30.000",
+      "fuente": "https://dancetomic.com/eventos/bogota/golazo-salsero-mulenze-18504"
     }
   ]
 }
