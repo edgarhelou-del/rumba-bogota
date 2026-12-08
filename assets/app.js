@@ -17,6 +17,10 @@
   var MESES_CORTOS = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
   var ZONAS_ORDEN = ["Chapinero", "Centro", "Teusaquillo", "Usaquén", "Norte", "Sur", "Occidente"];
   var CLAVE_FAVS = "rumba-bogota:favoritos";
+  var REPO_ISSUES = "https://github.com/edgarhelou-del/rumba-bogota/issues/new";
+  /* Canal alterno para sugerencias. null = solo GitHub.
+     Ejemplos: { tipo: "email", valor: "hola@ejemplo.com" } o { tipo: "whatsapp", valor: "573001234567" } */
+  var CONTACTO_ALTERNATIVO = null;
 
   var estado = {
     bares: [], eventos: [], porId: {}, hoy: null, diaHoy: null, actualizado: null,
@@ -302,7 +306,10 @@
       pintarGrilla();
       pintarFlotante();
       pintarPie();
-      if (/^#bar-/.test(location.hash)) {
+      if (location.hash === "#sugerir") {
+        history.replaceState(null, "", location.pathname + location.search);
+        abrirSugerir(null);
+      } else if (/^#bar-/.test(location.hash)) {
         history.replaceState(null, "", location.href);
         abrirDesdeHash();
       }
@@ -393,6 +400,14 @@
   function enlaceFicha(id, contenido) {
     return '<a href="#bar-' + esc(id) + '" data-abrir="' + esc(id) + '">' + contenido + "</a>";
   }
+  function esDeComunidad(e) { return typeof (e && e.fuente) === "string" && e.fuente.indexOf("senales/reportes") >= 0; }
+  var ETIQUETA_COMUNIDAD = '<span class="comunidad"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><circle cx="9" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 19c.6-3.2 3-5 6-5s5.4 1.8 6 5M16 5.2a3 3 0 0 1 0 5.6M18 14.4c1.6.7 2.6 2.3 3 4.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Reportado por la comunidad</span>';
+  function tarjetaSugerir(clase) {
+    return '<li class="' + clase + '"><button type="button" class="sugerir-tarjeta" data-sugerir aria-haspopup="dialog">' +
+      '<span class="sugerir-tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span>' +
+      '<span class="sugerir-tarjeta__texto">¿Conoces un bar, una sala o un concierto que no está?</span>' +
+      '<span class="sugerir-tarjeta__accion">Cuéntanos</span></button></li>';
+  }
   function tarjetaEvento(e, conDia) {
     var b = estado.porId[e.bar_id] || null;
     var g = GEN[e.genero] ? e.genero : (generosDe(b)[0] || "");
@@ -408,6 +423,7 @@
       (b ? '<p class="evento__linea"><strong>' + esc(b.nombre || "Bar") + "</strong>" + (texto(b.barrio) ? " · " + esc(b.barrio) : "") + "</p>" : "") +
       (texto(e.artista) ? '<p class="evento__linea">' + esc(e.artista) + "</p>" : "") +
       '<p class="evento__linea">' + [g ? GEN[g].corta : null, pr].filter(Boolean).map(esc).join(" · ") + "</p>" +
+      (esDeComunidad(e) ? '<p class="evento__linea">' + ETIQUETA_COMUNIDAD + "</p>" : "") +
       "</div></article></li>";
   }
   function tarjetaFijaHoy(b) {
@@ -461,10 +477,11 @@
       var prox = estado.eventos[0];
       cont.innerHTML = '<div class="vacio"><p>No hay eventos con fecha confirmada en los próximos siete días.</p>' +
         (prox ? "<p>El siguiente es <strong>" + esc(prox.titulo || "un evento") + "</strong>" + (estado.porId[prox.bar_id] ? " en " + enlaceFicha(prox.bar_id, esc(estado.porId[prox.bar_id].nombre)) : "") + ", el " + esc(fechaLarga(prox.fecha)) + ".</p>" : "") +
-        "<p>Mientras tanto, revisa la programación fija de cada bar.</p></div>";
+        "<p>Mientras tanto, revisa la programación fija de cada bar.</p>" +
+        '<p>¿Sabes de un concierto que no está? <button type="button" class="enlace" data-sugerir aria-haspopup="dialog">Cuéntanos</button>.</p></div>';
       return;
     }
-    cont.innerHTML = pista("semana-pista", evs.map(function (e) { return tarjetaEvento(e, true); }));
+    cont.innerHTML = pista("semana-pista", evs.map(function (e) { return tarjetaEvento(e, true); }).concat(tarjetaSugerir("pista__sugerir")));
     flechas("semana-pista");
   }
   /* Flechas de desplazamiento para las filas (escritorio) */
@@ -530,10 +547,11 @@
     conteo.innerHTML = (filtros.soloFavs ? "Tus favoritos: " : "") + (vis.length === 1 ? "1 bar" : vis.length + " bares") +
       (activos ? '. <button type="button" class="enlace" data-limpiar>Quitar filtros</button>' : " en la guía.");
     if (!vis.length) {
-      ul.innerHTML = '<li class="vacio" style="grid-column:1/-1"><p><strong>Ningún bar cumple todos los filtros.</strong></p><p>Prueba con otro día, otra zona u otro género, o <button type="button" class="enlace" data-limpiar>quita los filtros</button>.</p></li>';
+      ul.innerHTML = '<li class="vacio" style="grid-column:1/-1"><p><strong>Ningún bar cumple todos los filtros.</strong></p><p>Prueba con otro día, otra zona u otro género, o <button type="button" class="enlace" data-limpiar>quita los filtros</button>.</p>' +
+        '<p>¿Conoces un lugar que debería estar aquí? <button type="button" class="enlace" data-sugerir aria-haspopup="dialog">Cuéntanos</button>.</p></li>';
       return;
     }
-    ul.innerHTML = vis.map(tarjetaBar).join("");
+    ul.innerHTML = vis.map(tarjetaBar).join("") + tarjetaSugerir("tarjeta tarjeta--sugerir");
     $$("#grilla [data-fav]").forEach(pintarCorazon);
   }
 
@@ -566,7 +584,8 @@
         return '<li><span class="calendario" aria-hidden="true">' + MESES_CORTOS[d.getUTCMonth()] + "<b>" + d.getUTCDate() + "</b></span><span>" +
           '<span class="t">' + esc(texto(e.titulo) || "Evento") + (texto(e.artista) ? ", " + esc(e.artista) : "") + "</span>" +
           '<span class="m">' + esc(etiquetaFecha(e.fecha)) +
-          (hora(e.hora) ? ", " + esc(hora(e.hora)) : "") + (pr ? " · " + esc(pr) : "") + "</span></span></li>";
+          (hora(e.hora) ? ", " + esc(hora(e.hora)) : "") + (pr ? " · " + esc(pr) : "") + "</span>" +
+          (esDeComunidad(e) ? ETIQUETA_COMUNIDAD : "") + "</span></li>";
       }).join("") + "</ul>" : '<p class="nota">No hay eventos con fecha confirmada por ahora.</p>') + "</section>" +
       "</div>" +
       '<aside class="ficha__lateral" aria-label="Datos prácticos">' +
@@ -616,6 +635,129 @@
     cerrarDialogo();
   }
 
+  /* ---------- Sugerencias ("¿Falta algo?") ---------- */
+  var origenSugerir = null;
+  function campo(id) { return document.getElementById(id); }
+  function tipoSugerencia() { var r = $('#sugerir-form input[name="tipo"]:checked'); return r ? r.value : "lugar"; }
+  function ajustarTipo() {
+    var ev = tipoSugerencia() === "evento";
+    campo("s-cuando").hidden = !ev;
+    campo("s-nombre-etiqueta").textContent = ev ? "Nombre del evento o artista" : "Nombre del lugar";
+    campo("s-nombre").placeholder = ev ? "Ej.: Concierto de Grupo Bahía" : "Ej.: Salsa al Parque Bar";
+    campo("s-lugar-etiqueta").textContent = ev ? "Lugar o barrio" : "Barrio o dirección";
+    campo("s-lugar").placeholder = ev ? "Bar o sala, y barrio" : "Ej.: Chapinero, Cra. 7 con 60";
+    if (!ev) marcarError("s-fecha", "");
+  }
+  function marcarError(id, msg) {
+    var c = campo(id), e = campo(id + "-error");
+    if (msg) c.setAttribute("aria-invalid", "true"); else c.removeAttribute("aria-invalid");
+    if (e) e.textContent = msg;
+  }
+  function normalizarEnlace(v) {
+    v = v.trim(); if (!v) return "";
+    if (!/^[a-z][a-z0-9+.-]*:/i.test(v)) v = "https://" + v;
+    return urlSegura(v);
+  }
+  function validarSugerencia() {
+    var errores = [], ev = tipoSugerencia() === "evento";
+    var nombre = campo("s-nombre").value.trim();
+    marcarError("s-nombre", nombre ? "" : "Escribe el nombre " + (ev ? "del evento o del artista." : "del lugar."));
+    if (!nombre) errores.push("s-nombre");
+    var f = campo("s-fecha").value;
+    if (ev && !/^\d{4}-\d{2}-\d{2}$/.test(f)) { marcarError("s-fecha", "Indica la fecha del evento."); errores.push("s-fecha"); }
+    else if (ev && f < estado.hoy) { marcarError("s-fecha", "La fecha ya pasó; revisa el día del evento."); errores.push("s-fecha"); }
+    else marcarError("s-fecha", "");
+    var enl = campo("s-enlace").value.trim();
+    if (enl && !normalizarEnlace(enl)) { marcarError("s-enlace", "El enlace no parece válido. Cópialo completo, por ejemplo https://instagram.com/…"); errores.push("s-enlace"); }
+    else marcarError("s-enlace", "");
+    if (errores.length) campo(errores[0]).focus();
+    return !errores.length;
+  }
+  function datosSugerencia() {
+    var ev = tipoSugerencia() === "evento";
+    var gens = $$('#sugerir-form input[name="genero"]:checked').map(function (c) { return GEN[c.value].corta; });
+    var nombre = campo("s-nombre").value.trim(), f = campo("s-fecha").value, h = campo("s-hora").value;
+    var lineas = [
+      "Tipo: " + (ev ? "Evento" : "Lugar"),
+      "Nombre: " + nombre,
+      "Género: " + (gens.length ? gens.join(", ") : "Sin indicar")
+    ];
+    if (ev) {
+      lineas.push("Fecha: " + f + " (" + fechaLarga(f, true) + ")");
+      lineas.push("Hora: " + (h ? h + " (" + hora(h) + ")" : "Sin indicar"));
+    }
+    lineas.push("Lugar o barrio: " + (campo("s-lugar").value.trim() || "Sin indicar"));
+    lineas.push("Enlace: " + (normalizarEnlace(campo("s-enlace").value) || "Sin indicar"));
+    lineas.push("Comentario: " + (campo("s-comentario").value.trim().replace(/\s*\n\s*/g, " / ") || "Sin comentario"));
+    var titulo = (ev ? "Evento: " : "Lugar: ") + nombre + (ev && f ? " (" + new Date(aUTC(f)).getUTCDate() + " de " + MESES[new Date(aUTC(f)).getUTCMonth()] + ")" : "");
+    return { titulo: titulo, cuerpo: lineas.join("\n") + "\n\n_Enviado desde el formulario «¿Falta algo?» de Rumba Bogotá._" };
+  }
+  function abrirExterno(url, etiqueta) {
+    var w = window.open(url, "_blank");
+    if (w) { try { w.opener = null; } catch (e) { /* sin acceso */ } return true; }
+    var r = campo("sugerir-respaldo");
+    r.innerHTML = "Tu navegador bloqueó la pestaña nueva. <a href=\"" + esc(url) + "\" target=\"_blank\" rel=\"noopener\">" + esc(etiqueta) + "</a>.";
+    r.hidden = false;
+    return false;
+  }
+  function terminarEnvio(ok, destino) {
+    if (!ok) return;
+    cerrarSugerir();
+    campo("sugerir-form").reset(); ajustarTipo();
+    avisar("Abrimos " + destino + " en otra pestaña. ¡Gracias por contarnos!");
+  }
+  function enviarGithub(e) {
+    e.preventDefault();
+    if (!validarSugerencia()) return;
+    var d = datosSugerencia();
+    var url = REPO_ISSUES + "?labels=sugerencia&title=" + encodeURIComponent(d.titulo) + "&body=" + encodeURIComponent(d.cuerpo);
+    terminarEnvio(abrirExterno(url, "Abre GitHub aquí para enviar tu sugerencia"), "GitHub");
+  }
+  function enviarAlterno() {
+    if (!CONTACTO_ALTERNATIVO || !validarSugerencia()) return;
+    var d = datosSugerencia(), c = CONTACTO_ALTERNATIVO, url;
+    if (c.tipo === "email") {
+      url = "mailto:" + encodeURIComponent(String(c.valor)).replace(/%40/g, "@") + "?subject=" + encodeURIComponent("Rumba Bogotá: " + d.titulo) + "&body=" + encodeURIComponent(d.cuerpo);
+      location.href = url;
+      terminarEnvio(true, "tu correo");
+    } else {
+      url = "https://wa.me/" + String(c.valor).replace(/\D/g, "") + "?text=" + encodeURIComponent(d.titulo + "\n\n" + d.cuerpo);
+      terminarEnvio(abrirExterno(url, "Abre WhatsApp aquí para enviar tu sugerencia"), "WhatsApp");
+    }
+  }
+  function abrirSugerir(disparador) {
+    var dlg = campo("sugerir");
+    if (dlg.open) return;
+    origenSugerir = disparador || document.activeElement;
+    campo("s-fecha").min = estado.hoy || "";
+    campo("sugerir-respaldo").hidden = true;
+    ajustarTipo();
+    dlg.showModal();
+    document.body.classList.add("sin-scroll");
+    dlg.scrollTop = 0;
+    campo("sugerir-cerrar").focus();
+  }
+  function cerrarSugerir() { var dlg = campo("sugerir"); if (dlg.open) dlg.close(); }
+  (function prepararSugerir() {
+    var dlg = campo("sugerir"), alt = campo("sugerir-alterno");
+    if (CONTACTO_ALTERNATIVO && texto(String(CONTACTO_ALTERNATIVO.valor || "")) && (CONTACTO_ALTERNATIVO.tipo === "email" || CONTACTO_ALTERNATIVO.tipo === "whatsapp")) {
+      alt.textContent = CONTACTO_ALTERNATIVO.tipo === "email" ? "Enviar por correo" : "Enviar por WhatsApp";
+      alt.hidden = false;
+      alt.addEventListener("click", enviarAlterno);
+      campo("sugerir-form").querySelector(".sugerir__nota").textContent = "El botón principal abre GitHub (necesitas una cuenta gratuita). Si no tienes cuenta, usa la otra opción.";
+    }
+    $$('#sugerir-form input[name="tipo"]').forEach(function (r) { r.addEventListener("change", ajustarTipo); });
+    campo("sugerir-form").addEventListener("submit", enviarGithub);
+    campo("s-nombre").addEventListener("input", function () { if (this.value.trim()) marcarError("s-nombre", ""); });
+    campo("sugerir-cerrar").addEventListener("click", cerrarSugerir);
+    dlg.addEventListener("click", function (e) { if (e.target === dlg) cerrarSugerir(); });
+    dlg.addEventListener("close", function () {
+      if (!$("#ficha").open) document.body.classList.remove("sin-scroll");
+      if (origenSugerir && document.contains(origenSugerir)) origenSugerir.focus();
+      origenSugerir = null;
+    });
+  })();
+
   /* ---------- Pie ---------- */
   function pintarPie() {
     var f = estado.actualizado && fechaHoraActualizado(estado.actualizado);
@@ -631,6 +773,8 @@
       abrirFicha(a.getAttribute("data-abrir"), true);
       return;
     }
+    var s = e.target.closest("[data-sugerir]");
+    if (s) { e.preventDefault(); abrirSugerir(s); return; }
     var f = e.target.closest("[data-fav]");
     if (f) { e.preventDefault(); alternarFav(f.getAttribute("data-fav")); return; }
     if (e.target.closest("[data-limpiar]")) {

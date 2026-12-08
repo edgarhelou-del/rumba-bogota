@@ -49,6 +49,13 @@
           <span id="resumen-filtros">Cualquier género, toda Bogotá, cualquier día</span>
         </span>
       </button>
+
+      <div class="barra__der">
+        <button type="button" class="boton-falta" data-sugerir aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          <span>¿Falta algo?</span>
+        </button>
+      </div>
     </div>
 
     <nav class="categorias" aria-label="Categorías">
@@ -95,17 +102,23 @@
     </section>
   </main>
 
-  <button type="button" class="flotante" id="ver-favoritos" hidden>
-    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z" fill="currentColor"/></svg>
-    <span id="ver-favoritos-texto">Ver favoritos</span>
-  </button>
+  <div class="flotantes">
+    <button type="button" class="flotante" id="ver-favoritos" hidden>
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z" fill="currentColor"/></svg>
+      <span id="ver-favoritos-texto">Ver favoritos</span>
+    </button>
+    <button type="button" class="flotante flotante--falta" data-sugerir aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <span>¿Falta algo?</span>
+    </button>
+  </div>
 
   <footer class="pie">
     <div class="pie__dentro">
       <p class="pie__actualizado" id="pie-actualizado">Programación actualizada: sin dato.</p>
       <p>La programación puede cambiar a última hora. Antes de salir, confirma con el bar por sus redes o por teléfono.</p>
       <p>La información viene de fuentes públicas (redes y páginas de los bares, agendas culturales) y cada ficha indica cuándo se verificó. Rumba Bogotá no está afiliada a ningún establecimiento.</p>
-      <p>¿Falta un bar, un escenario o un concierto? <a href="https://github.com/edgarhelou-del/rumba-bogota/issues/new?template=falta-algo.md">Cuéntanos aquí</a>.</p>
+      <p>¿Falta un bar, un escenario o un concierto? <button type="button" class="enlace" data-sugerir aria-haspopup="dialog">Cuéntanos aquí</button>.</p>
       <p class="pie__marca">Rumba Bogotá</p>
     </div>
   </footer>
@@ -147,6 +160,81 @@
       </div>
     </div>
     <div class="ficha__cuerpo" id="ficha-cuerpo"></div>
+  </dialog>
+
+
+  <!-- Sugerir un lugar o evento -->
+  <dialog class="ficha sugerir" id="sugerir" aria-labelledby="sugerir-titulo">
+    <div class="ficha__barra">
+      <button type="button" class="redondo" id="sugerir-cerrar" aria-label="Cerrar formulario">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+      </button>
+      <h2 class="sugerir__titulo" id="sugerir-titulo">¿Falta algo?</h2>
+      <span class="sugerir__equilibrio" aria-hidden="true"></span>
+    </div>
+    <form class="sugerir__cuerpo" id="sugerir-form" novalidate>
+      <p class="sugerir__intro">Cuéntanos qué bar, sala o concierto de salsa o folclor colombiano no está en la guía. Lo revisamos antes de publicarlo.</p>
+
+      <fieldset class="campo">
+        <legend>¿Qué quieres reportar?</legend>
+        <div class="segmentado">
+          <label><input type="radio" name="tipo" value="lugar" checked><span><strong>Un lugar</strong><small>Bar, sala o escenario</small></span></label>
+          <label><input type="radio" name="tipo" value="evento"><span><strong>Un evento</strong><small>Concierto, fiesta o toque</small></span></label>
+        </div>
+      </fieldset>
+
+      <div class="campo">
+        <label for="s-nombre" id="s-nombre-etiqueta">Nombre del lugar</label>
+        <input id="s-nombre" name="nombre" type="text" maxlength="120" autocomplete="off" required aria-describedby="s-nombre-error">
+        <p class="campo__error" id="s-nombre-error"></p>
+      </div>
+
+      <fieldset class="campo">
+        <legend>Género <span class="campo__opcional">(puedes marcar varios)</span></legend>
+        <div class="chips">
+          <label class="chip" data-genero="salsa"><input type="checkbox" name="genero" value="salsa"><span>Salsa</span></label>
+          <label class="chip" data-genero="currulao"><input type="checkbox" name="genero" value="currulao"><span>Currulao y Pacífico</span></label>
+          <label class="chip" data-genero="andina"><input type="checkbox" name="genero" value="andina"><span>Andina</span></label>
+          <label class="chip" data-genero="cumbia"><input type="checkbox" name="genero" value="cumbia"><span>Cumbia</span></label>
+          <label class="chip" data-genero="caribe"><input type="checkbox" name="genero" value="caribe"><span>Folclor caribe</span></label>
+        </div>
+      </fieldset>
+
+      <div class="campo-doble" id="s-cuando" hidden>
+        <div class="campo">
+          <label for="s-fecha">Fecha</label>
+          <input id="s-fecha" name="fecha" type="date" aria-describedby="s-fecha-error">
+          <p class="campo__error" id="s-fecha-error"></p>
+        </div>
+        <div class="campo">
+          <label for="s-hora">Hora <span class="campo__opcional">(opcional)</span></label>
+          <input id="s-hora" name="hora" type="time">
+        </div>
+      </div>
+
+      <div class="campo">
+        <label for="s-lugar" id="s-lugar-etiqueta">Barrio o dirección</label>
+        <input id="s-lugar" name="lugar" type="text" maxlength="160" autocomplete="off">
+      </div>
+
+      <div class="campo">
+        <label for="s-enlace">Enlace donde se anuncia <span class="campo__opcional">(opcional)</span></label>
+        <input id="s-enlace" name="enlace" type="text" inputmode="url" maxlength="400" autocomplete="off" placeholder="https://instagram.com/…" aria-describedby="s-enlace-error">
+        <p class="campo__error" id="s-enlace-error"></p>
+      </div>
+
+      <div class="campo">
+        <label for="s-comentario">Comentario <span class="campo__opcional">(opcional)</span></label>
+        <textarea id="s-comentario" name="comentario" rows="3" maxlength="1200" placeholder="Qué música ponen, qué días abren, cuánto cuesta el cover…"></textarea>
+      </div>
+
+      <div class="sugerir__acciones">
+        <button type="submit" class="boton boton--acento">Enviar sugerencia</button>
+        <button type="button" class="boton boton--borde" id="sugerir-alterno" hidden></button>
+      </div>
+      <p class="sugerir__nota">Se abre GitHub para enviar tu sugerencia (necesitas una cuenta gratuita).</p>
+      <p class="sugerir__respaldo" id="sugerir-respaldo" role="status" hidden></p>
+    </form>
   </dialog>
 
   <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
