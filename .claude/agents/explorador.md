@@ -15,6 +15,9 @@ Solo editas senales/candidatos.json. Nunca tocas data/ ni el sitio.
 - Listas y prensa: "mejores bares de salsa en Bogotá", "bares de música colombiana Bogotá", "dónde bailar
   champeta / cumbia / bullerengue en Bogotá", con el año en curso; guías (Time Out, Bacánika, Shock,
   Cartel Urbano, El Tiempo, El Espectador, Vice, blogs y foros como Reddit r/Bogota).
+- Salas independientes (prioridad del dueño): espacios culturales, salas de concierto pequeñas, casas
+  culturales y bares-escenario que programan músicas colombianas, afro y latinoamericanas en vivo, como
+  A Seis Manos o Matik-Matik. Revisar su agenda cada día y buscar salas nuevas de ese tipo cada semana.
 - Mapas y reseñas: Google Maps, TripAdvisor, Wanderlog (para nombres nuevos y si siguen abiertos).
 - Reportes de usuarios: issues abiertos del repositorio, que se leen sin sesión con
   `curl -s "https://api.github.com/repos/edgarhelou-del/rumba-bogota/issues?state=open"`.
@@ -37,3 +40,11 @@ Nunca subas de nivel una inferencia sin evidencia. Las descripciones van redacta
 Registra todo en senales/candidatos.json (ver senales/LEEME.md). Al terminar, entrega al director la
 lista de candidatos con estado "confirmado" y su evidencia: el backend los agrega a data/ siguiendo
 data/ESQUEMA.md y cambia su estado a "integrado".
+
+## Lo que más ha rendido (primera exploración, 2026-12-08)
+1. PDFs y páginas oficiales de rutas y programas culturales (Secretaría de Cultura, FUGA, Idartes): nombran salas
+   independientes con fechas. Buscar `filetype:pdf programación` + "Bogotá" + mes.
+2. Agendas especializadas: agenda de 120dB, hardsalsabogota.com.
+3. WebSearch en modo "extended" para las búsquedas clave de cada día.
+Rindieron poco: `site:instagram.com`, `site:tiktok.com` y `site:facebook.com` (casi nada indexado) y las listas de
+prensa (muchos lugares cerrados). Úsalas, pero no como fuente principal.

@@ -1,1 +1,1918 @@
-[]
+[
+  {
+    "id": "matik-matik",
+    "clase": "lugar",
+    "nombre": "Matik-Matik",
+    "hipotesis": "Escenario independiente en Quinta Camacho (Chapinero), Cra. 11 #67-20. Programación ecléctica (jazz, experimental) con noches de músicas colombianas y latinoamericanas: estudiantina/andina reinterpretada, tropical psicodélico y DJ bailables los viernes. Tipo: escenario.",
+    "generos_probables": [
+      "andina",
+      "cumbia"
+    ],
+    "senales": [
+      {
+        "url": "https://culturarecreacionydeporte.gov.co/sites/default/files/2026-10/cultura_carrusel_10_rutas_musica_1.pdf",
+        "plataforma": "otro",
+        "fecha": "2026-10",
+        "nota": "Secretaría de Cultura: Matik Matik es sede del circuito 'Alta Noche' (Chapinero), rutas 24/7 oct–nov 2026"
+      },
+      {
+        "url": "https://www.120dbbogota.com/post/agenda-semanal-120db-bogot%C3%A1-7-de-diciembre-a-13-de-diciembre",
+        "plataforma": "prensa",
+        "fecha": "2026-12-07",
+        "nota": "Agenda 120dB: 9 dic Sol de Lluvia (indie latinoamericano); 11 dic Los Cotopla Boys con la Nueva Estudiantina Electrónica"
+      },
+      {
+        "url": "https://wanderlog.com/place/details/2154959/matik-matik",
+        "plataforma": "maps",
+        "fecha": "2026-11-17",
+        "nota": "Abierto, 4,5/733 reseñas; menciona música tradicional colombiana, tropical psicodélico, bandas bailables los viernes; web matik-matik.org"
+      },
+      {
+        "url": "https://blog.symphonic.com/2025/09/25/the-best-bogota-music-venues-to-perform-at-2/",
+        "plataforma": "prensa",
+        "fecha": "2025-09-25",
+        "nota": "Lo lista entre las salas de música en vivo de Bogotá"
+      },
+      {
+        "url": "https://canaltrece.com.co/noticias/matik-matik-bogota-bar-eventos-instagram/",
+        "plataforma": "prensa",
+        "fecha": "2018-11-23",
+        "nota": "Música de vanguardia con 'influencias folclóricas'"
+      }
+    ],
+    "evidencia": [
+      "https://culturarecreacionydeporte.gov.co/sites/default/files/2026-10/cultura_carrusel_10_rutas_musica_1.pdf",
+      "https://www.120dbbogota.com/post/agenda-semanal-120db-bogot%C3%A1-7-de-diciembre-a-13-de-diciembre",
+      "https://wanderlog.com/place/details/2154959/matik-matik"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Vigente (evento oficial en ruta distrital oct–nov 2026 + agenda de dic 2026 + ficha maps). Ojo: el eje del lugar es lo experimental; los géneros de la guía aparecen como parte de una programación ecléctica. No se pudo abrir matik-matik.org (requería aprobación)."
+  },
+  {
+    "id": "a-seis-manos",
+    "clase": "lugar",
+    "nombre": "A Seis Manos",
+    "hipotesis": "Escenario, restaurante y espacio cultural independiente (desde 2008) en el centro, Calle 22 #8-60 (Santa Fe). Programa conciertos de salsa, jazz latino, gaitas, Pacífico y vallenato junto con rock, electrónica y vinilo. Tipo: escenario.",
+    "generos_probables": [
+      "salsa",
+      "caribe",
+      "currulao"
+    ],
+    "senales": [
+      {
+        "url": "https://culturarecreacionydeporte.gov.co/sites/default/files/2026-10/cultura_carrusel_10_rutas_musica_1.pdf",
+        "plataforma": "otro",
+        "fecha": "2026-10",
+        "nota": "Secretaría de Cultura: sede del circuito 'Bogotá Distrito Carnaval' con Gaiteros de San Jacinto, Shay Sinisterra (Pacífico), vallenato y jazz latino"
+      },
+      {
+        "url": "https://fuga.gov.co/sites/default/files/PROGRAMACI%C3%93N%20TARDEANDO%20EL%20CENTRO%20%20-%20Agosto2026.docx.pdf",
+        "plataforma": "otro",
+        "fecha": "2026-08",
+        "nota": "FUGA 'Tardeando el Centro': Amalgama (jazz y salsa), Rey Vallenato Jhon Mario Moreno"
+      },
+      {
+        "url": "https://www.bandsintown.com/e/108774954-dimitri-y-las-brujas-at-a-seis-manos",
+        "plataforma": "otro",
+        "fecha": "2026-10-10",
+        "nota": "Concierto 10 oct 2026"
+      },
+      {
+        "url": "https://ra.co/events/2571147",
+        "plataforma": "otro",
+        "fecha": "2026-11-07",
+        "nota": "Residencia de vinilo (techno) 7 nov 2026: sigue activo"
+      },
+      {
+        "url": "https://www.tripadvisor.co.uk/Restaurant_Review-g294074-d3752815-Reviews-A_Seis_Manos-Bogota.html",
+        "plataforma": "maps",
+        "fecha": "2026-03",
+        "nota": "Reseña de mar 2026; horario lun–sáb"
+      },
+      {
+        "url": "https://thebogotapost.com/?p=9540",
+        "plataforma": "prensa",
+        "fecha": "2016-02-15",
+        "nota": "Salsa, tropical, jazz, rock, soul y electrónica"
+      }
+    ],
+    "evidencia": [
+      "https://culturarecreacionydeporte.gov.co/sites/default/files/2026-10/cultura_carrusel_10_rutas_musica_1.pdf",
+      "https://fuga.gov.co/sites/default/files/PROGRAMACI%C3%93N%20TARDEANDO%20EL%20CENTRO%20%20-%20Agosto2026.docx.pdf",
+      "https://ra.co/events/2571147"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Vigente. Programación ecléctica: los géneros de la guía son parte, no el eje. No se encontró programación de diciembre 2026 (Songkick: 0 próximos); revisar sus redes."
+  },
+  {
+    "id": "casa-kilele",
+    "clase": "lugar",
+    "nombre": "Casa Kilele",
+    "hipotesis": "Casa cultural independiente (desde 2014) en barrio Armenia (Teusaquillo), Calle 28A #16A-31, con conciertos íntimos; parte del 'Circuito Musical Diáspora Cultural'. Músicas latinoamericanas, afrolatinas y de raíz del sur del país (Nariño, marimba de Tumaco). Tipo: escenario.",
+    "generos_probables": [
+      "currulao",
+      "andina"
+    ],
+    "senales": [
+      {
+        "url": "https://www.casakilele.com/agenda-cultural",
+        "plataforma": "otro",
+        "fecha": "2026-12-08",
+        "nota": "Web oficial: agenda vigente (cine 10 dic; conciertos feb 2027). Ningún concierto entre 11 dic y 7 ene"
+      },
+      {
+        "url": "https://culturarecreacionydeporte.gov.co/sites/default/files/2026-10/cultura_carrusel_10_rutas_musica_1.pdf",
+        "plataforma": "otro",
+        "fecha": "2026-10",
+        "nota": "Secretaría de Cultura: sede del 'Circuito Musical Diáspora Cultural' (oct–nov 2026)"
+      },
+      {
+        "url": "https://bogota.gov.co/que-hacer/cultura/concierto-de-camilo-ibarra-en-bogota-casa-kilele-junio-18-2026",
+        "plataforma": "prensa",
+        "fecha": "2026-06-10",
+        "nota": "Camilo Ibarra Trío: jazz con músicas tradicionales del sur (Nariño), 18 jun 2026"
+      },
+      {
+        "url": "https://bogota.gov.co/que-hacer/cultura/planes-bogota-concierto-lo-mejor-de-caetano-veloso-y-gilberto-gil",
+        "plataforma": "prensa",
+        "fecha": "2026-04-13",
+        "nota": "'Casa Kilele – Casa Cultural'; MPB 16 abr 2026"
+      },
+      {
+        "url": "https://bogota.gov.co/que-hacer/cultura/concierto-en-bogota-del-cantante-mateo-en-casa-kilele-febrero-27-2026",
+        "plataforma": "prensa",
+        "fecha": "2026-02",
+        "nota": "Mateo: pop-rock con influencias afrolatinas"
+      },
+      {
+        "url": "https://www.bogotamusicmarket.com/en/profesionales/industry-agent/2026/casa-kilele",
+        "plataforma": "otro",
+        "fecha": "2026",
+        "nota": "BOmm 2026: espacio independiente desde 2014, +1.200 conciertos"
+      },
+      {
+        "url": "https://www.casakilele.com/events/musica-taller-de-musicas-y-de-marimba-percusion-y-canto",
+        "plataforma": "otro",
+        "fecha": "2019-10-12",
+        "nota": "Taller de marimba con grupo de Tumaco (2019)"
+      }
+    ],
+    "evidencia": [
+      "https://www.casakilele.com/agenda-cultural",
+      "https://culturarecreacionydeporte.gov.co/sites/default/files/2026-10/cultura_carrusel_10_rutas_musica_1.pdf",
+      "https://bogota.gov.co/que-hacer/cultura/concierto-de-camilo-ibarra-en-bogota-casa-kilele-junio-18-2026"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Vigente y con ubicación segura. El encaje de género es parcial: en 2026 no aparece programación específica de Pacífico/currulao (solo raíz nariñense y afrolatina). Diciembre: solo cine el 10 dic."
+  },
+  {
+    "id": "chaney",
+    "clase": "lugar",
+    "nombre": "Chaney",
+    "hipotesis": "Bar de salsa con sedes en Galerías/Teusaquillo (Cra. 27 #52-61) y en la Cra. 60 #12-84; viernes y sábado 6 p. m.–3 a. m.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://hardsalsabogota.com/bares-salsa/",
+        "plataforma": "otro",
+        "fecha": "2026-11",
+        "nota": "Guía Hard Salsa Bogotá: Chaney, Cra. 60 #12-84, vie–sáb"
+      },
+      {
+        "url": "https://culturarecreacionydeporte.gov.co/sites/default/files/2026-10/cultura_carrusel_10_rutas_musica_1.pdf",
+        "plataforma": "otro",
+        "fecha": "2026-10",
+        "nota": "Secretaría de Cultura: Chaney (Cra. 27 #52-61, Teusaquillo) sede de 'Al cuerpo la música que pida 2: La ruta pagana' (tropical)"
+      }
+    ],
+    "evidencia": [
+      "https://hardsalsabogota.com/bares-salsa/",
+      "https://culturarecreacionydeporte.gov.co/sites/default/files/2026-10/cultura_carrusel_10_rutas_musica_1.pdf"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Dos fuentes recientes independientes coinciden. Verificar cuál de las dos direcciones es la sede principal o si hay dos sedes. Integrado con direccion null: no se resolvió entre Cra. 27 #52-61 (Secretaría de Cultura, oct 2026) y Cra. 60 #12-84 (Hard Salsa, nov 2026; mismo teléfono que La Diez Salsa). Zona Teusaquillo según la fuente oficial."
+  },
+  {
+    "id": "semillero-de-bullerengue",
+    "clase": "lugar",
+    "nombre": "Semillero de Bullerengue de Bogotá (casa)",
+    "hipotesis": "Casa cultural en Teusaquillo, sede del Semillero de Bullerengue: ruedas de bullerengue, formación y encuentros con cocina caribe/pacífica.",
+    "generos_probables": [
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://www.regioncaribe.org/post/entre-tambores-memorias-y-comida-se-entrelaz%C3%B3-el-pac%C3%ADfico-y-el-caribe-en-bogot%C3%A1",
+        "plataforma": "prensa",
+        "fecha": "2026-05-21",
+        "nota": "Encuentro de tambores en la casa del Semillero en Teusaquillo"
+      },
+      {
+        "url": "https://bogota.gov.co/que-hacer/cultura/programacion-de-musica-en-vivo-de-bogota-24/7-para-diciembre-de-2025",
+        "plataforma": "otro",
+        "fecha": "2025-12",
+        "nota": "Programa 24/7: 'Casa Semillero del Bullerengue' (Teusaquillo) como sede"
+      },
+      {
+        "url": "https://www.instagram.com/semillerodebullerenguebogota/",
+        "plataforma": "instagram",
+        "fecha": "2026",
+        "nota": "Cuenta @semillerodebullerenguebogota (no legible)"
+      }
+    ],
+    "evidencia": [
+      "https://www.regioncaribe.org/post/entre-tambores-memorias-y-comida-se-entrelaz%C3%B3-el-pac%C3%ADfico-y-el-caribe-en-bogot%C3%A1",
+      "https://bogota.gov.co/que-hacer/cultura/programacion-de-musica-en-vivo-de-bogota-24/7-para-diciembre-de-2025"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Dos fuentes recientes. Falta dirección exacta y horario de ruedas abiertas (posiblemente es más formación que bar). Integrado con direccion null (ninguna fuente da la dirección)."
+  },
+  {
+    "id": "evento-navidad-villa-aranjuez-2026",
+    "clase": "evento",
+    "nombre": "Navidad es Cultura: La música se toma los parques (Villa Aranjuez, Usaquén)",
+    "hipotesis": "Tarimas bailables gratis 11–13 dic 2026, 2–10 p. m., Parque Villa Aranjuez (Calle 165B con Tv. 13D), con La 33 (salsa), Los 50 de Joselito y Orquesta María Canela.",
+    "generos_probables": [
+      "salsa",
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-navidad-parques-villa-aranjuez-y-alcala-usaquen-bogota",
+        "plataforma": "prensa",
+        "fecha": "2026-12",
+        "nota": "Alcaldía: fechas, horario, artistas"
+      }
+    ],
+    "evidencia": [
+      "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-navidad-parques-villa-aranjuez-y-alcala-usaquen-bogota"
+    ],
+    "confianza": "alta",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "No integrado: la fuente oficial confirma fechas (11–13 dic), horario y dirección, pero no dice en cuál de los dos parques de Usaquén (Villa Aranjuez o Alcalá, 18–20 dic) toca La 33 ni el género de cada tarima ('música navideña'). Falta programación por parque y día."
+  },
+  {
+    "id": "evento-punto-bare-ano-nuevo-gcl93",
+    "clase": "evento",
+    "nombre": "Fiesta de Año Nuevo con Punto Baré Orquesta (Galería Café Libro Parque 93)",
+    "hipotesis": "31 dic 2026, 10:30 p. m., Galería Café Libro Parque 93 (lugar ya en catálogo; el evento no está en eventos.json).",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://www.salsavida.com/event/colombia/bogota/fiesta-de-ano-nuevo-with-punto-bare-orquesta/",
+        "plataforma": "otro",
+        "fecha": "2026-12",
+        "nota": "SalsaVida con enlace a PULEP"
+      },
+      {
+        "url": "https://pulepapp.mincultura.gov.co/Informespublicos/EventoFichap/288861",
+        "plataforma": "otro",
+        "fecha": "2026",
+        "nota": "Registro PULEP (boletería oficial)"
+      }
+    ],
+    "evidencia": [
+      "https://pulepapp.mincultura.gov.co/Informespublicos/EventoFichap/288861"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Lugar en catálogo; se reporta porque falta el evento del 31 dic."
+  },
+  {
+    "id": "evento-cotopla-boys-matik",
+    "clase": "evento",
+    "nombre": "Los Cotopla Boys con la Nueva Estudiantina Electrónica (Matik-Matik)",
+    "hipotesis": "Concierto 11 dic 2026 en Matik-Matik: estudiantina andina electrónica, música popular festiva.",
+    "generos_probables": [
+      "andina"
+    ],
+    "senales": [
+      {
+        "url": "https://www.120dbbogota.com/post/agenda-semanal-120db-bogot%C3%A1-7-de-diciembre-a-13-de-diciembre",
+        "plataforma": "prensa",
+        "fecha": "2026-12-07",
+        "nota": "Agenda 120dB; boletas por Nequi, sin hora"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "integrado",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Una fuente (agenda 120dB). Falta hora y confirmación del lugar/artista. Depende de integrar Matik-Matik. Integrado por pedido del director con la agenda 120dB como fuente; género cumbia (Radio Nacional describe a Los Cotopla Boyz como cumbia millennial)."
+  },
+  {
+    "id": "evento-muchacumbia-latino-power",
+    "clase": "evento",
+    "nombre": "MUCHACUMBIA FEST 2026 (Latino Power)",
+    "hipotesis": "11 dic 2026, 9 p. m., Latino Power (Calle 58 #13-88): Turbo Sonidero, Negro Dub, Orihuela MSS, Melaninas y otros.",
+    "generos_probables": [
+      "cumbia"
+    ],
+    "senales": [
+      {
+        "url": "https://www.120dbbogota.com/post/agenda-semanal-120db-bogot%C3%A1-7-de-diciembre-a-13-de-diciembre",
+        "plataforma": "prensa",
+        "fecha": "2026-12-07",
+        "nota": "Agenda 120dB"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Lugar ya en catálogo; evento con una sola fuente. Buscar cuenta de Latino Power."
+  },
+  {
+    "id": "el-panteon-de-la-salsa",
+    "clase": "lugar",
+    "nombre": "El Panteón de la Salsa",
+    "hipotesis": "Salsoteca clásica del sur (Kennedy), Cra. 71D #2A-13 Sur, vie–sáb, desde 1995, solo efectivo.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://hardsalsabogota.com/bares-salsa/",
+        "plataforma": "otro",
+        "fecha": "2026-11",
+        "nota": "Guía Hard Salsa"
+      },
+      {
+        "url": "https://www.pulzo.com/vivir-bien/donde-salir-bailar-salsa-bogota-estos-mejores-lugares-para-hacerlo-PP3733584",
+        "plataforma": "prensa",
+        "fecha": "2024-06-21",
+        "nota": "Pulzo lo lista"
+      },
+      {
+        "url": "https://www.waze.com/es/live-map/directions/co/cundinamarca/bogota/el-panteon-de-la-salsa?to=place.ChIJZQZjsbCeP44RWFWeGl3SqfU",
+        "plataforma": "maps",
+        "fecha": "",
+        "nota": "Ficha en Waze con la dirección"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Hard Salsa (reciente) + Pulzo (2024, >12 meses). Muy probable; falta una segunda fuente de 2026."
+  },
+  {
+    "id": "habana-93",
+    "clase": "lugar",
+    "nombre": "Habana 93",
+    "hipotesis": "Bar de salsa con música en vivo vie–sáb en el norte (Calle 93A #11-47 según Hard Salsa; Cra. 14 #82-42 según Pulzo).",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://hardsalsabogota.com/bares-salsa/",
+        "plataforma": "otro",
+        "fecha": "2026-11",
+        "nota": "Jue–dom, en vivo vie–sáb"
+      },
+      {
+        "url": "https://www.pulzo.com/vivir-bien/donde-salir-bailar-salsa-bogota-estos-mejores-lugares-para-hacerlo-PP3733584",
+        "plataforma": "prensa",
+        "fecha": "2024-06-21",
+        "nota": "Pulzo"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Direcciones no coinciden; segunda fuente de 2024."
+  },
+  {
+    "id": "mulenze",
+    "clase": "lugar",
+    "nombre": "Mulenze Salsa Club",
+    "hipotesis": "Bar de salsa en Chapinero, Cra. 7 #50-61, vie–sáb.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://hardsalsabogota.com/bares-salsa/",
+        "plataforma": "otro",
+        "fecha": "2026-11",
+        "nota": "Guía Hard Salsa"
+      },
+      {
+        "url": "https://pulsin.app/venue/mulenze-salsa-club",
+        "plataforma": "otro",
+        "fecha": "",
+        "nota": "Ficha en Pulsin (no abrió)"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
+  },
+  {
+    "id": "bilongo",
+    "clase": "lugar",
+    "nombre": "Bilongo",
+    "hipotesis": "Bar de salsa en Chapinero Alto, Calle 69A #4-93, mié–sáb.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://hardsalsabogota.com/bares-salsa/",
+        "plataforma": "otro",
+        "fecha": "2026-11",
+        "nota": "Guía Hard Salsa"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
+  },
+  {
+    "id": "el-raton-salsa-club",
+    "clase": "lugar",
+    "nombre": "El Ratón Salsa Club",
+    "hipotesis": "Bar de salsa en la Zona Rosa, Cra. 14A #82-14, jue–sáb 8 p. m.–3 a. m.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://hardsalsabogota.com/bares-salsa/",
+        "plataforma": "otro",
+        "fecha": "2026-11",
+        "nota": "Guía Hard Salsa"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
+  },
+  {
+    "id": "la-diez-salsa",
+    "clase": "lugar",
+    "nombre": "La Diez Salsa",
+    "hipotesis": "Bar de salsa con dos sedes: Cra. 60 #12-92 (Puente Aranda) y Cra. 19A #116-19 (Usaquén).",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://hardsalsabogota.com/bares-salsa/",
+        "plataforma": "otro",
+        "fecha": "2026-11",
+        "nota": "Guía Hard Salsa"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
+  },
+  {
+    "id": "siguelo",
+    "clase": "lugar",
+    "nombre": "Síguelo",
+    "hipotesis": "Salsoteca del sur, Av. Primero de Mayo #69C-44, piso 2 (Kennedy), vie–sáb.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://hardsalsabogota.com/bares-salsa/",
+        "plataforma": "otro",
+        "fecha": "2026-11",
+        "nota": "Guía Hard Salsa"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
+  },
+  {
+    "id": "bulevar-salsa-bar-chapinero",
+    "clase": "lugar",
+    "nombre": "Bulevar Salsa Bar (sede Chapinero)",
+    "hipotesis": "Sede de Bulevar en Calle 51 #7-57 (Chapinero); la de Cra. 13 #82-37 podría ser el Bulevar Rooftop ya catalogado.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://hardsalsabogota.com/bares-salsa/",
+        "plataforma": "otro",
+        "fecha": "2026-11",
+        "nota": "Guía Hard Salsa: dos sedes"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Verificar si es la misma marca que bulevar-rooftop y si la sede de Chapinero sigue abierta."
+  },
+  {
+    "id": "pachanga-y-pochola",
+    "clase": "lugar",
+    "nombre": "Pachanga y Pochola",
+    "hipotesis": "Salsoteca clásica (desde 1988), hoy en Calle 73 #14-53, vie–sáb 8 p. m.–5 a. m.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://hardsalsabogota.com/bares-salsa/",
+        "plataforma": "otro",
+        "fecha": "2026-11",
+        "nota": "Guía Hard Salsa: Calle 73"
+      },
+      {
+        "url": "https://bogota.gov.co/mi-ciudad/cultura-deporte-y-recreacion/donde-bailar-salsa-en-bogota",
+        "plataforma": "prensa",
+        "fecha": "2018-12-11",
+        "nota": "Sede Galerías (vieja)"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Segunda fuente antigua y con otra dirección."
+  },
+  {
+    "id": "el-candelario",
+    "clase": "lugar",
+    "nombre": "El Candelario",
+    "hipotesis": "Bar-restaurante de La Candelaria con salsa y merengue de noche (vie–dom); sede del circuito 'Fusiones de músicas contemporáneas'.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://wanderlog.com/place/details/1464521",
+        "plataforma": "maps",
+        "fecha": "2026-11-08",
+        "nota": "4,4/2.999 reseñas; salsa, merengue; Cl. 12B #4-94"
+      },
+      {
+        "url": "https://culturarecreacionydeporte.gov.co/sites/default/files/2026-10/cultura_carrusel_10_rutas_musica_1.pdf",
+        "plataforma": "otro",
+        "fecha": "2026-10",
+        "nota": "Ruta Candelaria: 'Candelario', Cra. 5 #12B-14"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Existe y está activo, pero la salsa solo la menciona maps y las direcciones difieren."
+  },
+  {
+    "id": "tributo-salsa-y-jazz",
+    "clase": "lugar",
+    "nombre": "Tributo Salsa y Jazz",
+    "hipotesis": "Bar de salsa, jazz y ritmos caribeños en vivo, El Encanto (Engativá), Cra. 72 #64C-97.",
+    "generos_probables": [
+      "salsa",
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://eventario.co/places/tributo-salsa-y-jazz/",
+        "plataforma": "otro",
+        "fecha": "2026",
+        "nota": "Eventario: sin eventos próximos"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
+  },
+  {
+    "id": "pedro-mandinga-rum-bar",
+    "clase": "lugar",
+    "nombre": "Pedro Mandinga Rum Bar",
+    "hipotesis": "Bar de ron en Usaquén (Calle 117 #6A-05) con ambiente de salsa y son cubano.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://bogota.gov.co/sites/default/files/2026-06/CulturaDirectorioMundialista2026.pdf",
+        "plataforma": "otro",
+        "fecha": "2026-06",
+        "nota": "Directorio de distritos creativos (Alcaldía)"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
+  },
+  {
+    "id": "pacha-wasi",
+    "clase": "lugar",
+    "nombre": "Pacha Wasi Casa Cultural",
+    "hipotesis": "Casa cultural en La Candelaria (Cra. 3 #12C-82) con música latinoamericana y andina en vivo. Tipo: escenario.",
+    "generos_probables": [
+      "andina"
+    ],
+    "senales": [
+      {
+        "url": "https://bogota.gov.co/sites/default/files/2026-06/CulturaDirectorioMundialista2026.pdf",
+        "plataforma": "otro",
+        "fecha": "2026-06",
+        "nota": "Directorio Alcaldía"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
+  },
+  {
+    "id": "alpamanda",
+    "clase": "lugar",
+    "nombre": "Alpamanda Rock / Peña Alpamanda",
+    "hipotesis": "Bar y peña en La Candelaria (Cra. 4 #19-56, locales 107 y 109) con música andina en vivo.",
+    "generos_probables": [
+      "andina"
+    ],
+    "senales": [
+      {
+        "url": "https://bogota.gov.co/sites/default/files/2026-06/CulturaDirectorioMundialista2026.pdf",
+        "plataforma": "otro",
+        "fecha": "2026-06",
+        "nota": "Directorio Alcaldía"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
+  },
+  {
+    "id": "pulso-cafe-bar",
+    "clase": "lugar",
+    "nombre": "Pulso Café Bar",
+    "hipotesis": "Café bar en Zibo (Puente Aranda), Cra. 56 #5A-10, con música latinoamericana y andina en vivo.",
+    "generos_probables": [
+      "andina"
+    ],
+    "senales": [
+      {
+        "url": "https://bogota.gov.co/sites/default/files/2026-06/CulturaDirectorioMundialista2026.pdf",
+        "plataforma": "otro",
+        "fecha": "2026-06",
+        "nota": "Directorio Alcaldía"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
+  },
+  {
+    "id": "capital-live-concerts",
+    "clase": "lugar",
+    "nombre": "Capital Live Concerts",
+    "hipotesis": "Sala de conciertos en Chapinero (Cra. 13 #48-90) que ha programado fiestas de salsa y cumbia (Frente Cumbiero, La Pambelé). Tipo: escenario.",
+    "generos_probables": [
+      "salsa",
+      "cumbia"
+    ],
+    "senales": [
+      {
+        "url": "https://www.qhubobogota.com/zona-rosa/circuito-bajo-chapinero/",
+        "plataforma": "prensa",
+        "fecha": "2026-03",
+        "nota": "Cierre del Circuito Bajo Chapinero con salsa y cumbia"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
+  },
+  {
+    "id": "teatro-acto-latino",
+    "clase": "lugar",
+    "nombre": "Teatro Acto Latino",
+    "hipotesis": "Sala independiente en Teusaquillo (Cra. 16 #58A-55) con conciertos ocasionales de folclor colombiano. Tipo: escenario.",
+    "generos_probables": [
+      "andina"
+    ],
+    "senales": [
+      {
+        "url": "https://bogota.gov.co/que-hacer/cultura/planes-bogota-concierto-herencias-en-teatro-acto-latino-marzo-7-2026",
+        "plataforma": "prensa",
+        "fecha": "2026-03",
+        "nota": "Concierto 'Herencias', músicas tradicionales"
+      },
+      {
+        "url": "https://canaltrece.com.co/noticias/bogota-activa-rutas-culturales-24-7-con-15-circuitos-musicales/",
+        "plataforma": "prensa",
+        "fecha": "2026-02",
+        "nota": "Acto Latino en 'tradiciones colombianas' (Libélula Dorada)"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Existe; falta ver si programa estos géneros con regularidad."
+  },
+  {
+    "id": "espacio-kb",
+    "clase": "lugar",
+    "nombre": "Espacio KB",
+    "hipotesis": "Espacio cultural en San Felipe (Calle 74 #22-20) con noches de salsa ('El cartel de la salsa', velitas 2025). Tipo: escenario.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://bogota.gov.co/que-hacer/cultura/programacion-de-musica-en-vivo-de-bogota-24/7-para-diciembre-de-2025",
+        "plataforma": "otro",
+        "fecha": "2025-12",
+        "nota": "Programa 24/7"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
+  },
+  {
+    "id": "la-piel-roja",
+    "clase": "lugar",
+    "nombre": "La Piel Roja",
+    "hipotesis": "Bar del centro (Tv. 6 #27-57) en la ruta 'Bogotá Distrito Carnaval' (gaitas, Pacífico, vallenato).",
+    "generos_probables": [
+      "caribe",
+      "currulao"
+    ],
+    "senales": [
+      {
+        "url": "https://culturarecreacionydeporte.gov.co/sites/default/files/2026-10/cultura_carrusel_10_rutas_musica_1.pdf",
+        "plataforma": "otro",
+        "fecha": "2026-10",
+        "nota": "Sede de la ruta; no se sabe qué artista tocó allí"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
+  },
+  {
+    "id": "evento-navidad-colombiana-monserrate",
+    "clase": "evento",
+    "nombre": "evento: 'Navidad a la colombiana' (Monserrate)",
+    "hipotesis": "Muestra de danza de los países andinos 12 y 19 dic 2026 y 9 ene 2027 en el Cerro de Monserrate.",
+    "generos_probables": [
+      "andina"
+    ],
+    "senales": [
+      {
+        "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-11/planes-y-eventos-imperdibles-en-bogota-noviembre-27-diciembre-3-2026",
+        "plataforma": "prensa",
+        "fecha": "2026-11",
+        "nota": "Imperdibles Alcaldía"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Es danza, no está claro que haya música andina colombiana en vivo; falta hora."
+  },
+  {
+    "id": "boogaloop",
+    "clase": "lugar",
+    "nombre": "Boogaloop",
+    "hipotesis": "Bar-discoteca en Chapinero con bandas tradicionales y DJ de champeta, cumbia y vallenato.",
+    "generos_probables": [
+      "caribe",
+      "cumbia"
+    ],
+    "senales": [
+      {
+        "url": "https://theculturetrip.com/south-america/colombia/articles/the-best-clubs-for-traditional-music-in-colombia",
+        "plataforma": "prensa",
+        "fecha": "",
+        "nota": "Culture Trip sin fecha"
+      },
+      {
+        "url": "https://radionica.rocks/analisis/ecos-de-la-noche-lugares-que-han-forjado-la-cultura-bogotana",
+        "plataforma": "prensa",
+        "fecha": "2019-08-14",
+        "nota": "Mencionado entre lugares históricos"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Solo menciones viejas; verificar si sigue abierto."
+  },
+  {
+    "id": "el-bembe",
+    "clase": "lugar",
+    "nombre": "El Bembé",
+    "hipotesis": "Bar de salsa y comida caribe en La Macarena, Calle 27B #6-73.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://bogota.gov.co/mi-ciudad/cultura-deporte-y-recreacion/donde-bailar-salsa-en-bogota",
+        "plataforma": "prensa",
+        "fecha": "2018-12-11",
+        "nota": "Listado salsa 2018"
+      },
+      {
+        "url": "https://fodors.fodors.com/world/south-america/colombia/bogota/things-to-do/nightlife/reviews/el-bembe-285717940",
+        "plataforma": "prensa",
+        "fecha": "",
+        "nota": "Fodor's"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Solo fuentes viejas."
+  },
+  {
+    "id": "kbu-beach-bar",
+    "clase": "lugar",
+    "nombre": "KBU Beach Bar",
+    "hipotesis": "Bar en Bosa (Diagonal 69B Sur #78L-43) del circuito 'Roots & Caribbean Sessions' (incluye gaita).",
+    "generos_probables": [
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://culturarecreacionydeporte.gov.co/sites/default/files/2026-10/cultura_carrusel_10_rutas_musica_1.pdf",
+        "plataforma": "otro",
+        "fecha": "2026-10",
+        "nota": "Ruta Bosa: roots, reggae, caribe"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Eje reggae/roots; encaje de género dudoso."
+  },
+  {
+    "id": "kattharsis-bosa",
+    "clase": "lugar",
+    "nombre": "Kattharsis Arte Comida Ocio",
+    "hipotesis": "Espacio en Bosa (Calle 65F Sur #78K-58) en la ruta Roots & Caribbean.",
+    "generos_probables": [
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://culturarecreacionydeporte.gov.co/sites/default/files/2026-10/cultura_carrusel_10_rutas_musica_1.pdf",
+        "plataforma": "otro",
+        "fecha": "2026-10",
+        "nota": "Ruta Bosa"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Encaje dudoso."
+  },
+  {
+    "id": "libelula-dorada",
+    "clase": "lugar",
+    "nombre": "Libélula Dorada",
+    "hipotesis": "Bar-escenario de blues y jazz (Cra. 19 #51-69) con noches ocasionales de tradiciones colombianas.",
+    "generos_probables": [
+      "andina"
+    ],
+    "senales": [
+      {
+        "url": "https://canaltrece.com.co/noticias/bogota-activa-rutas-culturales-24-7-con-15-circuitos-musicales/",
+        "plataforma": "prensa",
+        "fecha": "2026-02",
+        "nota": "Noche de tradiciones colombianas con Acto Latino"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "El eje es blues/jazz."
+  },
+  {
+    "id": "casa-manigua-soul-45",
+    "clase": "lugar",
+    "nombre": "Casa Manigua / Bar Soul 45",
+    "hipotesis": "Espacios vecinos en Teusaquillo (Calle 45 #19-30/36) con 'Diversidad sonora'.",
+    "generos_probables": [],
+    "senales": [
+      {
+        "url": "https://canaltrece.com.co/noticias/bogota-activa-rutas-culturales-24-7-con-15-circuitos-musicales/",
+        "plataforma": "prensa",
+        "fecha": "2026-02",
+        "nota": "Ruta 24/7"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Géneros no especificados."
+  },
+  {
+    "id": "diosa-cerveceria",
+    "clase": "lugar",
+    "nombre": "Diosa Cervecería",
+    "hipotesis": "Cervecería-escenario en Teusaquillo (Cra. 19 #36-55), circuito Diáspora Cultural.",
+    "generos_probables": [],
+    "senales": [
+      {
+        "url": "https://culturarecreacionydeporte.gov.co/sites/default/files/2026-10/cultura_carrusel_10_rutas_musica_1.pdf",
+        "plataforma": "otro",
+        "fecha": "2026-10",
+        "nota": "Circuito Diáspora"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Géneros no especificados."
+  },
+  {
+    "id": "la-enredadera-kultural",
+    "clase": "lugar",
+    "nombre": "La Enredadera Kultural LEK",
+    "hipotesis": "Espacio cultural en el Centro Internacional.",
+    "generos_probables": [],
+    "senales": [
+      {
+        "url": "https://bogota.gov.co/que-hacer/cultura/programacion-de-musica-en-vivo-de-bogota-24/7-para-diciembre-de-2025",
+        "plataforma": "otro",
+        "fecha": "2025-12",
+        "nota": "Programa 24/7"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Géneros no especificados."
+  },
+  {
+    "id": "teatro-petra",
+    "clase": "lugar",
+    "nombre": "Teatro Petra",
+    "hipotesis": "Sala en Teusaquillo (Cra. 15 Bis #39-39), ruta 'La ruta pagana' (folclor, tropical).",
+    "generos_probables": [
+      "andina",
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://culturarecreacionydeporte.gov.co/sites/default/files/2026-10/cultura_carrusel_10_rutas_musica_1.pdf",
+        "plataforma": "otro",
+        "fecha": "2026-10",
+        "nota": "Ruta Teusaquillo"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Teatro; música ocasional."
+  },
+  {
+    "id": "el-colaboratorio",
+    "clase": "lugar",
+    "nombre": "El Colaboratorio",
+    "hipotesis": "Espacio en Teusaquillo (Calle 17 #32A-34), ruta 'La ruta pagana'.",
+    "generos_probables": [],
+    "senales": [
+      {
+        "url": "https://culturarecreacionydeporte.gov.co/sites/default/files/2026-10/cultura_carrusel_10_rutas_musica_1.pdf",
+        "plataforma": "otro",
+        "fecha": "2026-10",
+        "nota": "Ruta Teusaquillo"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Géneros no especificados."
+  },
+  {
+    "id": "micelio-de-fuego",
+    "clase": "lugar",
+    "nombre": "Casa Cultural Micelio de Fuego",
+    "hipotesis": "Casa cultural en Teusaquillo (Cl. 63A #17-17).",
+    "generos_probables": [],
+    "senales": [
+      {
+        "url": "https://culturarecreacionydeporte.gov.co/sites/default/files/2026-10/cultura_carrusel_10_rutas_musica_1.pdf",
+        "plataforma": "otro",
+        "fecha": "2026-10",
+        "nota": "Ruta 'La noche nos pertenece'"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Géneros no especificados."
+  },
+  {
+    "id": "espacio-cultural-ruda",
+    "clase": "lugar",
+    "nombre": "Espacio Cultural Ruda",
+    "hipotesis": "Espacio cultural en Teusaquillo (Cll. 45C #25-17).",
+    "generos_probables": [],
+    "senales": [
+      {
+        "url": "https://culturarecreacionydeporte.gov.co/sites/default/files/2026-10/cultura_carrusel_10_rutas_musica_1.pdf",
+        "plataforma": "otro",
+        "fecha": "2026-10",
+        "nota": "Ruta 'La noche nos pertenece'"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Géneros no especificados."
+  },
+  {
+    "id": "meeting-house",
+    "clase": "lugar",
+    "nombre": "Meeting House",
+    "hipotesis": "Espacio en Calle 32 #6B-43, piso 3, ruta 'Distrito Carnaval'.",
+    "generos_probables": [
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://culturarecreacionydeporte.gov.co/sites/default/files/2026-10/cultura_carrusel_10_rutas_musica_1.pdf",
+        "plataforma": "otro",
+        "fecha": "2026-10",
+        "nota": "Ruta Santa Fe"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "No se sabe qué tocó allí."
+  },
+  {
+    "id": "curandera-bar-de-viches",
+    "clase": "lugar",
+    "nombre": "Curandera Bar de Viches",
+    "hipotesis": "Bar de viche en San Felipe (Calle 74A #20C-59), posible ambientación del Pacífico.",
+    "generos_probables": [
+      "currulao"
+    ],
+    "senales": [
+      {
+        "url": "https://culturarecreacionydeporte.gov.co/sites/default/files/2025-10/directorio_crcuitosalternos_bog25_2.pdf",
+        "plataforma": "otro",
+        "fecha": "2025-10",
+        "nota": "Directorio circuitos alternos"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Sin evidencia de música en vivo."
+  },
+  {
+    "id": "cocodrilo-viche",
+    "clase": "lugar",
+    "nombre": "Cocodrilo",
+    "hipotesis": "Bar de viche y coctelería en Chapinero.",
+    "generos_probables": [
+      "currulao"
+    ],
+    "senales": [
+      {
+        "url": "https://www.larepublica.co/ocio/cocodrilo-cafe-viche-y-cocteles-de-autor-en-pleno-corazon-de-chapinero-3631512",
+        "plataforma": "prensa",
+        "fecha": "",
+        "nota": "La República"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Coctelería; sin música del Pacífico en vivo documentada."
+  },
+  {
+    "id": "cubanita",
+    "clase": "lugar",
+    "nombre": "Cubanita",
+    "hipotesis": "Restaurante-bar cubano en C.C. Gran Estación (Cra. 60 #24-09).",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://hardsalsabogota.com/bares-salsa/",
+        "plataforma": "otro",
+        "fecha": "2026-11",
+        "nota": "Guía Hard Salsa"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Parece más restaurante que pista."
+  },
+  {
+    "id": "centro-cultural-del-libro",
+    "clase": "lugar",
+    "nombre": "Centro Cultural del Libro",
+    "hipotesis": "Centro del libro y discos (Cra. 8A #15-63) con tardes de danza y carranga.",
+    "generos_probables": [
+      "andina"
+    ],
+    "senales": [
+      {
+        "url": "https://fuga.gov.co/sites/default/files/PROGRAMACI%C3%93N%20TARDEANDO%20EL%20CENTRO%20%20-%20Agosto2026.docx.pdf",
+        "plataforma": "otro",
+        "fecha": "2026-08",
+        "nota": "Mulatos de Colombia, Renato Carranga"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Actividad ocasional."
+  },
+  {
+    "id": "teatro-mayor-jmsd",
+    "clase": "lugar",
+    "nombre": "Teatro Mayor Julio Mario Santo Domingo",
+    "hipotesis": "Gran escenario en Suba con folclor colombiano en su programación.",
+    "generos_probables": [
+      "andina"
+    ],
+    "senales": [
+      {
+        "url": "https://www.uber.com/es-CO/blog/musica-en-vivo-bogota",
+        "plataforma": "prensa",
+        "fecha": "2019-08-29",
+        "nota": "Uber blog"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "No se buscaron fechas dic 2026; revisar cartelera."
+  },
+  {
+    "id": "casa-de-las-flores",
+    "clase": "lugar",
+    "nombre": "Casa de las Flores",
+    "hipotesis": "Espacio que hizo una 'Noche Caleña' (2 oct 2026).",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/planes-gratis-en-bogota-en-octubre-y-noviembre-2026-con-planes-24/7",
+        "plataforma": "prensa",
+        "fecha": "2026-09",
+        "nota": "Noche Caleña"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Un solo evento; falta dirección."
+  },
+  {
+    "id": "bar-salsa-cra4-cll17",
+    "clase": "lugar",
+    "nombre": "Bar de salsa sin nombre (Cra. 4 con Calle 17)",
+    "hipotesis": "Bar nuevo de salsa que abre los sábados de madrugada; cofundador Cristian Quevedo.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://www.eltiempo.com/bogota/es-un-mito-que-al-rolo-no-le-gusta-bailar-salsa-3545775",
+        "plataforma": "prensa",
+        "fecha": "2026-04-06",
+        "nota": "El Tiempo"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Falta el nombre."
+  },
+  {
+    "id": "evento-champetiza-fest-2026",
+    "clase": "evento",
+    "nombre": "Champetiza Fest Vol. 3 Bogotá 2026",
+    "hipotesis": "Festival de champeta en Bogotá 2026.",
+    "generos_probables": [
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://flowradio.fm/bogota-se-prepara-para-recibir-el-champetiza-fest-vol-3-bogota-2026-el-festival-insignia-de-la-champeta-en-colombia/",
+        "plataforma": "prensa",
+        "fecha": "2026",
+        "nota": "Flow Radio"
+      },
+      {
+        "url": "https://laguiacundinamarca.com/eventos/bogota-eventos/2026/05/bogota-vibra-con-la-champeta-champetiza-fest-2026-conecta-el-talento-urbano-con-la-region/",
+        "plataforma": "prensa",
+        "fecha": "2026-05",
+        "nota": ""
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Fecha no verificada; probablemente fuera de la ventana."
+  },
+  {
+    "id": "la-barra-del-negro-charly",
+    "clase": "lugar",
+    "nombre": "La Barra del Negro Charly",
+    "hipotesis": "Salsoteca activa hacia 2013 según 'Fuera zapato viejo' (IDPC), Cra. 17 #18-34 Sur, Restrepo.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://centrodocumentacion.idpc.gov.co/opac-tmpl/cendoc/apariencia%20cendoc/site/images/publicaciones/fuerazapatoweblj.pdf",
+        "plataforma": "prensa",
+        "fecha": "2013",
+        "nota": "Libro IDPC sobre salsotecas de Bogotá"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días."
+  },
+  {
+    "id": "palladium-restrepo",
+    "clase": "lugar",
+    "nombre": "El Palladium (Restrepo)",
+    "hipotesis": "Salsoteca activa hacia 2013 según 'Fuera zapato viejo' (IDPC), Calle 17 Sur #16-51.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://centrodocumentacion.idpc.gov.co/opac-tmpl/cendoc/apariencia%20cendoc/site/images/publicaciones/fuerazapatoweblj.pdf",
+        "plataforma": "prensa",
+        "fecha": "2013",
+        "nota": "Libro IDPC sobre salsotecas de Bogotá"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días."
+  },
+  {
+    "id": "rumbon-melon",
+    "clase": "lugar",
+    "nombre": "Rumbón Melón",
+    "hipotesis": "Salsoteca activa hacia 2013 según 'Fuera zapato viejo' (IDPC), Calle 17A #16-12 Sur, Restrepo.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://centrodocumentacion.idpc.gov.co/opac-tmpl/cendoc/apariencia%20cendoc/site/images/publicaciones/fuerazapatoweblj.pdf",
+        "plataforma": "prensa",
+        "fecha": "2013",
+        "nota": "Libro IDPC sobre salsotecas de Bogotá"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días."
+  },
+  {
+    "id": "rincon-cubano",
+    "clase": "lugar",
+    "nombre": "Rincón Cubano",
+    "hipotesis": "Salsoteca activa hacia 2013 según 'Fuera zapato viejo' (IDPC), Calle 19 con Cra. 4.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://centrodocumentacion.idpc.gov.co/opac-tmpl/cendoc/apariencia%20cendoc/site/images/publicaciones/fuerazapatoweblj.pdf",
+        "plataforma": "prensa",
+        "fecha": "2013",
+        "nota": "Libro IDPC sobre salsotecas de Bogotá"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días."
+  },
+  {
+    "id": "son-siboney",
+    "clase": "lugar",
+    "nombre": "Son Siboney",
+    "hipotesis": "Salsoteca activa hacia 2013 según 'Fuera zapato viejo' (IDPC), Calle 53 con Cra. 27, Galerías.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://centrodocumentacion.idpc.gov.co/opac-tmpl/cendoc/apariencia%20cendoc/site/images/publicaciones/fuerazapatoweblj.pdf",
+        "plataforma": "prensa",
+        "fecha": "2013",
+        "nota": "Libro IDPC sobre salsotecas de Bogotá"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días."
+  },
+  {
+    "id": "salome-pagana",
+    "clase": "lugar",
+    "nombre": "Salomé Pagana",
+    "hipotesis": "Salsoteca activa hacia 2013 según 'Fuera zapato viejo' (IDPC), Cra. 14A #82-16.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://centrodocumentacion.idpc.gov.co/opac-tmpl/cendoc/apariencia%20cendoc/site/images/publicaciones/fuerazapatoweblj.pdf",
+        "plataforma": "prensa",
+        "fecha": "2013",
+        "nota": "Libro IDPC sobre salsotecas de Bogotá"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días."
+  },
+  {
+    "id": "abuelo-pachanguero",
+    "clase": "lugar",
+    "nombre": "El Abuelo Pachanguero",
+    "hipotesis": "Salsoteca activa hacia 2013 según 'Fuera zapato viejo' (IDPC), Av. Primero de Mayo #71D-11.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://centrodocumentacion.idpc.gov.co/opac-tmpl/cendoc/apariencia%20cendoc/site/images/publicaciones/fuerazapatoweblj.pdf",
+        "plataforma": "prensa",
+        "fecha": "2013",
+        "nota": "Libro IDPC sobre salsotecas de Bogotá"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días."
+  },
+  {
+    "id": "boricua-podium",
+    "clase": "lugar",
+    "nombre": "Boricua / El Podium Salsa Bar",
+    "hipotesis": "Salsoteca activa hacia 2013 según 'Fuera zapato viejo' (IDPC), Calle 80 #68C-11, Engativá.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://centrodocumentacion.idpc.gov.co/opac-tmpl/cendoc/apariencia%20cendoc/site/images/publicaciones/fuerazapatoweblj.pdf",
+        "plataforma": "prensa",
+        "fecha": "2013",
+        "nota": "Libro IDPC sobre salsotecas de Bogotá"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días."
+  },
+  {
+    "id": "nabori-salsa-bar",
+    "clase": "lugar",
+    "nombre": "Naborí Salsa Bar",
+    "hipotesis": "Salsoteca activa hacia 2013 según 'Fuera zapato viejo' (IDPC), Cra. 109 #143-74, Suba.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://centrodocumentacion.idpc.gov.co/opac-tmpl/cendoc/apariencia%20cendoc/site/images/publicaciones/fuerazapatoweblj.pdf",
+        "plataforma": "prensa",
+        "fecha": "2013",
+        "nota": "Libro IDPC sobre salsotecas de Bogotá"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días."
+  },
+  {
+    "id": "el-titico",
+    "clase": "lugar",
+    "nombre": "El Titicó",
+    "hipotesis": "Salsoteca activa hacia 2013 según 'Fuera zapato viejo' (IDPC), Calle 64 #13-35, Chapinero.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://centrodocumentacion.idpc.gov.co/opac-tmpl/cendoc/apariencia%20cendoc/site/images/publicaciones/fuerazapatoweblj.pdf",
+        "plataforma": "prensa",
+        "fecha": "2013",
+        "nota": "Libro IDPC sobre salsotecas de Bogotá"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días."
+  },
+  {
+    "id": "son-salome",
+    "clase": "lugar",
+    "nombre": "Son Salomé",
+    "hipotesis": "Salsoteca de la Cra. 7 con Calle 40.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://travelstoke.matadornetwork.com/experiences/8KDjBmw9/closed-son-salome/",
+        "plataforma": "otro",
+        "fecha": "",
+        "nota": "Ficha marcada 'closed'"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "descartado",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Cerrado."
+  },
+  {
+    "id": "bar-continental",
+    "clase": "lugar",
+    "nombre": "Bar Continental",
+    "hipotesis": "Bar de salsa y ron en Chapinero (Cra. 8 #66-18).",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://wanderlog.com/place/details/2664154",
+        "plataforma": "maps",
+        "fecha": "2026-12-03",
+        "nota": "Cerrado permanentemente"
+      },
+      {
+        "url": "https://www.larepublica.co/ocio/bar-continental-un-plan-entre-ron-y-son-para-todos-los-amantes-de-la-sala-en-bogota-4232255",
+        "plataforma": "prensa",
+        "fecha": "2025-09-26",
+        "nota": "Nota de 2025"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "descartado",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Maps: cerrado permanentemente."
+  },
+  {
+    "id": "cuban-jazz-cafe",
+    "clase": "lugar",
+    "nombre": "Cuban Jazz Café",
+    "hipotesis": "Café cubano en La Candelaria.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://wanderlog.com/place/details/4000017/cuban-jazz-cafe-bogotá",
+        "plataforma": "maps",
+        "fecha": "2026-11-09",
+        "nota": "Cerrado permanentemente"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "descartado",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Cerrado."
+  },
+  {
+    "id": "el-pico-champeta",
+    "clase": "evento",
+    "nombre": "El Picó (fiesta Ron Santa Fe)",
+    "hipotesis": "Fiesta de champeta patrocinada.",
+    "generos_probables": [
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://www.vice.com/es/article/fiesta-champeta-bogota-pico-ron-santafe/",
+        "plataforma": "prensa",
+        "fecha": "2017-12-07",
+        "nota": "Vice"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "descartado",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Activación de marca de 2017, no es un lugar."
+  },
+  {
+    "id": "la-mecanica",
+    "clase": "lugar",
+    "nombre": "La Mecánica",
+    "hipotesis": "Sala de conciertos en Chapinero.",
+    "generos_probables": [],
+    "senales": [
+      {
+        "url": "https://canaltrece.com.co/noticias/la-mecanica-un-nuevo-punto-de-encuentro-cultural-y-urbano-en-bogota/",
+        "plataforma": "prensa",
+        "fecha": "2025-10-27",
+        "nota": "Rock, funk, hip hop, electrónica"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "descartado",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Géneros fuera de la guía."
+  },
+  {
+    "id": "asilo",
+    "clase": "lugar",
+    "nombre": "Asilo",
+    "hipotesis": "Bar en Teusaquillo.",
+    "generos_probables": [],
+    "senales": [
+      {
+        "url": "https://www.las2orillas.co/los-tres-mejores-bares-alternativos-en-bogota-que-le-haran-salir-de-la-rutina/",
+        "plataforma": "prensa",
+        "fecha": "",
+        "nota": "Postpunk, rock, disco"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "descartado",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Géneros fuera de la guía."
+  },
+  {
+    "id": "distrito-social",
+    "clase": "lugar",
+    "nombre": "Distrito Social",
+    "hipotesis": "Escuela/social de bachata.",
+    "generos_probables": [],
+    "senales": [
+      {
+        "url": "https://www.salsavida.com/?p=111808",
+        "plataforma": "otro",
+        "fecha": "2026-12",
+        "nota": "Bachatamanía 19 dic"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "descartado",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Bachata, fuera de la guía."
+  },
+  {
+    "id": "cuban-antifaz",
+    "clase": "lugar",
+    "nombre": "Antifaz",
+    "hipotesis": "Antiguo bar del centro con tandas de salsa.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://radionica.rocks/analisis/ecos-de-la-noche-lugares-que-han-forjado-la-cultura-bogotana",
+        "plataforma": "prensa",
+        "fecha": "2019-08-14",
+        "nota": "'Ya no existe'"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "descartado",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Cerrado."
+  },
+  {
+    "id": "evento-gran-fiesta-fin-de-ano-corferias",
+    "clase": "evento",
+    "nombre": "Gran Fiesta de Fin de Año (Corferias)",
+    "hipotesis": "Billo's, Wilfrido Vargas, Fruko, Corraleros.",
+    "generos_probables": [
+      "salsa",
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://www.noticiasrcn.com/tendencias/la-gran-fiesta-de-fin-de-ano-en-bogota-billo-s-caracas-boys-wilfrido-vargas-y-mas-artistas-confirmados-1058511",
+        "plataforma": "prensa",
+        "fecha": "2026-09-07",
+        "nota": "5 dic 2026"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "descartado",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Fecha (5 dic) fuera de la ventana."
+  },
+  {
+    "id": "evento-niche-sinfonico-2027",
+    "clase": "evento",
+    "nombre": "Niche Sinfónico (Movistar Arena)",
+    "hipotesis": "Concierto de salsa.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://www.publimetro.co/entretenimiento/2026/10/15/niche-sinfonico-anuncia-conciertos-en-bogota-y-medellin-para-2027-fechas-y-cuando-comprar-boletas/",
+        "plataforma": "prensa",
+        "fecha": "2026-10-15",
+        "nota": "16 abr 2027"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "descartado",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Fuera de la ventana."
+  },
+  {
+    "id": "evento-tunal-navidad",
+    "clase": "evento",
+    "nombre": "¿Qué le pasó a la Navidad? (Parque El Tunal)",
+    "hipotesis": "Espectáculo familiar 17–23 dic con salsa choke y cumbia.",
+    "generos_probables": [
+      "cumbia"
+    ],
+    "senales": [
+      {
+        "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/planes-gratis-en-bogota-de-navidad-es-cultura-2026-diciembre-11-al-23",
+        "plataforma": "prensa",
+        "fecha": "2026-12",
+        "nota": "Alcaldía"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "descartado",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Montaje teatral familiar, no una noche de género."
+  },
+  {
+    "id": "evento-grupo-bahia-delia",
+    "clase": "evento",
+    "nombre": "Grupo Bahía (Centro Nacional de las Artes)",
+    "hipotesis": "10 dic 2026.",
+    "generos_probables": [
+      "currulao"
+    ],
+    "senales": [
+      {
+        "url": "https://hardsalsabogota.com/calendario-salsero-bogota/",
+        "plataforma": "otro",
+        "fecha": "2026-12",
+        "nota": "Calendario Hard Salsa"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "descartado",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Ya está en eventos.json (Grupo Bahía 10 dic, teatro-colon)."
+  },
+  {
+    "id": "evento-gaitan-al-aire-60",
+    "clase": "evento",
+    "nombre": "Gaitán al Aire Vol. 60",
+    "hipotesis": "9 dic 2026.",
+    "generos_probables": [
+      "cumbia"
+    ],
+    "senales": [
+      {
+        "url": "https://bogota.gov.co/que-hacer/cultura/2026-11/navidad-con-musica-y-baile-en-el-teatro-jorge-eliecer-gaitan",
+        "plataforma": "prensa",
+        "fecha": "2026-11",
+        "nota": "Discos Guacharaca"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "descartado",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Ya en el catálogo."
+  },
+  {
+    "id": "tropico-pantera",
+    "clase": "lugar",
+    "nombre": "Trópico Pantera",
+    "hipotesis": "Discoteca mencionada por VisitBogotá.",
+    "generos_probables": [],
+    "senales": [
+      {
+        "url": "https://visitbogota.co/es/blog/en-bogota-se-baila-una-ciudad-que-se-enciende-al-caer-la-noche",
+        "plataforma": "prensa",
+        "fecha": "2026-09",
+        "nota": "Sin género"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "descartado",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Sin indicio de los géneros de la guía."
+  },
+  {
+    "id": "baranda-martina-kennedy",
+    "clase": "lugar",
+    "nombre": "Baranda Bar / Martina Bar (Kennedy)",
+    "hipotesis": "Bares del sur.",
+    "generos_probables": [],
+    "senales": [
+      {
+        "url": "https://visitbogota.co/es/blog/en-bogota-se-baila-una-ciudad-que-se-enciende-al-caer-la-noche",
+        "plataforma": "prensa",
+        "fecha": "2026-09",
+        "nota": "Tropical, reguetón, vallenato"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "descartado",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Rumba genérica (reguetón/vallenato)."
+  }
+]

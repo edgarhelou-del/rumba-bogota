@@ -1,5 +1,32 @@
 [
   {
+    "id": "a-seis-manos",
+    "nombre": "A Seis Manos",
+    "tipo": "escenario",
+    "generos": [
+      "salsa",
+      "caribe",
+      "currulao"
+    ],
+    "descripcion": "Espacio cultural, restaurante y escenario independiente del centro. Su programación mezcla muchos géneros; entre ellos hay conciertos de gaitas, músicas del Pacífico, salsa y jazz latino, pero no son el eje: conviene revisar qué hay cada noche.",
+    "barrio": null,
+    "zona": "Centro",
+    "direccion": "Cl 22 # 8-60",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=A+Seis+Manos+Calle+22+8-60+Bogota",
+    "fuentes": [
+      "https://culturarecreacionydeporte.gov.co/sites/default/files/2026-10/cultura_carrusel_10_rutas_musica_1.pdf",
+      "https://fuga.gov.co/sites/default/files/PROGRAMACI%C3%93N%20TARDEANDO%20EL%20CENTRO%20%20-%20Agosto2026.docx.pdf",
+      "https://ra.co/events/2571147"
+    ],
+    "verificado": "2026-12-08"
+  },
+  {
     "id": "bogota-dance-club",
     "nombre": "Bogotá Dance Club",
     "tipo": "bar",
@@ -54,6 +81,56 @@
       "https://www.salsavida.com/event/colombia/bogota/el-tardeo-de-bulevar/"
     ],
     "verificado": "2026-12-07"
+  },
+  {
+    "id": "casa-kilele",
+    "nombre": "Casa Kilele",
+    "tipo": "escenario",
+    "generos": [
+      "andina",
+      "currulao"
+    ],
+    "descripcion": "Casa cultural independiente en el barrio Armenia, con conciertos íntimos. Su eje son las músicas afrolatinas y de raíz (incluidas tradiciones del sur del país, como las de Nariño), aunque también programa pop, jazz y música de autor; no todas las fechas son de los géneros de esta guía.",
+    "barrio": "Armenia",
+    "zona": "Teusaquillo",
+    "direccion": "Cl 28A # 16A-31",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": "https://www.instagram.com/casakilele/",
+    "web": "https://www.casakilele.com/",
+    "facebook": "https://www.facebook.com/casakilele/",
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Casa+Kilele+Calle+28A+16A-31+Bogota",
+    "fuentes": [
+      "https://www.casakilele.com/agenda-cultural",
+      "https://culturarecreacionydeporte.gov.co/sites/default/files/2026-10/cultura_carrusel_10_rutas_musica_1.pdf",
+      "https://bogota.gov.co/que-hacer/cultura/concierto-de-camilo-ibarra-en-bogota-casa-kilele-junio-18-2026"
+    ],
+    "verificado": "2026-12-08"
+  },
+  {
+    "id": "semillero-de-bullerengue",
+    "nombre": "Casa Semillero de Bullerengue de Bogotá",
+    "tipo": "escenario",
+    "generos": [
+      "caribe"
+    ],
+    "descripcion": "Casa en Teusaquillo del Semillero de Bullerengue, colectivo de formación y difusión de este canto y baile cantao del Caribe. Hace ruedas y encuentros de tambor más que noches de bar; sigue sus redes para saber cuándo abren.",
+    "barrio": null,
+    "zona": "Teusaquillo",
+    "direccion": null,
+    "horario": null,
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": "https://www.instagram.com/semillerodebullerenguebogota/",
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Semillero+de+Bullerengue+Teusaquillo+Bogota",
+    "fuentes": [
+      "https://www.regioncaribe.org/post/entre-tambores-memorias-y-comida-se-entrelaz%C3%B3-el-pac%C3%ADfico-y-el-caribe-en-bogot%C3%A1",
+      "https://bogota.gov.co/que-hacer/cultura/programacion-de-musica-en-vivo-de-bogota-24/7-para-diciembre-de-2025"
+    ],
+    "verificado": "2026-12-08"
   },
   {
     "id": "la-pilona-10",
@@ -139,6 +216,30 @@
       "https://www.portafolio.co/tendencias/sociales/cocina-regional-y-musica-en-vivo-ganan-espacio-en-la-oferta-gastronomica-de-bogota-487434"
     ],
     "verificado": "2026-12-07"
+  },
+  {
+    "id": "chaney",
+    "nombre": "Chaney",
+    "tipo": "bar",
+    "generos": [
+      "salsa"
+    ],
+    "descripcion": "Bar de salsa de ambiente íntimo, enfocado en la salsa romántica y los boleros llevados a salsa. La música en vivo es ocasional. Hay dos direcciones distintas en fuentes recientes: confirma la sede antes de ir.",
+    "barrio": null,
+    "zona": "Teusaquillo",
+    "direccion": null,
+    "horario": "Vie–Sáb 6 p. m.–3 a. m.",
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Chaney+Salsa+Bar+Bogota",
+    "fuentes": [
+      "https://hardsalsabogota.com/bares-salsa/",
+      "https://culturarecreacionydeporte.gov.co/sites/default/files/2026-10/cultura_carrusel_10_rutas_musica_1.pdf"
+    ],
+    "verificado": "2026-12-08"
   },
   {
     "id": "disco-jaguar",
@@ -354,6 +455,32 @@
       "https://radionica.rocks/analisis/ecos-de-la-noche-lugares-que-han-forjado-la-cultura-bogotana"
     ],
     "verificado": "2026-12-07"
+  },
+  {
+    "id": "matik-matik",
+    "nombre": "Matik-Matik",
+    "tipo": "escenario",
+    "generos": [
+      "andina",
+      "cumbia"
+    ],
+    "descripcion": "Sala independiente de Chapinero con programación ecléctica y experimental; entre jazz y ruido aparecen noches de músicas colombianas reinterpretadas (estudiantina, tropical psicodélico, cumbia nueva). Más para escuchar y descubrir que para bailar salsa; revisa la agenda antes de ir.",
+    "barrio": null,
+    "zona": "Chapinero",
+    "direccion": "Cra 11 # 67-20",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": null,
+    "web": "https://www.matik-matik.org/",
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Matik-Matik+Cra+11+67-20+Bogota",
+    "fuentes": [
+      "https://culturarecreacionydeporte.gov.co/sites/default/files/2026-10/cultura_carrusel_10_rutas_musica_1.pdf",
+      "https://www.120dbbogota.com/post/agenda-semanal-120db-bogot%C3%A1-7-de-diciembre-a-13-de-diciembre",
+      "https://wanderlog.com/place/details/2154959/matik-matik"
+    ],
+    "verificado": "2026-12-08"
   },
   {
     "id": "planetario-de-bogota",
