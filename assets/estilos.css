@@ -408,48 +408,18 @@ dialog::backdrop { background: rgba(30, 27, 34, .5); }
 .sugerir .ficha__barra { gap: 1rem; }
 .sugerir__titulo { margin: 0; font-size: 1.05rem; font-weight: 800; }
 .sugerir__equilibrio { width: 36px; flex: none; }
-.sugerir__cuerpo { padding: 1.25rem 1.25rem 2rem; display: grid; gap: 1.15rem; }
+.sugerir__cuerpo { padding: 1.25rem 1.25rem 2rem; display: grid; gap: 1rem; }
 @media (min-width: 900px) { .sugerir__cuerpo { padding: 1.5rem 2rem 2rem; } }
-.sugerir__intro { margin: 0; color: var(--gris); }
-.campo { display: grid; gap: .4rem; border: 0; padding: 0; margin: 0; min-width: 0; }
-.campo > label, .campo > legend { font-weight: 700; font-size: .95rem; padding: 0; margin-bottom: .1rem; }
-.campo__opcional { font-weight: 500; color: var(--gris); }
-.campo input[type="text"], .campo input[type="date"], .campo input[type="time"], .campo textarea {
-  width: 100%; border: 1px solid #b9b3bd; border-radius: 12px; padding: .7rem .85rem; min-height: 48px;
-  background: var(--fondo); font-size: 1rem;
+.sugerir__intro { margin: 0; color: var(--tinta); font-size: 1.02rem; font-weight: 600; line-height: 1.45; }
+.sugerir__ayuda {
+  margin: 0; padding: .8rem 1rem .8rem 2rem; border-radius: 12px; background: var(--suave);
+  color: var(--gris); font-size: .9rem; line-height: 1.5;
 }
-.campo textarea { resize: vertical; min-height: 96px; }
-.campo input:focus-visible, .campo textarea:focus-visible { outline: 2px solid var(--tinta); outline-offset: 0; border-color: var(--tinta); }
-.campo [aria-invalid="true"] { border-color: var(--acento-osc); background: #fff6f4; }
-.campo__error { margin: 0; color: var(--acento-osc); font-size: .88rem; font-weight: 600; }
-.campo__error:empty { display: none; }
-.campo-doble { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
-.campo-doble[hidden] { display: none; }
-
-.segmentado { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
-.segmentado label { position: relative; cursor: pointer; }
-.segmentado input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
-.segmentado span {
-  display: grid; gap: .1rem; border: 1px solid var(--borde); border-radius: var(--r); padding: .8rem .9rem; height: 100%;
+.sugerir__ayuda strong { color: var(--tinta); }
+.sugerir__marco {
+  border: 1px solid var(--borde); border-radius: var(--r); overflow: hidden; background: #f4f0f8; min-height: 200px;
 }
-.segmentado small { color: var(--gris); font-size: .82rem; }
-.segmentado input:checked + span { border-color: var(--tinta); box-shadow: inset 0 0 0 1px var(--tinta); background: var(--suave); }
-.segmentado input:focus-visible + span { outline: 2px solid var(--foco); outline-offset: 3px; }
-
-.chips { display: flex; flex-wrap: wrap; gap: .45rem; }
-.chip { position: relative; cursor: pointer; }
-.chip input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
-.chip span {
-  display: inline-flex; align-items: center; gap: .35rem; min-height: 40px; padding: .4rem .85rem;
-  border: 1px solid var(--borde); border-radius: 999px; font-size: .9rem; font-weight: 600; background: var(--fondo);
-}
-.chip input:checked + span { background: var(--gc); color: var(--g); border-color: var(--g); }
-.chip input:checked + span::before { content: "✓"; font-weight: 800; }
-.chip input:focus-visible + span { outline: 2px solid var(--foco); outline-offset: 2px; }
-
-.sugerir__acciones [hidden] { display: none; }
-.sugerir__acciones { display: grid; gap: .6rem; margin-top: .25rem; }
-@media (min-width: 560px) { .sugerir__acciones { grid-auto-flow: column; justify-content: start; } }
-.sugerir__nota { margin: -.4rem 0 0; font-size: .85rem; color: var(--gris); }
-.sugerir__respaldo { margin: 0; padding: .7rem .9rem; border-radius: 12px; background: #fff4f0; font-size: .92rem; }
-.sugerir__respaldo a { font-weight: 700; }
+.sugerir__marco iframe { display: block; width: 100%; height: 1300px; border: 0; }
+@media (min-width: 560px) { .sugerir__marco iframe { height: 1100px; } }
+.sugerir__nota { margin: 0; font-size: .85rem; color: var(--gris); }
+.sugerir__nota a { color: var(--acento-osc); font-weight: 700; }

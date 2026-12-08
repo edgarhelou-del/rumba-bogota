@@ -17,10 +17,9 @@
   var MESES_CORTOS = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
   var ZONAS_ORDEN = ["Chapinero", "Centro", "Teusaquillo", "Usaquén", "Norte", "Sur", "Occidente"];
   var CLAVE_FAVS = "rumba-bogota:favoritos";
-  var REPO_ISSUES = "https://github.com/edgarhelou-del/rumba-bogota/issues/new";
-  /* Canal alterno para sugerencias. null = solo GitHub.
-     Ejemplos: { tipo: "email", valor: "hola@ejemplo.com" } o { tipo: "whatsapp", valor: "573001234567" } */
-  var CONTACTO_ALTERNATIVO = { tipo: 'email', valor: 'edgarhelou@gmail.com' };
+  /* Las sugerencias llegan por el Formulario de Google incrustado en el modal "¿Falta algo?".
+     Canal alterno opcional (no se usa): null. */
+  var CONTACTO_ALTERNATIVO = null;
 
   var estado = {
     bares: [], eventos: [], porId: {}, hoy: null, diaHoy: null, actualizado: null,
@@ -638,100 +637,10 @@
   /* ---------- Sugerencias ("¿Falta algo?") ---------- */
   var origenSugerir = null;
   function campo(id) { return document.getElementById(id); }
-  function tipoSugerencia() { var r = $('#sugerir-form input[name="tipo"]:checked'); return r ? r.value : "lugar"; }
-  function ajustarTipo() {
-    var ev = tipoSugerencia() === "evento";
-    campo("s-cuando").hidden = !ev;
-    campo("s-nombre-etiqueta").textContent = ev ? "Nombre del evento o artista" : "Nombre del lugar";
-    campo("s-nombre").placeholder = ev ? "Ej.: Concierto de Grupo Bahía" : "Ej.: Salsa al Parque Bar";
-    campo("s-lugar-etiqueta").textContent = ev ? "Lugar o barrio" : "Barrio o dirección";
-    campo("s-lugar").placeholder = ev ? "Bar o sala, y barrio" : "Ej.: Chapinero, Cra. 7 con 60";
-    if (!ev) marcarError("s-fecha", "");
-  }
-  function marcarError(id, msg) {
-    var c = campo(id), e = campo(id + "-error");
-    if (msg) c.setAttribute("aria-invalid", "true"); else c.removeAttribute("aria-invalid");
-    if (e) e.textContent = msg;
-  }
-  function normalizarEnlace(v) {
-    v = v.trim(); if (!v) return "";
-    if (!/^[a-z][a-z0-9+.-]*:/i.test(v)) v = "https://" + v;
-    return urlSegura(v);
-  }
-  function validarSugerencia() {
-    var errores = [], ev = tipoSugerencia() === "evento";
-    var nombre = campo("s-nombre").value.trim();
-    marcarError("s-nombre", nombre ? "" : "Escribe el nombre " + (ev ? "del evento o del artista." : "del lugar."));
-    if (!nombre) errores.push("s-nombre");
-    var f = campo("s-fecha").value;
-    if (ev && !/^\d{4}-\d{2}-\d{2}$/.test(f)) { marcarError("s-fecha", "Indica la fecha del evento."); errores.push("s-fecha"); }
-    else if (ev && f < estado.hoy) { marcarError("s-fecha", "La fecha ya pasó; revisa el día del evento."); errores.push("s-fecha"); }
-    else marcarError("s-fecha", "");
-    var enl = campo("s-enlace").value.trim();
-    if (enl && !normalizarEnlace(enl)) { marcarError("s-enlace", "El enlace no parece válido. Cópialo completo, por ejemplo https://instagram.com/…"); errores.push("s-enlace"); }
-    else marcarError("s-enlace", "");
-    if (errores.length) campo(errores[0]).focus();
-    return !errores.length;
-  }
-  function datosSugerencia() {
-    var ev = tipoSugerencia() === "evento";
-    var gens = $$('#sugerir-form input[name="genero"]:checked').map(function (c) { return GEN[c.value].corta; });
-    var nombre = campo("s-nombre").value.trim(), f = campo("s-fecha").value, h = campo("s-hora").value;
-    var lineas = [
-      "Tipo: " + (ev ? "Evento" : "Lugar"),
-      "Nombre: " + nombre,
-      "Género: " + (gens.length ? gens.join(", ") : "Sin indicar")
-    ];
-    if (ev) {
-      lineas.push("Fecha: " + f + " (" + fechaLarga(f, true) + ")");
-      lineas.push("Hora: " + (h ? h + " (" + hora(h) + ")" : "Sin indicar"));
-    }
-    lineas.push("Lugar o barrio: " + (campo("s-lugar").value.trim() || "Sin indicar"));
-    lineas.push("Enlace: " + (normalizarEnlace(campo("s-enlace").value) || "Sin indicar"));
-    lineas.push("Comentario: " + (campo("s-comentario").value.trim().replace(/\s*\n\s*/g, " / ") || "Sin comentario"));
-    var titulo = (ev ? "Evento: " : "Lugar: ") + nombre + (ev && f ? " (" + new Date(aUTC(f)).getUTCDate() + " de " + MESES[new Date(aUTC(f)).getUTCMonth()] + ")" : "");
-    return { titulo: titulo, cuerpo: lineas.join("\n") + "\n\n_Enviado desde el formulario «¿Falta algo?» de Rumba Bogotá._" };
-  }
-  function abrirExterno(url, etiqueta) {
-    var w = window.open(url, "_blank");
-    if (w) { try { w.opener = null; } catch (e) { /* sin acceso */ } return true; }
-    var r = campo("sugerir-respaldo");
-    r.innerHTML = "Tu navegador bloqueó la pestaña nueva. <a href=\"" + esc(url) + "\" target=\"_blank\" rel=\"noopener\">" + esc(etiqueta) + "</a>.";
-    r.hidden = false;
-    return false;
-  }
-  function terminarEnvio(ok, destino) {
-    if (!ok) return;
-    cerrarSugerir();
-    campo("sugerir-form").reset(); ajustarTipo();
-    avisar("Abrimos " + destino + " en otra pestaña. ¡Gracias por contarnos!");
-  }
-  function enviarGithub(e) {
-    e.preventDefault();
-    if (!validarSugerencia()) return;
-    var d = datosSugerencia();
-    var url = REPO_ISSUES + "?labels=sugerencia&title=" + encodeURIComponent(d.titulo) + "&body=" + encodeURIComponent(d.cuerpo);
-    terminarEnvio(abrirExterno(url, "Abre GitHub aquí para enviar tu sugerencia"), "GitHub");
-  }
-  function enviarAlterno() {
-    if (!CONTACTO_ALTERNATIVO || !validarSugerencia()) return;
-    var d = datosSugerencia(), c = CONTACTO_ALTERNATIVO, url;
-    if (c.tipo === "email") {
-      url = "mailto:" + encodeURIComponent(String(c.valor)).replace(/%40/g, "@") + "?subject=" + encodeURIComponent("Rumba Bogotá: " + d.titulo) + "&body=" + encodeURIComponent(d.cuerpo);
-      location.href = url;
-      terminarEnvio(true, "tu correo");
-    } else {
-      url = "https://wa.me/" + String(c.valor).replace(/\D/g, "") + "?text=" + encodeURIComponent(d.titulo + "\n\n" + d.cuerpo);
-      terminarEnvio(abrirExterno(url, "Abre WhatsApp aquí para enviar tu sugerencia"), "WhatsApp");
-    }
-  }
   function abrirSugerir(disparador) {
     var dlg = campo("sugerir");
     if (dlg.open) return;
     origenSugerir = disparador || document.activeElement;
-    campo("s-fecha").min = estado.hoy || "";
-    campo("sugerir-respaldo").hidden = true;
-    ajustarTipo();
     dlg.showModal();
     document.body.classList.add("sin-scroll");
     dlg.scrollTop = 0;
@@ -739,16 +648,7 @@
   }
   function cerrarSugerir() { var dlg = campo("sugerir"); if (dlg.open) dlg.close(); }
   (function prepararSugerir() {
-    var dlg = campo("sugerir"), alt = campo("sugerir-alterno");
-    if (CONTACTO_ALTERNATIVO && texto(String(CONTACTO_ALTERNATIVO.valor || "")) && (CONTACTO_ALTERNATIVO.tipo === "email" || CONTACTO_ALTERNATIVO.tipo === "whatsapp")) {
-      alt.textContent = CONTACTO_ALTERNATIVO.tipo === "email" ? "Enviar por correo" : "Enviar por WhatsApp";
-      alt.hidden = false;
-      alt.addEventListener("click", enviarAlterno);
-      campo("sugerir-form").querySelector(".sugerir__nota").textContent = "El botón principal abre GitHub (necesitas una cuenta gratuita). Si no tienes cuenta, usa la otra opción.";
-    }
-    $$('#sugerir-form input[name="tipo"]').forEach(function (r) { r.addEventListener("change", ajustarTipo); });
-    campo("sugerir-form").addEventListener("submit", enviarGithub);
-    campo("s-nombre").addEventListener("input", function () { if (this.value.trim()) marcarError("s-nombre", ""); });
+    var dlg = campo("sugerir");
     campo("sugerir-cerrar").addEventListener("click", cerrarSugerir);
     dlg.addEventListener("click", function (e) { if (e.target === dlg) cerrarSugerir(); });
     dlg.addEventListener("close", function () {

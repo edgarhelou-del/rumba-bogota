@@ -166,75 +166,24 @@
   <!-- Sugerir un lugar o evento -->
   <dialog class="ficha sugerir" id="sugerir" aria-labelledby="sugerir-titulo">
     <div class="ficha__barra">
-      <button type="button" class="redondo" id="sugerir-cerrar" aria-label="Cerrar formulario">
+      <button type="button" class="redondo" id="sugerir-cerrar" aria-label="Cerrar sugerencias">
         <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
       </button>
       <h2 class="sugerir__titulo" id="sugerir-titulo">¿Falta algo?</h2>
       <span class="sugerir__equilibrio" aria-hidden="true"></span>
     </div>
-    <form class="sugerir__cuerpo" id="sugerir-form" novalidate>
-      <p class="sugerir__intro">Cuéntanos qué bar, sala o concierto de salsa o folclor colombiano no está en la guía. Lo revisamos antes de publicarlo.</p>
-
-      <fieldset class="campo">
-        <legend>¿Qué quieres reportar?</legend>
-        <div class="segmentado">
-          <label><input type="radio" name="tipo" value="lugar" checked><span><strong>Un lugar</strong><small>Bar, sala o escenario</small></span></label>
-          <label><input type="radio" name="tipo" value="evento"><span><strong>Un evento</strong><small>Concierto, fiesta o toque</small></span></label>
-        </div>
-      </fieldset>
-
-      <div class="campo">
-        <label for="s-nombre" id="s-nombre-etiqueta">Nombre del lugar</label>
-        <input id="s-nombre" name="nombre" type="text" maxlength="120" autocomplete="off" required aria-describedby="s-nombre-error">
-        <p class="campo__error" id="s-nombre-error"></p>
+    <div class="sugerir__cuerpo" id="sugerir-cuerpo">
+      <p class="sugerir__intro">Cuéntanos qué bar, sala o concierto falta. Lo revisamos y, si lo confirmamos, aparece en la guía.</p>
+      <ul class="sugerir__ayuda" aria-label="Cómo llenar el formulario">
+        <li><strong>Tipo:</strong> elige si es un lugar o un evento.</li>
+        <li><strong>Géneros:</strong> salsa, Pacífico, andina, cumbia o caribe.</li>
+        <li><strong>Fecha y hora:</strong> solo si es un evento.</li>
+      </ul>
+      <div class="sugerir__marco">
+        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSefjeQf62qZgO_FUNC-WoZgYcF-uZHkWD_XYJOW0ARBYB0A8g/viewform?embedded=true" width="100%" height="1100" title="Formulario de sugerencias de Rumba Bogotá" loading="lazy" frameborder="0" marginheight="0" marginwidth="0">Cargando el formulario…</iframe>
       </div>
-
-      <fieldset class="campo">
-        <legend>Género <span class="campo__opcional">(puedes marcar varios)</span></legend>
-        <div class="chips">
-          <label class="chip" data-genero="salsa"><input type="checkbox" name="genero" value="salsa"><span>Salsa</span></label>
-          <label class="chip" data-genero="currulao"><input type="checkbox" name="genero" value="currulao"><span>Currulao y Pacífico</span></label>
-          <label class="chip" data-genero="andina"><input type="checkbox" name="genero" value="andina"><span>Andina</span></label>
-          <label class="chip" data-genero="cumbia"><input type="checkbox" name="genero" value="cumbia"><span>Cumbia</span></label>
-          <label class="chip" data-genero="caribe"><input type="checkbox" name="genero" value="caribe"><span>Folclor caribe</span></label>
-        </div>
-      </fieldset>
-
-      <div class="campo-doble" id="s-cuando" hidden>
-        <div class="campo">
-          <label for="s-fecha">Fecha</label>
-          <input id="s-fecha" name="fecha" type="date" aria-describedby="s-fecha-error">
-          <p class="campo__error" id="s-fecha-error"></p>
-        </div>
-        <div class="campo">
-          <label for="s-hora">Hora <span class="campo__opcional">(opcional)</span></label>
-          <input id="s-hora" name="hora" type="time">
-        </div>
-      </div>
-
-      <div class="campo">
-        <label for="s-lugar" id="s-lugar-etiqueta">Barrio o dirección</label>
-        <input id="s-lugar" name="lugar" type="text" maxlength="160" autocomplete="off">
-      </div>
-
-      <div class="campo">
-        <label for="s-enlace">Enlace donde se anuncia <span class="campo__opcional">(opcional)</span></label>
-        <input id="s-enlace" name="enlace" type="text" inputmode="url" maxlength="400" autocomplete="off" placeholder="https://instagram.com/…" aria-describedby="s-enlace-error">
-        <p class="campo__error" id="s-enlace-error"></p>
-      </div>
-
-      <div class="campo">
-        <label for="s-comentario">Comentario <span class="campo__opcional">(opcional)</span></label>
-        <textarea id="s-comentario" name="comentario" rows="3" maxlength="1200" placeholder="Qué música ponen, qué días abren, cuánto cuesta el cover…"></textarea>
-      </div>
-
-      <div class="sugerir__acciones">
-        <button type="submit" class="boton boton--acento">Enviar sugerencia</button>
-        <button type="button" class="boton boton--borde" id="sugerir-alterno" hidden></button>
-      </div>
-      <p class="sugerir__nota">Se abre GitHub para enviar tu sugerencia (necesitas una cuenta gratuita).</p>
-      <p class="sugerir__respaldo" id="sugerir-respaldo" role="status" hidden></p>
-    </form>
+      <p class="sugerir__nota">No necesitas cuenta ni correo. Si el formulario no carga, <a href="https://docs.google.com/forms/d/e/1FAIpQLSefjeQf62qZgO_FUNC-WoZgYcF-uZHkWD_XYJOW0ARBYB0A8g/viewform" target="_blank" rel="noopener">ábrelo en otra pestaña</a>.</p>
+    </div>
   </dialog>
 
   <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
