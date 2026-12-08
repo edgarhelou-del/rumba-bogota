@@ -164,3 +164,14 @@ auditorios. Cada día, además de revisar los bares, haz estos tres barridos:
 
 Si el lugar no está en bares.json, agrégalo como `"tipo": "escenario"` con datos verificados y luego el evento.
 Un evento confirmado en boletería oficial (fecha, hora, lugar) es fuente suficiente.
+
+## Exploración de señales (agregado el 2026-12-08)
+
+Lección: Matik-Matik no estaba en la guía. Los barridos solo encuentran lo que ya conocemos; el agente
+**explorador** (.claude/agents/explorador.md) busca lo que no conocemos.
+
+Orden diario:
+1. En paralelo: **explorador** (señales → senales/candidatos.json) y **backend** (programación de lugares conocidos + barrido de conciertos).
+2. El director pasa al **backend** los candidatos con estado "confirmado"; el backend los integra en data/ y los marca "integrado".
+3. **base-datos** valida; el director publica. El resumen diario incluye: candidatos nuevos, confirmados, integrados y descartados.
+4. Leer siempre los issues abiertos del repositorio (sugerencias de usuarios desde el enlace del pie del sitio).
