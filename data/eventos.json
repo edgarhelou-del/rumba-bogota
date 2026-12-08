@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T09:43:00-05:00",
+  "actualizado": "2026-12-08T10:05:42-05:00",
   "eventos": [
     {
       "id": "teatro-jorge-eliecer-gaitan-2026-12-09-gaitan-al-aire-60",
@@ -44,6 +44,17 @@
       "genero": "salsa",
       "precio": "Entrada libre",
       "fuente": "https://www.salsavida.com/event/colombia/bogota/viernes-de-acetato-at-la-terraza-salsera/"
+    },
+    {
+      "id": "latino-power-2026-12-11-muchacumbia-fest",
+      "bar_id": "latino-power",
+      "fecha": "2026-12-11",
+      "hora": "21:00",
+      "titulo": "Muchacumbia Fest",
+      "artista": "Turbo Sonidero, Orihuela MSS, Negro Dub, Melaninas, Cinko y El Último Romántico",
+      "genero": "cumbia",
+      "precio": null,
+      "fuente": "https://www.120dbbogota.com/post/muchacumbia-fest-2026-regresa-a-bogot%C3%A1-con-turbo-sonidero-orihuela-mss-y-negro-dub"
     },
     {
       "id": "matik-matik-2026-12-11-cotopla-boys",

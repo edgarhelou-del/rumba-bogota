@@ -259,6 +259,12 @@
         "plataforma": "prensa",
         "fecha": "2026-12",
         "nota": "Alcaldía: fechas, horario, artistas"
+      },
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-08",
+        "nota": "Agenda Oído en Vivo lista 'Usaquén Suena a Navidad 2026', vie 11 dic 2 p. m., Parque Villas de Aranjuez, con La Real Charanga, Orquesta de Lucho Bermúdez y Orquesta Djembe Mujeres (salsa, tropical, folclor). La ficha del evento no se pudo abrir."
       }
     ],
     "evidencia": [
@@ -268,7 +274,7 @@
     "estado": "pendiente",
     "detectado": "2026-12-08",
     "revisado": "2026-12-08",
-    "motivo": "No integrado: la fuente oficial confirma fechas (11–13 dic), horario y dirección, pero no dice en cuál de los dos parques de Usaquén (Villa Aranjuez o Alcalá, 18–20 dic) toca La 33 ni el género de cada tarima ('música navideña'). Falta programación por parque y día."
+    "motivo": "La página oficial (relectura 2026-12-08) ya no nombra artistas ni géneros (ni La 33). Solo Oído en Vivo da artistas tropicales/salsa para el 11 dic; falta una segunda fuente con el cartel por día."
   },
   {
     "id": "evento-punto-bare-ano-nuevo-gcl93",
@@ -338,14 +344,29 @@
         "plataforma": "prensa",
         "fecha": "2026-12-07",
         "nota": "Agenda 120dB"
+      },
+      {
+        "url": "https://gritaradio.com/muchacumbia-fest-regresa-a-bogota/",
+        "plataforma": "prensa",
+        "fecha": "2026-11-17",
+        "nota": "Grita Radio: 11 dic, 9 p. m., Latino Power (Chapinero); Turbo Sonidero, Orihuela MSS, Negro Dub"
+      },
+      {
+        "url": "https://www.120dbbogota.com/post/muchacumbia-fest-2026-regresa-a-bogot%C3%A1-con-turbo-sonidero-orihuela-mss-y-negro-dub",
+        "plataforma": "prensa",
+        "fecha": "2026-11-18",
+        "nota": "Nota propia de 120dB con dirección Calle 58 #13-88 y cartel completo"
       }
     ],
-    "evidencia": [],
-    "confianza": "media",
-    "estado": "pendiente",
+    "evidencia": [
+      "https://gritaradio.com/muchacumbia-fest-regresa-a-bogota/",
+      "https://www.120dbbogota.com/post/muchacumbia-fest-2026-regresa-a-bogot%C3%A1-con-turbo-sonidero-orihuela-mss-y-negro-dub"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
     "detectado": "2026-12-08",
     "revisado": "2026-12-08",
-    "motivo": "Lugar ya en catálogo; evento con una sola fuente. Buscar cuenta de Latino Power."
+    "motivo": "Dos fuentes independientes de nov. 2026 coinciden en fecha, hora, lugar y cartel. Precio no publicado; el enlace de boletas de Latino Power apunta a una página suspendida."
   },
   {
     "id": "el-panteon-de-la-salsa",
@@ -454,6 +475,12 @@
         "plataforma": "otro",
         "fecha": "2026-11",
         "nota": "Guía Hard Salsa"
+      },
+      {
+        "url": "https://wanderlog.com/place/details/8108555/bilongo-colombia",
+        "plataforma": "maps",
+        "fecha": "2026-10",
+        "nota": "Ficha con la misma dirección (Cl. 69A #4-93, 2.º piso), horario mié–sáb, menciona música en vivo y show de salsa; reseñas más recientes de ago. 2025"
       }
     ],
     "evidencia": [],
@@ -461,7 +488,7 @@
     "estado": "pendiente",
     "detectado": "2026-12-08",
     "revisado": "2026-12-08",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
+    "motivo": "Coinciden Hard Salsa y Wanderlog, pero las reseñas de Wanderlog tienen más de 12 meses. Falta una fuente de 2026 o una cuenta propia."
   },
   {
     "id": "el-raton-salsa-club",
@@ -651,6 +678,12 @@
         "plataforma": "otro",
         "fecha": "2026-06",
         "nota": "Directorio de distritos creativos (Alcaldía)"
+      },
+      {
+        "url": "https://wanderlog.com/place/details/1408710/pedro-mandinga-rum-bar-bogotá",
+        "plataforma": "maps",
+        "fecha": "2026-11",
+        "nota": "Ficha con la misma dirección (Cl. 117 #6A-05), horario vigente, música tropical: son cubano y salsa; no menciona música en vivo; reseñas sin fecha"
       }
     ],
     "evidencia": [],
@@ -658,7 +691,7 @@
     "estado": "pendiente",
     "detectado": "2026-12-08",
     "revisado": "2026-12-08",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
+    "motivo": "Directorio de la Alcaldía (2026) y Wanderlog coinciden en dirección y en salsa/son, pero Wanderlog no tiene fechas y no hay evidencia de música en vivo ni de pista de baile. Falta cuenta propia."
   },
   {
     "id": "pacha-wasi",
@@ -1914,5 +1947,106 @@
     "detectado": "2026-12-08",
     "revisado": "2026-12-08",
     "motivo": "Rumba genérica (reguetón/vallenato)."
+  },
+  {
+    "id": "evento-luis-enrique-colsubsidio-2027",
+    "clase": "evento",
+    "nombre": "Luis Enrique en el Teatro Colsubsidio",
+    "hipotesis": "Concierto de Luis Enrique (salsa romántica) el viernes 29 ene 2027 a las 7:30 p. m. en el Teatro Colsubsidio (Av. El Dorado / Calle 26 #25-40). Boletería oficial en Tuboleta; aparece agotado.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://hardsalsabogota.com/calendario-salsero-bogota/",
+        "plataforma": "otro",
+        "fecha": "2026-12",
+        "nota": "Calendario Hard Salsa: 29 ene 2027, 7:30–10:30 p. m., Teatro Colsubsidio, Av. El Dorado #25-40"
+      },
+      {
+        "url": "https://teatrocolsubsidio.checkout.tuboleta.com/list/events",
+        "plataforma": "otro",
+        "fecha": "2026-12-08",
+        "nota": "Boletería oficial del teatro: LUIS ENRIQUE, viernes 29 ene 2027, 19:30, agotado, edad mínima 3 años; sin precios visibles"
+      }
+    ],
+    "evidencia": [
+      "https://teatrocolsubsidio.checkout.tuboleta.com/list/events",
+      "https://hardsalsabogota.com/calendario-salsero-bogota/"
+    ],
+    "confianza": "alta",
+    "estado": "confirmado",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Boletería oficial más una segunda fuente. El Teatro Colsubsidio no está en data/bares.json: el backend tendría que crearlo como escenario. Boletas agotadas; no hay precio publicado."
+  },
+  {
+    "id": "surco",
+    "clase": "lugar",
+    "nombre": "Surco",
+    "hipotesis": "Bar o club en Chapinero (Cra. 18 #60-40 o #60-60) que organiza fiestas de cumbia con bandas en vivo, como 'Cumbia Skalacabra' (31 oct 2026, con La Capital, La Malafarra y Kumbia Skandela).",
+    "generos_probables": [
+      "cumbia"
+    ],
+    "senales": [
+      {
+        "url": "https://de.ra.co/events/2556237",
+        "plataforma": "otro",
+        "fecha": "2026-10-31",
+        "nota": "RA: Cumbia Skalacabra, 31 oct 2026, 7 p. m.–3 a. m., preventa $25.000 / taquilla $30.000, 18+; dirección inconsistente (60-40 / 60-60)"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Solo hay un evento, en una sola fuente. Falta confirmar la dirección, ver si programa cumbia o folclor con regularidad y encontrar su cuenta propia."
+  },
+  {
+    "id": "artifice-arte-y-cafe",
+    "clase": "lugar",
+    "nombre": "Artífice Arte y Café",
+    "hipotesis": "Café y espacio cultural en el centro (Cra. 5 #18-86, piso 6, Santa Fe) que ha programado noches de marimba del Pacífico con Talentos del Pacífico y cata de viche y chapil.",
+    "generos_probables": [
+      "currulao"
+    ],
+    "senales": [
+      {
+        "url": "https://eventario.co/events/del-mar-al-galeras/",
+        "plataforma": "otro",
+        "fecha": "",
+        "nota": "Eventario: 'Del Mar al Galeras', domingo 22 de marzo, 7 p. m.–1 a. m., marimba y viche; evento finalizado, sin año"
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Mención única sin año (el 22 de marzo cayó en domingo en 2026). Falta saber si sigue activo y si repite este tipo de programación."
+  },
+  {
+    "id": "evento-las-anez-nancy-kotal",
+    "clase": "evento",
+    "nombre": "Serie de Conciertos Diciembre: Lucio Feuillet y Las Áñez (Teatro Nancy Kotal de Cortés)",
+    "hipotesis": "Concierto el jueves 10 dic 2026 a las 7 p. m. en el Teatro Nancy Kotal de Cortés con Lucio Feuillet y Las Áñez; la agenda lo clasifica como tradicional/folclor.",
+    "generos_probables": [
+      "andina"
+    ],
+    "senales": [
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-08",
+        "nota": "Agenda Oído en Vivo: 'Serie de Conciertos Diciembre', jue 10 dic, 7 p. m., Teatro Nancy Kotal de Cortés, categoría Tradicionales/Folclor. La ficha del evento no se pudo abrir."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-08",
+    "revisado": "2026-12-08",
+    "motivo": "Una sola fuente no oficial. Falta confirmar el teatro y su dirección, el género (andina colombiana o latinoamericana), el precio y una fuente oficial."
   }
 ]
