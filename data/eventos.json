@@ -13,6 +13,17 @@
       "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-11/navidad-con-musica-y-baile-en-el-teatro-jorge-eliecer-gaitan"
     },
     {
+      "id": "teatro-colon-2026-12-10-grupo-bahia",
+      "bar_id": "teatro-colon",
+      "fecha": "2026-12-10",
+      "hora": "19:30",
+      "titulo": "Grupo Bahía en concierto",
+      "artista": "Grupo Bahía y Hugo Candelario González",
+      "genero": "currulao",
+      "precio": "$71.743 a $98.987 + servicio (Tuboleta)",
+      "fuente": "https://tuboleta.com/es/eventos/grupo-bahia"
+    },
+    {
       "id": "galeria-cafe-libro-parque-93-2026-12-10-nick-salas",
       "bar_id": "galeria-cafe-libro-parque-93",
       "fecha": "2026-12-10",

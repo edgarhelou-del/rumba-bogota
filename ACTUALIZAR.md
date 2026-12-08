@@ -137,3 +137,30 @@ Además de lo anterior, cada **lunes**:
 4. Eventario.co (rendimiento bajo).
 
 No se dejan leer: las2orillas.co ni las webs propias de varios bares. Música andina tiene pocas fuentes: buscarla activamente cada lunes.
+
+## Barrido obligatorio de conciertos (agregado el 2026-12-07)
+
+Lección: el concierto de Grupo Bahía en el Teatro Colón (10 dic 2026) no entró porque solo se buscaba
+programación de los bares del catálogo. Los grandes conciertos de estos géneros ocurren en teatros y
+auditorios. Cada día, además de revisar los bares, haz estos tres barridos:
+
+1. **Por escenario.** Revisa la agenda de los escenarios que programan músicas tradicionales y salsa:
+   Teatro Colón / Centro Nacional de las Artes (Sala Teatro, Sala Fanny Mikey), Teatro Mayor Julio Mario
+   Santo Domingo, Teatro Jorge Eliécer Gaitán, Auditorio León de Greiff, La Media Torta, Teatro El Ensueño,
+   Teatro Cafam, Teatro Colsubsidio, Teatro Libre, Biblioteca Luis Ángel Arango (sala de conciertos),
+   Movistar Arena, Royal Center, Ágora Bogotá, Teatro Astor Plaza, Teatro Municipal / Idartes.
+2. **Por boletería y agendas.** Busca por género y ciudad en: tuboleta.com, boletadirecta.com
+   (agenda/bogota/<mes>), oazis.app, eticket.co, primerafila.co, la agenda de bogota.gov.co, y artículos
+   de "conciertos en Bogotá <mes> <año>" o "agenda cultural Bogotá esta semana" (revistadc.com,
+   parchexbogota.com y medios similares). Ejemplos de consultas: "salsa concierto Bogotá diciembre",
+   "música del Pacífico Bogotá concierto", "bullerengue Bogotá", "cumbia en vivo Bogotá", "música andina
+   colombiana concierto Bogotá".
+3. **Por artista.** Busca próximas fechas en Bogotá de artistas referentes de cada género, por ejemplo:
+   salsa: Grupo Niche, Guayacán, Fruko y sus Tesos, La 33, Orquesta Yemayá, Sonora Carruseles;
+   Pacífico: Grupo Bahía, Herencia de Timbiquí, Nidia Góngora, Canalón de Timbiquí, Kombilesa Mí;
+   andina: Las Mijas, Trío Instrumental Colombiano, Velo de Oza, Jorge Velosa;
+   caribe y cumbia: Totó la Momposina, Petrona Martínez, Los Gaiteros de San Jacinto, Ondatrópica,
+   Frente Cumbiero, Pernett, Bullerengueras de Marialabaja. Amplía esta lista cuando aparezcan nuevos.
+
+Si el lugar no está en bares.json, agrégalo como `"tipo": "escenario"` con datos verificados y luego el evento.
+Un evento confirmado en boletería oficial (fecha, hora, lugar) es fuente suficiente.

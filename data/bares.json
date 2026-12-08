@@ -2,6 +2,7 @@
   {
     "id": "bogota-dance-club",
     "nombre": "Bogotá Dance Club",
+    "tipo": "bar",
     "generos": [
       "salsa"
     ],
@@ -34,6 +35,7 @@
   {
     "id": "la-pilona-10",
     "nombre": "Centro Cultural Compartir La Pilona 10",
+    "tipo": "escenario",
     "generos": [
       "currulao",
       "andina",
@@ -66,6 +68,7 @@
   {
     "id": "chan-chan-latino",
     "nombre": "Chan Chan Latino",
+    "tipo": "bar",
     "generos": [
       "salsa"
     ],
@@ -117,6 +120,7 @@
   {
     "id": "disco-jaguar",
     "nombre": "Disco Jaguar",
+    "tipo": "bar",
     "generos": [
       "salsa",
       "cumbia"
@@ -141,6 +145,7 @@
   {
     "id": "el-goce-pagano",
     "nombre": "El Goce Pagano",
+    "tipo": "bar",
     "generos": [
       "salsa"
     ],
@@ -173,6 +178,7 @@
   {
     "id": "cumbia-house",
     "nombre": "Gaira Café Cumbia House",
+    "tipo": "bar",
     "generos": [
       "cumbia",
       "caribe"
@@ -197,6 +203,7 @@
   {
     "id": "galeria-cafe-libro-palermo",
     "nombre": "Galería Café Libro Palermo",
+    "tipo": "bar",
     "generos": [
       "salsa"
     ],
@@ -220,6 +227,7 @@
   {
     "id": "galeria-cafe-libro-parque-93",
     "nombre": "Galería Café Libro Parque 93",
+    "tipo": "bar",
     "generos": [
       "salsa"
     ],
@@ -244,6 +252,7 @@
   {
     "id": "la-negra",
     "nombre": "La Negra",
+    "tipo": "bar",
     "generos": [
       "caribe",
       "salsa"
@@ -268,6 +277,7 @@
   {
     "id": "la-terraza-salsera",
     "nombre": "La Terraza Salsera",
+    "tipo": "bar",
     "generos": [
       "salsa"
     ],
@@ -300,6 +310,7 @@
   {
     "id": "latino-power",
     "nombre": "Latino Power",
+    "tipo": "bar",
     "generos": [
       "cumbia"
     ],
@@ -324,6 +335,7 @@
   {
     "id": "quiebracanto",
     "nombre": "Quiebracanto",
+    "tipo": "bar",
     "generos": [
       "salsa"
     ],
@@ -364,6 +376,7 @@
   {
     "id": "ritmo-moderno",
     "nombre": "Ritmo Moderno",
+    "tipo": "bar",
     "generos": [
       "salsa",
       "caribe"
@@ -394,6 +407,7 @@
   {
     "id": "salsa-camara",
     "nombre": "Salsa Camará",
+    "tipo": "bar",
     "generos": [
       "salsa"
     ],
@@ -430,6 +444,7 @@
   {
     "id": "salsa-y-son",
     "nombre": "Salsa y Son",
+    "tipo": "bar",
     "generos": [
       "salsa"
     ],
@@ -453,6 +468,7 @@
   {
     "id": "sandunguera",
     "nombre": "Sandunguera",
+    "tipo": "bar",
     "generos": [
       "salsa"
     ],
@@ -489,6 +505,7 @@
   {
     "id": "selvatiko-by-petronio",
     "nombre": "Selvátiko by Petronio",
+    "tipo": "bar",
     "generos": [
       "currulao"
     ],
@@ -517,6 +534,7 @@
   {
     "id": "la-media-torta",
     "nombre": "Teatro al Aire Libre La Media Torta",
+    "tipo": "escenario",
     "generos": [
       "andina",
       "cumbia"
@@ -539,8 +557,36 @@
     "verificado": "2026-12-07"
   },
   {
+    "id": "teatro-colon",
+    "nombre": "Teatro Colón",
+    "tipo": "escenario",
+    "generos": [
+      "currulao",
+      "andina",
+      "caribe",
+      "salsa"
+    ],
+    "descripcion": "El teatro nacional, en La Candelaria. No es un bar, pero en su programación del Centro Nacional de las Artes aparecen conciertos de músicas tradicionales colombianas con boletería.",
+    "barrio": "La Candelaria",
+    "zona": "Centro",
+    "direccion": "Calle 10 # 5-32",
+    "horario": "Según el evento; taquilla lun–sáb 10 a. m.–8 p. m.",
+    "programacion_fija": [],
+    "cover": "Según el evento",
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Teatro+Colon+Bogota",
+    "fuentes": [
+      "https://revistadc.com/musica/grupo-bahia-las-mijas-binomio-de-oro-entre-otros-llegan-al-centro-nacional-de-las-artes/",
+      "https://tuboleta.com/es/eventos/grupo-bahia"
+    ],
+    "verificado": "2026-12-07"
+  },
+  {
     "id": "teatro-el-ensueno",
     "nombre": "Teatro El Ensueño",
+    "tipo": "escenario",
     "generos": [
       "currulao",
       "caribe"
@@ -564,6 +610,7 @@
   {
     "id": "teatro-jorge-eliecer-gaitan",
     "nombre": "Teatro Jorge Eliécer Gaitán (Gaitán al Aire)",
+    "tipo": "escenario",
     "generos": [
       "caribe",
       "cumbia"

@@ -21,6 +21,7 @@ Un arreglo de objetos:
 {
   "id": "slug-unico-del-bar",
   "nombre": "Nombre del bar",
+  "tipo": "bar | escenario",
   "generos": ["salsa"],
   "descripcion": "1–2 frases propias: por qué vale la pena (ambiente, tipo de público, si es para bailar o escuchar).",
   "barrio": "Chapinero",
@@ -39,6 +40,9 @@ Un arreglo de objetos:
   "verificado": "2026-12-07"
 }
 ```
+
+`tipo`: "bar" para bares y discotecas; "escenario" para teatros, auditorios, centros culturales y
+salas de concierto que programan estos géneros con fecha (Teatro Colón, Teatro Mayor, León de Greiff, etc.).
 
 Reglas: `dia` siempre en minúscula y sin tilde salvo "miércoles" y "sábado" (usar exactamente:
 `lunes, martes, miércoles, jueves, viernes, sábado, domingo`). Campos desconocidos = `null`, nunca inventados.

@@ -31,6 +31,7 @@ GENEROS = {
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 # Variantes que --arreglar convierte a la forma canónica.
 DIAS_ALIAS = {"miercoles": "miércoles", "sabado": "sábado"}
+TIPOS = {"bar", "escenario"}
 ZONAS = {"Chapinero", "Centro", "Teusaquillo", "Usaquén", "Norte", "Sur", "Occidente"}
 DIAS_ADELANTE = 30
 
@@ -42,6 +43,7 @@ CAMPOS_BAR = {
     # campo: (tipo, obligatorio_no_nulo)
     "id": (str, True),
     "nombre": (str, True),
+    "tipo": (str, True),
     "generos": (list, True),
     "descripcion": (str, True),
     "barrio": (str, False),
@@ -283,6 +285,8 @@ def validar_bares(bares, rep):
             if len(set(map(str, generos))) != len(generos):
                 rep.aviso(f"{donde}: géneros repetidos")
 
+        if bar.get("tipo") is not None and bar.get("tipo") not in TIPOS:
+            rep.error(f"{donde}: tipo no permitido «{bar.get('tipo')}» (válidos: bar, escenario)")
         zona = bar.get("zona")
         if isinstance(zona, str) and zona not in ZONAS:
             rep.error(f"{donde}: zona no permitida «{zona}» (válidas: {', '.join(sorted(ZONAS))})")
