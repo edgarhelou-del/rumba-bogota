@@ -33,6 +33,29 @@
     "verificado": "2026-12-07"
   },
   {
+    "id": "bulevar-rooftop",
+    "nombre": "Bulevar Rooftop",
+    "tipo": "bar",
+    "generos": [
+      "salsa"
+    ],
+    "descripcion": "Terraza en la Zona T que organiza tardeos de baile de salsa los sábados por la tarde. Para ir a bailar con luz de día antes de la noche.",
+    "barrio": "Zona T",
+    "zona": "Chapinero",
+    "direccion": "Cra 13 # 82-37",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Bulevar+Rooftop+Bogota",
+    "fuentes": [
+      "https://www.salsavida.com/event/colombia/bogota/el-tardeo-de-bulevar/"
+    ],
+    "verificado": "2026-12-07"
+  },
+  {
     "id": "la-pilona-10",
     "nombre": "Centro Cultural Compartir La Pilona 10",
     "tipo": "escenario",
@@ -333,6 +356,31 @@
     "verificado": "2026-12-07"
   },
   {
+    "id": "planetario-de-bogota",
+    "nombre": "Planetario de Bogotá",
+    "tipo": "escenario",
+    "generos": [
+      "salsa",
+      "currulao"
+    ],
+    "descripcion": "Su domo programa conciertos inmersivos con proyecciones en 360 grados; de vez en cuando trae salsa y sonidos del Pacífico. Plan para escuchar sentado, no para bailar.",
+    "barrio": null,
+    "zona": "Centro",
+    "direccion": "Calle 26B # 5-93",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Planetario+de+Bogota",
+    "fuentes": [
+      "https://bogota.gov.co/que-hacer/cultura/2026-11/planes-planetario-de-bogota-concierto-la-pambele-el-12-de-diciembre",
+      "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-10/concierto-electronico-pacifico-en-el-planetario-18-septiembre-2026"
+    ],
+    "verificado": "2026-12-07"
+  },
+  {
     "id": "quiebracanto",
     "nombre": "Quiebracanto",
     "tipo": "bar",
@@ -553,6 +601,29 @@
     "fuentes": [
       "https://bogota.gov.co/que-hacer/cultura/2026-11/festival-carranguero-de-bogota-llega-gratis-la-media-torta",
       "https://bogota.gov.co/que-hacer/cultura/conciertos-gratis-en-bogota-tortazo-cumbia-sabado-8-de-noviembre-2025"
+    ],
+    "verificado": "2026-12-07"
+  },
+  {
+    "id": "teatro-cafam",
+    "nombre": "Teatro Cafam",
+    "tipo": "escenario",
+    "generos": [
+      "salsa"
+    ],
+    "descripcion": "Teatro grande de la caja de compensación sobre la Av. 68, con conciertos de orquestas tropicales y espectáculos de temporada. Funciona con silletería numerada y boletería.",
+    "barrio": null,
+    "zona": "Occidente",
+    "direccion": "Av. Cra 68 # 90-88",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Teatro+Cafam+Bogota",
+    "fuentes": [
+      "https://cafam.checkout.tuboleta.com/list/events"
     ],
     "verificado": "2026-12-07"
   },

@@ -1,6 +1,17 @@
 {
-  "actualizado": "2026-12-07T17:45:00-05:00",
+  "actualizado": "2026-12-07T22:07:05-05:00",
   "eventos": [
+    {
+      "id": "cumbia-house-2026-12-07-prende-la-vela",
+      "bar_id": "cumbia-house",
+      "fecha": "2026-12-07",
+      "hora": null,
+      "titulo": "Prende la Vela: noche de velitas",
+      "artista": null,
+      "genero": "cumbia",
+      "precio": "$35.000",
+      "fuente": "https://cumbiahouse.com/eventos/prende-la-vela-2/"
+    },
     {
       "id": "teatro-jorge-eliecer-gaitan-2026-12-09-gaitan-al-aire-60",
       "bar_id": "teatro-jorge-eliecer-gaitan",
@@ -55,6 +66,17 @@
       "genero": "salsa",
       "precio": "$20.000",
       "fuente": "https://www.salsavida.com/event/colombia/bogota/tardeo-latino-solos-y-solas-at-bogota-dance-club/"
+    },
+    {
+      "id": "planetario-de-bogota-2026-12-12-la-pambele",
+      "bar_id": "planetario-de-bogota",
+      "fecha": "2026-12-12",
+      "hora": "20:00",
+      "titulo": "La Pambelé: salsa brava en el domo",
+      "artista": "La Pambelé",
+      "genero": "salsa",
+      "precio": null,
+      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-11/planes-planetario-de-bogota-concierto-la-pambele-el-12-de-diciembre"
     },
     {
       "id": "la-terraza-salsera-2026-12-12-tornamesa-abierta",
@@ -112,6 +134,17 @@
       "fuente": "https://www.salsavida.com/event/colombia/bogota/viernes-de-acetato-at-la-terraza-salsera/"
     },
     {
+      "id": "bulevar-rooftop-2026-12-19-tardeo",
+      "bar_id": "bulevar-rooftop",
+      "fecha": "2026-12-19",
+      "hora": "13:00",
+      "titulo": "Tardeo de salsa en la terraza",
+      "artista": null,
+      "genero": "salsa",
+      "precio": "$32.500",
+      "fuente": "https://www.salsavida.com/event/colombia/bogota/el-tardeo-de-bulevar/"
+    },
+    {
       "id": "bogota-dance-club-2026-12-19-tardeo-solos-y-solas",
       "bar_id": "bogota-dance-club",
       "fecha": "2026-12-19",
@@ -121,6 +154,17 @@
       "genero": "salsa",
       "precio": "$20.000",
       "fuente": "https://www.salsavida.com/event/colombia/bogota/tardeo-latino-solos-y-solas-at-bogota-dance-club/"
+    },
+    {
+      "id": "teatro-cafam-2026-12-19-los-melodicos",
+      "bar_id": "teatro-cafam",
+      "fecha": "2026-12-19",
+      "hora": "17:00",
+      "titulo": "Los Melódicos: concierto navideño (funciones 5 y 8 p. m.)",
+      "artista": "Los Melódicos",
+      "genero": "salsa",
+      "precio": "$160.000 a $208.000 (preventa)",
+      "fuente": "https://cafam.checkout.tuboleta.com/selection/event/date?productId=10230581839583"
     },
     {
       "id": "la-terraza-salsera-2026-12-19-tornamesa-abierta",
@@ -154,6 +198,17 @@
       "genero": "salsa",
       "precio": "$20.000 (incluye una bebida)",
       "fuente": "https://www.salsavida.com/event/colombia/bogota/domingo-superbailable-at-bogota-dance-club/"
+    },
+    {
+      "id": "cumbia-house-2026-12-23-ultima-fiesta-del-ano",
+      "bar_id": "cumbia-house",
+      "fecha": "2026-12-23",
+      "hora": null,
+      "titulo": "La última fiesta del año",
+      "artista": null,
+      "genero": "cumbia",
+      "precio": "$35.000",
+      "fuente": "https://cumbiahouse.com/eventos/la-ultima-fiesta-del-ano-2026/"
     },
     {
       "id": "galeria-cafe-libro-parque-93-2026-12-24-fiesta-navidena",
