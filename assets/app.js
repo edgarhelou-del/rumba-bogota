@@ -20,7 +20,7 @@
   var REPO_ISSUES = "https://github.com/edgarhelou-del/rumba-bogota/issues/new";
   /* Canal alterno para sugerencias. null = solo GitHub.
      Ejemplos: { tipo: "email", valor: "hola@ejemplo.com" } o { tipo: "whatsapp", valor: "573001234567" } */
-  var CONTACTO_ALTERNATIVO = null;
+  var CONTACTO_ALTERNATIVO = { tipo: 'email', valor: 'edgarhelou@gmail.com' };
 
   var estado = {
     bares: [], eventos: [], porId: {}, hoy: null, diaHoy: null, actualizado: null,
