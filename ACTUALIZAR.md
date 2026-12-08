@@ -157,6 +157,8 @@ auditorios. Cada día, además de revisar los bares, haz estos tres barridos:
    colombiana concierto Bogotá".
 3. **Por artista.** Busca próximas fechas en Bogotá de artistas referentes de cada género, por ejemplo:
    salsa: Grupo Niche, Guayacán, Fruko y sus Tesos, La 33, Orquesta Yemayá, Sonora Carruseles;
+   salsa bogotana independiente: Labia Fina, La Pambelé, Nick Salas Orquesta, Los Cotopla Boys (y las bandas
+   que vayan apareciendo en las fichas: cada artista nuevo de un evento entra a esta lista);
    Pacífico: Grupo Bahía, Herencia de Timbiquí, Nidia Góngora, Canalón de Timbiquí, Kombilesa Mí;
    andina: Las Mijas, Trío Instrumental Colombiano, Velo de Oza, Jorge Velosa;
    caribe y cumbia: Totó la Momposina, Petrona Martínez, Los Gaiteros de San Jacinto, Ondatrópica,

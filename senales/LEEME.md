@@ -21,3 +21,11 @@ buscadores o reportes de usuarios que aún no están (o no estaban) en la guía.
 ```
 
 Flujo: explorador (pendiente → confirmado) → backend (confirmado → integrado) → base-datos valida → director publica.
+
+## Reportes directos (`reportes.json`)
+
+Sugerencias que llegan del dueño o de usuarios (issues con la etiqueta "sugerencia" o mensajes directos).
+Regla: un reporte del dueño es evidencia suficiente para publicar; se intenta verificar igual y se anota
+el resultado. Un reporte de un usuario anónimo es una señal: pasa por el explorador como cualquier candidato.
+Los eventos publicados por reporte usan como `fuente` la URL de este archivo en GitHub, y el sitio muestra
+"Reportado por la comunidad".

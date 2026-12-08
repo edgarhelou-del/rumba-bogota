@@ -57,6 +57,17 @@
       "fuente": "https://www.120dbbogota.com/post/muchacumbia-fest-2026-regresa-a-bogot%C3%A1-con-turbo-sonidero-orihuela-mss-y-negro-dub"
     },
     {
+      "id": "quiebracanto-2026-12-11-labia-fina",
+      "bar_id": "quiebracanto",
+      "fecha": "2026-12-11",
+      "hora": null,
+      "titulo": "Labia Fina en vivo",
+      "artista": "Labia Fina",
+      "genero": "salsa",
+      "precio": null,
+      "fuente": "https://github.com/edgarhelou-del/rumba-bogota/blob/main/senales/reportes.json"
+    },
+    {
       "id": "matik-matik-2026-12-11-cotopla-boys",
       "bar_id": "matik-matik",
       "fecha": "2026-12-11",
