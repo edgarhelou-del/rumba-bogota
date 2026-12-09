@@ -597,8 +597,8 @@
   {
     "id": "bulevar-salsa-bar-chapinero",
     "clase": "lugar",
-    "nombre": "Bulevar Salsa Bar (sede Chapinero)",
-    "hipotesis": "Sede de Bulevar en Calle 51 #7-57 (Chapinero); la de Cra. 13 #82-37 podría ser el Bulevar Rooftop ya catalogado.",
+    "nombre": "Bulevar Salsa Bar (Chapinero)",
+    "hipotesis": "Bar de salsa para bailar en la Cl 51 # 7-57 (Chapinero), de vie a sáb y domingos festivos de 8 p. m. a 5 a. m., con DJ, música en vivo y shows de baile. Es de la misma marca que Bulevar Rooftop (Cra 13 # 82-37, Zona T), que es su versión de terraza con tardeos los sábados.",
     "generos_probables": [
       "salsa"
     ],
@@ -608,14 +608,61 @@
         "plataforma": "otro",
         "fecha": "2026-11",
         "nota": "Guía Hard Salsa: dos sedes"
+      },
+      {
+        "url": "",
+        "plataforma": "usuario",
+        "fecha": "2026-12-09",
+        "nota": "Formulario 9/12/2026 12:50:11 — Tipo: (vacío) | Nombre: \"Bulevard\" | Lugar: Chapinero | sin géneros, fecha, enlace ni comentario (probablemente Bulevar, sede Chapinero)"
+      },
+      {
+        "url": "https://hardsalsabogota.com/bares-salsa/",
+        "plataforma": "otro",
+        "fecha": "2026-12-08",
+        "nota": "Bulevar Salsa Bar: sedes Chapinero Cl 51 #7-57 y Zona T Cra 13 #82-37 (concepto rooftop); vie, sáb y dom festivos 8 p. m.-5 a. m.; IG bulevarsalsabar; tel. 321 9760237 / WhatsApp 322 4376825"
+      },
+      {
+        "url": "https://visitbogota.co/es/que-hacer-en-bogota/cultura-entretenimiento-y-vida-nocturna/bulevar-salsa-bar",
+        "plataforma": "otro",
+        "fecha": "2026",
+        "nota": "Visit Bogotá (portal oficial de turismo): Cl 51 #7-57 Chapinero; vie, sáb y dom festivos 8 p. m.-5 a. m.; cover solo en algunos eventos; DJ, presentaciones en vivo y shows de baile"
+      },
+      {
+        "url": "https://www.fiesgo.com/bulevar-salsa",
+        "plataforma": "otro",
+        "fecha": "2026-12-09",
+        "nota": "Página de reservas/boletería de Bulevar Salsa (Chapinero): Cl 51 #7-57; vie, sáb y dom festivos 8 p. m.-5 a. m.; WhatsApp +57 322 437 6825; próximos: vie 11 dic 'Viernes de Bulevar (Petronio)' y sáb 12 dic 'Se metió Petronio', 8 p. m.; pasados 4-5 dic, 28 nov (Remate Salsa al Parque), 14-21 nov"
+      },
+      {
+        "url": "https://eventario.co/places/bulevar-salsa-bar/",
+        "plataforma": "otro",
+        "fecha": "2026-09-02",
+        "nota": "Bulevar Salsa Bar, Cl 51 #7-57; salsa con DJ y en vivo"
+      },
+      {
+        "url": "https://www.instagram.com/bulevarsalsabar/",
+        "plataforma": "instagram",
+        "fecha": "2026-12-09",
+        "nota": "Cuenta propia indexada como 'BULEVAR SALSA - CHAPINERO (@bulevarsalsabar)'; no se pudo leer el contenido"
+      },
+      {
+        "url": "https://www.salsavida.com/es/event/colombia/bogota/el-tardeo-de-bulevar/",
+        "plataforma": "otro",
+        "fecha": "2026-12-09",
+        "nota": "Organizador Bulevar Rooftop (web fiesgo.com, tel. +57 320 965 8265), Cra 13 #82-37 Zona T; tardeos sáb 5 dic (agotado) y sáb 19 dic 2026, 1-6 p. m., COP 30.000 + 2.500 de servicio"
       }
     ],
-    "evidencia": [],
-    "confianza": "media",
-    "estado": "pendiente",
+    "evidencia": [
+      "https://www.fiesgo.com/bulevar-salsa",
+      "https://visitbogota.co/es/que-hacer-en-bogota/cultura-entretenimiento-y-vida-nocturna/bulevar-salsa-bar",
+      "https://hardsalsabogota.com/bares-salsa/",
+      "https://www.instagram.com/bulevarsalsabar/"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Verificar si es la misma marca que bulevar-rooftop y si la sede de Chapinero sigue abierta."
+    "revisado": "2026-12-09",
+    "motivo": "Confirmado: página de reservas del propio bar (Fiesgo) con eventos de diciembre de 2026, más Visit Bogotá y Hard Salsa recientes, que coinciden en dirección y horario. Misma marca que bulevar-rooftop, pero otra sede, otro horario y otra programación: conviene una ficha nueva. El cover no tiene monto publicado."
   },
   {
     "id": "pachanga-y-pochola",
@@ -2083,5 +2130,55 @@
     "detectado": "2026-12-08",
     "revisado": "2026-12-08",
     "motivo": "Una sola fuente no oficial. Falta confirmar el teatro y su dirección, el género (andina colombiana o latinoamericana), el precio y una fuente oficial."
+  },
+  {
+    "id": "kinder",
+    "clase": "lugar",
+    "nombre": "Kinder (Proyecto Kinder / Kaputt Club)",
+    "hipotesis": "\"Kinder\" es Proyecto Kinder, la nueva sede del club Kaputt en un antiguo colegio de Chapinero (Cl 63 # 15-70); programa techno y electrónica, no salsa ni folclor colombiano.",
+    "generos_probables": [
+      "electrónica (fuera de la guía)"
+    ],
+    "senales": [
+      {
+        "url": "",
+        "plataforma": "usuario",
+        "fecha": "2026-12-09",
+        "nota": "Formulario 9/12/2026 4:40:39 — Tipo: Bar | Nombre: \"Kinder\" | sin géneros, lugar, enlace ni comentario"
+      },
+      {
+        "url": "https://www.las2orillas.co/proyecto-kinder-abrio-sus-puertas-el-nuevo-templo-nocturno-que-bogota-esperaba/",
+        "plataforma": "prensa",
+        "fecha": "2026-12-09",
+        "nota": "Proyecto Kinder, club en un antiguo colegio católico de Chapinero; cartel de techno, house y nuevas tendencias electrónicas"
+      },
+      {
+        "url": "https://www.technoairlines.com/club/kaputt-club-proyecto-kinder-bogota",
+        "plataforma": "otro",
+        "fecha": "2026-10-08",
+        "nota": "Kaputt Club / Proyecto Kinder, Calle 63 No. 15-70; programación mayoritariamente techno; eventos oct-nov 2026"
+      },
+      {
+        "url": "https://www.technoairlines.com/event/kaputt-club-proyecto-kinder-presenta-wasteland-day-2-kaputt-club-proyecto-kinder-2026-10-31",
+        "plataforma": "otro",
+        "fecha": "2026-10-31",
+        "nota": "Evento techno Wasteland en Proyecto Kinder (sigue activo)"
+      },
+      {
+        "url": "https://cambiocolombia.com/cultura/articulo/2025/3/de-kaputt-kinder-el-nuevo-parque-de-diversiones-de-los-amantes-de-la-noche-en-bogota",
+        "plataforma": "prensa",
+        "fecha": "2025-03",
+        "nota": "De Kaputt a Kínder: nuevo club nocturno (no se pudo leer el texto)"
+      }
+    ],
+    "evidencia": [
+      "https://www.technoairlines.com/club/kaputt-club-proyecto-kinder-bogota",
+      "https://www.las2orillas.co/proyecto-kinder-abrio-sus-puertas-el-nuevo-templo-nocturno-que-bogota-esperaba/"
+    ],
+    "confianza": "alta",
+    "estado": "descartado",
+    "detectado": "2026-12-09",
+    "revisado": "2026-12-09",
+    "motivo": "Fuera de los géneros de la guía: existe y está activo, pero es un club de techno/electrónica (Kaputt). No se encontró otro bar \"Kinder\" con salsa o folclor en Bogotá."
   }
 ]

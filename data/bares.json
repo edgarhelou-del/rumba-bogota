@@ -83,6 +83,40 @@
     "verificado": "2026-12-07"
   },
   {
+    "id": "bulevar-salsa-bar-chapinero",
+    "nombre": "Bulevar Salsa Bar (Chapinero)",
+    "tipo": "bar",
+    "generos": [
+      "salsa"
+    ],
+    "descripcion": "Discoteca de salsa a una cuadra de la Séptima en Chapinero, hermana del Bulevar Rooftop de la Zona T. Es de noche y para bailar: DJ, música en vivo, shows y bailarines de planta hasta la madrugada.",
+    "barrio": null,
+    "zona": "Chapinero",
+    "direccion": "Cl 51 # 7-57",
+    "horario": "Vie–Sáb y domingos festivos 8 p. m.–5 a. m.",
+    "programacion_fija": [
+      {
+        "dia": "viernes",
+        "descripcion": "Salsa para bailar con DJ, música en vivo y shows de baile"
+      },
+      {
+        "dia": "sábado",
+        "descripcion": "Salsa para bailar con DJ, música en vivo y shows de baile"
+      }
+    ],
+    "cover": null,
+    "instagram": "https://www.instagram.com/bulevarsalsabar/",
+    "web": "https://www.fiesgo.com/bulevar-salsa",
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Bulevar+Salsa+Bar+Calle+51+7-57+Bogota",
+    "fuentes": [
+      "https://www.fiesgo.com/bulevar-salsa",
+      "https://visitbogota.co/es/que-hacer-en-bogota/cultura-entretenimiento-y-vida-nocturna/bulevar-salsa-bar",
+      "https://hardsalsabogota.com/bares-salsa/"
+    ],
+    "verificado": "2026-12-09"
+  },
+  {
     "id": "casa-kilele",
     "nombre": "Casa Kilele",
     "tipo": "escenario",
