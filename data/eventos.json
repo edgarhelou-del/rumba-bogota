@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T10:05:42-05:00",
+  "actualizado": "2026-12-09T10:08:46-05:00",
   "eventos": [
     {
       "id": "teatro-jorge-eliecer-gaitan-2026-12-09-gaitan-al-aire-60",
@@ -33,6 +33,17 @@
       "genero": "salsa",
       "precio": "$20.000",
       "fuente": "https://www.salsavida.com/event/colombia/bogota/nick-salas-orquesta-at-galeria-cafe-libro-parque-93/"
+    },
+    {
+      "id": "parque-villa-aranjuez-2026-12-11-tarima-navidena",
+      "bar_id": "parque-villa-aranjuez",
+      "fecha": "2026-12-11",
+      "hora": "14:00",
+      "titulo": "Tarima navideña con orquestas tropicales y salsa",
+      "artista": null,
+      "genero": "salsa",
+      "precio": "Entrada libre",
+      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-navidad-parques-villa-aranjuez-y-alcala-usaquen-bogota"
     },
     {
       "id": "la-terraza-salsera-2026-12-11-viernes-de-acetato",
@@ -88,6 +99,17 @@
       "genero": "cumbia",
       "precio": null,
       "fuente": "https://www.120dbbogota.com/post/agenda-semanal-120db-bogot%C3%A1-7-de-diciembre-a-13-de-diciembre"
+    },
+    {
+      "id": "parque-villa-aranjuez-2026-12-12-tarima-navidena",
+      "bar_id": "parque-villa-aranjuez",
+      "fecha": "2026-12-12",
+      "hora": "14:00",
+      "titulo": "Tarima navideña con orquestas tropicales y salsa",
+      "artista": null,
+      "genero": "salsa",
+      "precio": "Entrada libre",
+      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-navidad-parques-villa-aranjuez-y-alcala-usaquen-bogota"
     },
     {
       "id": "bogota-dance-club-2026-12-12-tardeo-solos-y-solas",
@@ -156,6 +178,17 @@
       "fuente": "https://dancetomic.com/eventos/bogota/golazo-salsero-mulenze-18504"
     },
     {
+      "id": "parque-villa-aranjuez-2026-12-13-tarima-navidena",
+      "bar_id": "parque-villa-aranjuez",
+      "fecha": "2026-12-13",
+      "hora": "14:00",
+      "titulo": "Tarima navideña con orquestas tropicales y salsa",
+      "artista": null,
+      "genero": "salsa",
+      "precio": "Entrada libre",
+      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-navidad-parques-villa-aranjuez-y-alcala-usaquen-bogota"
+    },
+    {
       "id": "bogota-dance-club-2026-12-13-domingo-superbailable",
       "bar_id": "bogota-dance-club",
       "fecha": "2026-12-13",
@@ -165,6 +198,17 @@
       "genero": "salsa",
       "precio": "$20.000 (incluye una bebida)",
       "fuente": "https://www.salsavida.com/event/colombia/bogota/domingo-superbailable-at-bogota-dance-club/"
+    },
+    {
+      "id": "teatro-colon-2026-12-16-las-mijas",
+      "bar_id": "teatro-colon",
+      "fecha": "2026-12-16",
+      "hora": "19:30",
+      "titulo": "Las Mijas presentan su nuevo EP",
+      "artista": "Las Mijas",
+      "genero": "andina",
+      "precio": null,
+      "fuente": "https://cna.checkout.tuboleta.com/selection/event/date?productId=10230544203374"
     },
     {
       "id": "galeria-cafe-libro-parque-93-2026-12-17-clan-del-solar",

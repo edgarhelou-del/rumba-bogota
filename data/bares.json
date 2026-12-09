@@ -550,6 +550,30 @@
     "verificado": "2026-12-08"
   },
   {
+    "id": "parque-villa-aranjuez",
+    "nombre": "Parque Villa Aranjuez",
+    "tipo": "escenario",
+    "generos": [
+      "salsa"
+    ],
+    "descripcion": "Parque público del norte de Usaquén que en diciembre de 2026 recibe una de las tarimas bailables gratuitas de Navidad es Cultura, con orquestas tropicales y de salsa. Plan al aire libre para bailar en familia.",
+    "barrio": null,
+    "zona": "Usaquén",
+    "direccion": "Calle 165B con Transversal 13D",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Parque+Villa+Aranjuez+Usaquen+Bogota",
+    "fuentes": [
+      "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-navidad-parques-villa-aranjuez-y-alcala-usaquen-bogota",
+      "https://www.pulzo.com/nacion/bogota/navidad-es-cultura-2026-en-bogota-fechas-actividades-y-artistas-en-parques-de-usaquen-PP5369130A"
+    ],
+    "verificado": "2026-12-09"
+  },
+  {
     "id": "planetario-de-bogota",
     "nombre": "Planetario de Bogotá",
     "tipo": "escenario",

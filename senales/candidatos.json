@@ -248,10 +248,11 @@
     "id": "evento-navidad-villa-aranjuez-2026",
     "clase": "evento",
     "nombre": "Navidad es Cultura: La música se toma los parques (Villa Aranjuez, Usaquén)",
-    "hipotesis": "Tarimas bailables gratis 11–13 dic 2026, 2–10 p. m., Parque Villa Aranjuez (Calle 165B con Tv. 13D), con La 33 (salsa), Los 50 de Joselito y Orquesta María Canela.",
+    "hipotesis": "Tarimas bailables gratis 'Navidad es Cultura: la música se toma los parques' (también listado como 'Usaquén suena a Navidad 2026'), vie 11 a dom 13 dic 2026, 2–10 p. m., Parque Villa Aranjuez (Calle 165B con Tv. 13D, Usaquén). Cartel bailable con salsa (La 33), cumbia y porro (Orquesta de Lucho Bermúdez), Pacífico (Hugo Candelario) y tropical; la Alcaldía no publica el cartel por día.",
     "generos_probables": [
       "salsa",
-      "caribe"
+      "caribe",
+      "pacifico"
     ],
     "senales": [
       {
@@ -265,16 +266,42 @@
         "plataforma": "otro",
         "fecha": "2026-12-08",
         "nota": "Agenda Oído en Vivo lista 'Usaquén Suena a Navidad 2026', vie 11 dic 2 p. m., Parque Villas de Aranjuez, con La Real Charanga, Orquesta de Lucho Bermúdez y Orquesta Djembe Mujeres (salsa, tropical, folclor). La ficha del evento no se pudo abrir."
+      },
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-09",
+        "nota": "Relectura: 'Usaquén suena a Navidad 2026', vie 11 dic 2 p. m., Parque Villas de Aranjuez; múltiples artistas, entre ellos El Pez, Sabor Capital, Danny Marín, La Real Charanga, Hugo Candelario, Orquesta de Lucho Bermúdez y Los Mirlos; categorías Salsa, Tropical, Tradicionales/Folclor, Vallenato y otras."
+      },
+      {
+        "url": "https://www.pulzo.com/nacion/bogota/navidad-es-cultura-2026-en-bogota-fechas-actividades-y-artistas-en-parques-de-usaquen-PP5369130A",
+        "plataforma": "prensa",
+        "fecha": "2026-12-01",
+        "nota": "Villa Aranjuez 11–13 dic, 2–10 p. m., más de 50 artistas en 52 presentaciones; entrada libre."
       }
     ],
     "evidencia": [
-      "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-navidad-parques-villa-aranjuez-y-alcala-usaquen-bogota"
+      {
+        "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-navidad-parques-villa-aranjuez-y-alcala-usaquen-bogota",
+        "fecha": "2026-12-09",
+        "dice": "Fuente oficial (Alcaldía/Portal Bogotá, publicada 1 dic y actualizada 2 dic 2026): Parque Villa Aranjuez, calle 165B con Transversal 13D, 11 al 13 de diciembre, 2:00 a 10:00 p. m., entrada gratuita, 'dos grandes tarimas bailables con la mejor música navideña'; el secretario de Cultura nombra a Los Mirlos, Los 50 de Joselito, La 33, César Morris y Orquesta María Canela (sin asignar día ni parque)."
+      },
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "fecha": "2026-12-09",
+        "dice": "Agenda Oído en Vivo: 'Usaquén suena a Navidad 2026', 11 dic 2 p. m., Parque Villas de Aranjuez; con La Real Charanga, Hugo Candelario, Orquesta de Lucho Bermúdez, Los Mirlos, Sabor Capital y otros; géneros salsa, tropical y folclor entre otros."
+      },
+      {
+        "url": "https://www.pulzo.com/nacion/bogota/navidad-es-cultura-2026-en-bogota-fechas-actividades-y-artistas-en-parques-de-usaquen-PP5369130A",
+        "fecha": "2026-12-09",
+        "dice": "Pulzo (1 dic 2026): Villa Aranjuez 11–13 dic, 2–10 p. m., gratis."
+      }
     ],
     "confianza": "alta",
-    "estado": "pendiente",
+    "estado": "integrado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "La página oficial (relectura 2026-12-08) ya no nombra artistas ni géneros (ni La 33). Solo Oído en Vivo da artistas tropicales/salsa para el 11 dic; falta una segunda fuente con el cartel por día."
+    "revisado": "2026-12-09",
+    "motivo": "Integrado: nuevo escenario parque-villa-aranjuez y tres eventos (11, 12 y 13 dic, 14:00, Entrada libre, artista null porque no hay cartel por día). Fuente oficial bogota.gov.co confirma fechas, horario, dirección, gratuidad y artistas (La 33, Los Mirlos, Los 50 de Joselito, César Morris, Orquesta María Canela) sin asignarlos a parque ni día."
   },
   {
     "id": "evento-punto-bare-ano-nuevo-gcl93",
@@ -394,14 +421,20 @@
         "plataforma": "maps",
         "fecha": "",
         "nota": "Ficha en Waze con la dirección"
+      },
+      {
+        "url": "https://vota.org/es/colombia/fontibon/el-panteon-de-la-salsa",
+        "plataforma": "maps",
+        "fecha": "",
+        "nota": "Ficha de reseñas en directorio (sin fecha; no leída)."
       }
     ],
     "evidencia": [],
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Hard Salsa (reciente) + Pulzo (2024, >12 meses). Muy probable; falta una segunda fuente de 2026."
+    "revisado": "2026-12-09",
+    "motivo": "Hard Salsa (reciente) + Pulzo (2024, >12 meses). Muy probable; falta una segunda fuente de 2026. 2026-12-09: búsqueda sin fuente nueva de 2026 (solo blog de 2007, Waze y directorios sin fecha)."
   },
   {
     "id": "habana-93",
@@ -429,8 +462,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Direcciones no coinciden; segunda fuente de 2024."
+    "revisado": "2026-12-09",
+    "motivo": "Direcciones no coinciden; segunda fuente de 2024. 2026-12-09: búsqueda sin resultados nuevos."
   },
   {
     "id": "mulenze",
@@ -476,6 +509,12 @@
         "plataforma": "instagram",
         "fecha": "",
         "nota": "Cuenta propia del lugar (aparece en buscador; no se pudo leer directo)"
+      },
+      {
+        "url": "https://github.com/edgarhelou-del/rumba-bogota/issues/1",
+        "plataforma": "usuario",
+        "fecha": "2026-12-08",
+        "nota": "Issue #1 'Lugar: Mulense' (formulario «¿Falta algo?»): tipo Lugar, género Salsa, sin barrio, enlace ni comentario. Es la misma sugerencia del formulario ya registrada; corresponde a Mulenze, ya integrado. No se comentó en GitHub."
       }
     ],
     "evidencia": [
@@ -493,7 +532,7 @@
     "confianza": "alta",
     "estado": "integrado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
+    "revisado": "2026-12-09",
     "motivo": "Dos fuentes independientes recientes coinciden en nombre y dirección (Hard Salsa y evento de Dancetomic publicado por la cuenta del lugar con fechas de dic 2026–ene 2027). Sin señales de cierre. 'Mulense' = Mulenze (no hay otro lugar con ese nombre en Bogotá; Mulenze Popayán es otro negocio)."
   },
   {
@@ -522,8 +561,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Coinciden Hard Salsa y Wanderlog, pero las reseñas de Wanderlog tienen más de 12 meses. Falta una fuente de 2026 o una cuenta propia."
+    "revisado": "2026-12-09",
+    "motivo": "Coinciden Hard Salsa y Wanderlog, pero las reseñas de Wanderlog tienen más de 12 meses. Falta una fuente de 2026 o una cuenta propia. 2026-12-09: búsqueda sin resultados nuevos."
   },
   {
     "id": "el-raton-salsa-club",
@@ -545,7 +584,7 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
+    "revisado": "2026-12-09",
     "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
   },
   {
@@ -562,13 +601,19 @@
         "plataforma": "otro",
         "fecha": "2026-11",
         "nota": "Guía Hard Salsa"
+      },
+      {
+        "url": "https://files.visitbogota.co/drpl/en/node/5291",
+        "plataforma": "prensa",
+        "fecha": "",
+        "nota": "Visit Bogotá (sin fecha visible): bares de salsa romántica en el Outlet Las Américas (Cra. 60 #12-55): Chaney, La Diez, Natural, El Sonero, entre otros. Coincide con la sede de Puente Aranda; sin fecha, no basta para confirmar."
       }
     ],
     "evidencia": [],
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
+    "revisado": "2026-12-09",
     "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
   },
   {
@@ -591,7 +636,7 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
+    "revisado": "2026-12-09",
     "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
   },
   {
@@ -684,13 +729,19 @@
         "plataforma": "prensa",
         "fecha": "2018-12-11",
         "nota": "Sede Galerías (vieja)"
+      },
+      {
+        "url": "https://bogota.gov.co/mi-ciudad/cultura-deporte-y-recreacion/donde-bailar-salsa-en-bogota",
+        "plataforma": "prensa",
+        "fecha": "2018-12-11",
+        "nota": "Alcaldía 2018: Pachanga y Pochola en Cra. 27 #53-41 (Galerías). Vieja; otra dirección."
       }
     ],
     "evidencia": [],
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
+    "revisado": "2026-12-09",
     "motivo": "Segunda fuente antigua y con otra dirección."
   },
   {
@@ -958,14 +1009,20 @@
         "plataforma": "prensa",
         "fecha": "2026-11",
         "nota": "Imperdibles Alcaldía"
+      },
+      {
+        "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-11/planes-bogota-navidad-andina-en-monserrate-noviembre-27-enero11-2027",
+        "plataforma": "prensa",
+        "fecha": "2026-11-25",
+        "nota": "Página oficial: 'Navidad a la colombiana' es una muestra de danza de los países andinos (12 y 19 dic, 9 ene); sin hora ni músicos; solo la Filarmónica se nombra (27 nov, ya pasó)."
       }
     ],
     "evidencia": [],
     "confianza": "media",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Es danza, no está claro que haya música andina colombiana en vivo; falta hora."
+    "revisado": "2026-12-09",
+    "motivo": "La fuente oficial lo describe como muestra de danza dentro del alumbrado (tiquete de funicular $35.000), sin música en vivo ni artistas. No es un evento de música para la guía."
   },
   {
     "id": "boogaloop",
@@ -2059,8 +2116,8 @@
     "confianza": "alta",
     "estado": "confirmado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Boletería oficial más una segunda fuente. El Teatro Colsubsidio no está en data/bares.json: el backend tendría que crearlo como escenario. Boletas agotadas; no hay precio publicado."
+    "revisado": "2026-12-09",
+    "motivo": "pendiente de entrar en ventana (desde 2026-12-30)"
   },
   {
     "id": "surco",
@@ -2082,8 +2139,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Solo hay un evento, en una sola fuente. Falta confirmar la dirección, ver si programa cumbia o folclor con regularidad y encontrar su cuenta propia."
+    "revisado": "2026-12-09",
+    "motivo": "Solo hay un evento, en una sola fuente. Falta confirmar la dirección, ver si programa cumbia o folclor con regularidad y encontrar su cuenta propia. 2026-12-09: sin fuentes nuevas."
   },
   {
     "id": "artifice-arte-y-cafe",
@@ -2122,14 +2179,26 @@
         "plataforma": "otro",
         "fecha": "2026-12-08",
         "nota": "Agenda Oído en Vivo: 'Serie de Conciertos Diciembre', jue 10 dic, 7 p. m., Teatro Nancy Kotal de Cortés, categoría Tradicionales/Folclor. La ficha del evento no se pudo abrir."
+      },
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-09",
+        "nota": "Relectura: sigue listado 'Serie de conciertos diciembre', jue 10 dic 7 p. m., Teatro Nancy Kotal de Cortés, Lucio Feuillet y Las Áñez, Tradicionales/Folclor. La ficha del evento no se pudo abrir (acceso bloqueado)."
+      },
+      {
+        "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/nuevo-escenario-para-la-cultura-bogota-teatro-nancy-kotal-abril-2026",
+        "plataforma": "prensa",
+        "fecha": "2026-04-27",
+        "nota": "El Teatro Nancy Kotal de Cortés (275 sillas, abierto en abril de 2026) está en la sede centro del Centro Colombo Americano; no da dirección exacta."
       }
     ],
     "evidencia": [],
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Una sola fuente no oficial. Falta confirmar el teatro y su dirección, el género (andina colombiana o latinoamericana), el precio y una fuente oficial."
+    "revisado": "2026-12-09",
+    "motivo": "Sigue con una sola fuente no oficial. No se encontró la agenda del Colombo Americano ni boletería. Falta dirección exacta de la sede centro, precio y género preciso (Las Áñez: canción colombiana/latinoamericana a capela; encaje con 'andina' dudoso). Si no aparece fuente oficial antes del 10 dic, descartar."
   },
   {
     "id": "kinder",
@@ -2180,5 +2249,187 @@
     "detectado": "2026-12-09",
     "revisado": "2026-12-09",
     "motivo": "Fuera de los géneros de la guía: existe y está activo, pero es un club de techno/electrónica (Kaputt). No se encontró otro bar \"Kinder\" con salsa o folclor en Bogotá."
+  },
+  {
+    "id": "evento-las-mijas-teatro-colon-2026-12-16",
+    "clase": "evento",
+    "nombre": "Diciembre CNA: Las Mijas – Mistika Mijistika en vivo (Teatro Colón)",
+    "hipotesis": "Concierto del dúo Las Mijas el miércoles 16 dic 2026 a las 7:30 p. m. en el Teatro Colón (Calle 10 #5-32), dentro de la temporada 'Diciembre CNA'; canciones propias entre canción latinoamericana y música andina, con guitarras, bombo y looping, más teatro y humor. Con boletería (Tuboleta); precio no publicado en las fuentes leídas.",
+    "generos_probables": [
+      "andina"
+    ],
+    "senales": [
+      {
+        "url": "https://revistadc.com/musica/grupo-bahia-las-mijas-binomio-de-oro-entre-otros-llegan-al-centro-nacional-de-las-artes/",
+        "plataforma": "prensa",
+        "fecha": "2026-11-18",
+        "nota": "Revista DC: Las Mijas, 16 dic, 7:30 p. m., Teatro Colón; música latinoamericana y andina."
+      },
+      {
+        "url": "https://oazis.app/en/event/diciembre-2026-en-el-centro-nacional-de-las-artes",
+        "plataforma": "otro",
+        "fecha": "2026-12-09",
+        "nota": "Oazis: Las Mijas 'Mistika Mijistika', 16 dic 7:30 p. m., Teatro Colón, con boletería."
+      }
+    ],
+    "evidencia": [
+      {
+        "url": "https://eneldelia.gov.co/event/diciembre-cna-las-mijas/",
+        "fecha": "2026-12-09",
+        "dice": "Página oficial del Centro Nacional de las Artes: Diciembre CNA – Las Mijas, 16 dic 2026, 7:30 p. m., Teatro Colón, Calle 10 # 5-32; 'canción latinoamericana, música andina' con teatro, improvisación y humor; entrada con boletería en Tuboleta (tuboleta.com/es/eventos/las-mijas); precio no indicado."
+      },
+      {
+        "url": "https://revistadc.com/musica/grupo-bahia-las-mijas-binomio-de-oro-entre-otros-llegan-al-centro-nacional-de-las-artes/",
+        "fecha": "2026-12-09",
+        "dice": "Revista DC (18 nov 2026): misma fecha, hora y sala."
+      }
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
+    "detectado": "2026-12-09",
+    "revisado": "2026-12-09",
+    "motivo": "Integrado como teatro-colon-2026-12-16-las-mijas (fuente: boletería oficial Tuboleta CNA, 19:30, Sala Teatro Colón). Evidencia adicional: eneldelia.gov.co y revistadc.com."
+  },
+  {
+    "id": "evento-pedro-bombo-cna-2026-12-16",
+    "clase": "evento",
+    "nombre": "Diciembre CNA: Pedro Bombo (Plazoleta del Centro Nacional de las Artes)",
+    "hipotesis": "Concierto gratuito al aire libre de Pedro Bombo con 12 músicos, de música andina, el miércoles 16 dic 2026 a las 6 p. m. en la plazoleta del Centro Nacional de las Artes (junto al Teatro Colón).",
+    "generos_probables": [
+      "andina"
+    ],
+    "senales": [
+      {
+        "url": "https://oazis.app/en/event/diciembre-2026-en-el-centro-nacional-de-las-artes",
+        "plataforma": "otro",
+        "fecha": "2026-12-09",
+        "nota": "Oazis: Pedro Bombo y 12 músicos, música andina, 16 dic 6 p. m., Plazoleta del CNA, gratis."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-09",
+    "revisado": "2026-12-09",
+    "motivo": "Una sola fuente no oficial. Buscar la ficha en eneldelia.gov.co (agenda Diciembre CNA) o en el Ministerio de las Culturas."
+  },
+  {
+    "id": "evento-melodicos-sinfonico-vive-claro-2026-12-11",
+    "clase": "evento",
+    "nombre": "Melódicos Sinfónico (Vive Claro Distrito Cultural)",
+    "hipotesis": "Concierto de Los Melódicos con la Sinfónica Bogotá y José Ricardo el viernes 11 dic 2026 a las 5:30 p. m. en Vive Claro Distrito Cultural; tropical/salsa con formato sinfónico.",
+    "generos_probables": [
+      "salsa",
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-09",
+        "nota": "Agenda Oído en Vivo: 'Melódicos Sinfónico', vie 11 dic 5:30 p. m., Vive Claro Distrito Cultural; Los Melódicos, Sinfónica Bogotá y José Ricardo; Tropical, Sinfónica, Salsa. Ficha no se pudo abrir."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-09",
+    "revisado": "2026-12-09",
+    "motivo": "Una sola fuente. No aparece en la portada de viveclaro.co ni en la nota de El Tiempo (10 nov 2026) sobre la agenda de Vive Claro. Hay un resultado de Tuboleta 'Los Melódicos – concierto navideño' (no leído; puede ser el del Teatro Cafam del 19 dic, ya en catálogo). Vive Claro no está en data/bares.json."
+  },
+  {
+    "id": "evento-ensamble-macondo-biblored",
+    "clase": "evento",
+    "nombre": "Ensamble Macondo en BibloRed",
+    "hipotesis": "Presentaciones gratuitas del Ensamble Macondo (folclor) en bibliotecas públicas: jue 10 dic 2026, 3 p. m., Biblioteca La Peña, y vie 11 dic, 2 p. m., Biblioteca Virgilio Barco.",
+    "generos_probables": [
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-09",
+        "nota": "Agenda Oído en Vivo: 'Ensamble Macondo en Biblored', 10 dic 3 p. m. (Biblioteca Pública La Peña) y 11 dic 2 p. m. (Biblioteca Pública Virgilio Barco); categoría Tradicionales/Folclor."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-09",
+    "revisado": "2026-12-09",
+    "motivo": "Una sola fuente y género sin precisar (puede ser música de cuentos o infantil). Buscar la agenda de BibloRed."
+  },
+  {
+    "id": "el-bochinche-cafe-bar",
+    "clase": "lugar",
+    "nombre": "El Bochinche Café-Bar",
+    "hipotesis": "Café-bar en el centro (Calle 22 #1-26, Santa Fe, cerca de La Macarena/Las Aguas) con noches de baile de salsa, champeta y cumbia (y dancehall), entrada libre.",
+    "generos_probables": [
+      "salsa",
+      "caribe",
+      "cumbia"
+    ],
+    "senales": [
+      {
+        "url": "https://eventario.co/events/salsa-champeta-dancehall-cumbia/",
+        "plataforma": "otro",
+        "fecha": "2026-10-01",
+        "nota": "Eventario: 'Salsa Champeta Dancehall Cumbia', jue 1 oct, 7:30 p. m.–2:50 a. m., El Bochinche Café-Bar, Calle 22 #1-26, entrada libre (finalizado)."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-09",
+    "revisado": "2026-12-09",
+    "motivo": "Una sola fuente no oficial; año del evento no explícito. Falta cuenta propia, programación regular y confirmar que sigue abierto."
+  },
+  {
+    "id": "salsotecas-outlet-las-americas",
+    "clase": "lugar",
+    "nombre": "El Sonero y Natural (zona salsera del Outlet Las Américas)",
+    "hipotesis": "Bares de salsa romántica en el Outlet Las Américas (Cra. 60 #12-55, Puente Aranda), junto a Chaney y La Diez: El Sonero y Natural.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://files.visitbogota.co/drpl/en/node/5291",
+        "plataforma": "prensa",
+        "fecha": "",
+        "nota": "Visit Bogotá (sin fecha): nombra Chaney, La Diez, Natural, El Sonero y otros en el Outlet Las Américas."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-09",
+    "revisado": "2026-12-09",
+    "motivo": "Mención sin fecha y sin dirección por local. Separar en candidatos individuales si aparecen fuentes propias."
+  },
+  {
+    "id": "evento-cna-programacion-gratuita-diciembre",
+    "clase": "evento",
+    "nombre": "Diciembre CNA: programación gratuita (Mokumba Violines Caucanos, La Rueda de Daya Mutis, La Terrorista del Sabor)",
+    "hipotesis": "Dentro de 'Diciembre CNA' (6–20 dic 2026) hay presentaciones gratuitas de Mokumba Violines Caucanos (violines caucanos, afro del norte del Cauca/Pacífico), La Rueda de Daya Mutis y La Terrorista del Sabor, sin fechas publicadas.",
+    "generos_probables": [
+      "pacifico",
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://oazis.app/en/event/diciembre-2026-en-el-centro-nacional-de-las-artes",
+        "plataforma": "otro",
+        "fecha": "2026-12-09",
+        "nota": "Oazis lista estos grupos en la programación gratuita del CNA sin fecha ni hora."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-09",
+    "revisado": "2026-12-09",
+    "motivo": "Sin fechas ni horas; buscar la agenda completa en eneldelia.gov.co."
   }
 ]
