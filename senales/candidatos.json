@@ -2431,5 +2431,61 @@
     "detectado": "2026-12-09",
     "revisado": "2026-12-09",
     "motivo": "Sin fechas ni horas; buscar la agenda completa en eneldelia.gov.co."
+  },
+  {
+    "id": "mr-bum",
+    "clase": "lugar",
+    "nombre": "Mr. Bum Audiobar",
+    "hipotesis": "Mr. Bum Audiobar es un audiobar en Usaquén (Cra. 6 #116-56, Santa Bárbara) que sigue abierto en 2026; su programación es sobre todo jazz, jazz vocal, proyectos de autor y experimentales, más noches de karaoke y temáticas. Solo hay una noche suelta de marimba del Pacífico (Marimbea con Grupo Viche); no se halló programación regular de salsa ni de música folclórica colombiana.",
+    "generos_probables": [
+      "jazz"
+    ],
+    "senales": [
+      {
+        "url": "",
+        "plataforma": "usuario",
+        "fecha": "2026-12-09",
+        "nota": "Formulario 9/12/2026 17:30:26 — Tipo: Bar | Nombre: \"Mr bum\" | sin géneros, fecha, lugar, enlace ni comentario"
+      },
+      {
+        "url": "https://eventario.co/places/mr-bum-audiobar/",
+        "plataforma": "otro",
+        "fecha": "2026-12-09",
+        "nota": "Ficha de Eventario: Cra. 6 #116-56; bar con música en vivo, karaoke y noches temáticas. Eventos pasados: Sarah Lenka (7 nov), Marimbea con Grupo Viche (7 oct, año sin confirmar), Perro dormido (28 may)."
+      },
+      {
+        "url": "https://www.120dbbogota.com/post/sarah-lenka-del-jazz-y-el-blues-a-la-memoria-de-las-mujeres-de-su-familia",
+        "plataforma": "prensa",
+        "fecha": "2026-11-05",
+        "nota": "120dB anuncia a Sarah Lenka (jazz y blues, en trío) en Mr Bum Audiobar el sábado 7 de noviembre de 2026, Cra. 6 #116-56, Usaquén."
+      },
+      {
+        "url": "https://www.pekkasmusic.com/past-events.html",
+        "plataforma": "otro",
+        "fecha": "2026-02-04",
+        "nota": "Músico anota una presentación en Mr BUM Audiobar el 4 de febrero de 2026."
+      },
+      {
+        "url": "https://www.lauraoteromusic.com/calendar.html",
+        "plataforma": "otro",
+        "fecha": "2023-09-27",
+        "nota": "Jazz vocal en Mr. Bum Audiobar en 2022 y 2023."
+      },
+      {
+        "url": "https://mrbumaudiobar.com/",
+        "plataforma": "otro",
+        "fecha": "2026-12-09",
+        "nota": "Web oficial (no se pudo leer: el proxy bloquea el dominio). También tiene Instagram @mrbumaudiobar y página de Facebook, que no se pueden leer sin sesión."
+      }
+    ],
+    "evidencia": [
+      "https://eventario.co/places/mr-bum-audiobar/",
+      "https://www.120dbbogota.com/post/sarah-lenka-del-jazz-y-el-blues-a-la-memoria-de-las-mujeres-de-su-familia"
+    ],
+    "confianza": "alta",
+    "estado": "descartado",
+    "detectado": "2026-12-09",
+    "revisado": "2026-12-09",
+    "motivo": "El lugar existe y sigue activo (dos fuentes independientes de 2026), pero no encaja en la guía: es un audiobar de jazz, música de autor y karaoke, sin salsa ni música folclórica colombiana regular. Solo tuvo una noche suelta de marimba (Marimbea con Grupo Viche). No está en data/ (se buscó por nombre y dirección). Se puede volver a evaluar si empieza a programar música colombiana con regularidad."
   }
 ]
