@@ -1,17 +1,6 @@
 {
-  "actualizado": "2026-12-09T10:08:46-05:00",
+  "actualizado": "2026-12-10T10:05:38-05:00",
   "eventos": [
-    {
-      "id": "teatro-jorge-eliecer-gaitan-2026-12-09-gaitan-al-aire-60",
-      "bar_id": "teatro-jorge-eliecer-gaitan",
-      "fecha": "2026-12-09",
-      "hora": "18:00",
-      "titulo": "Gaitán al Aire Vol. 60",
-      "artista": "Coroncoro Ensamble Vocal y Discos Guacharaca",
-      "genero": "cumbia",
-      "precio": "Entrada libre",
-      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-11/navidad-con-musica-y-baile-en-el-teatro-jorge-eliecer-gaitan"
-    },
     {
       "id": "teatro-colon-2026-12-10-grupo-bahia",
       "bar_id": "teatro-colon",
@@ -200,6 +189,17 @@
       "fuente": "https://www.salsavida.com/event/colombia/bogota/domingo-superbailable-at-bogota-dance-club/"
     },
     {
+      "id": "teatro-colon-2026-12-16-pedro-bombo",
+      "bar_id": "teatro-colon",
+      "fecha": "2026-12-16",
+      "hora": "18:00",
+      "titulo": "Pedro Bombo: música andina en la plazoleta del CNA",
+      "artista": "Pedro Bombo",
+      "genero": "andina",
+      "precio": "Entrada libre",
+      "fuente": "https://oazis.app/en/event/diciembre-2026-en-el-centro-nacional-de-las-artes"
+    },
+    {
       "id": "teatro-colon-2026-12-16-las-mijas",
       "bar_id": "teatro-colon",
       "fecha": "2026-12-16",
@@ -222,6 +222,17 @@
       "fuente": "https://www.salsavida.com/event/colombia/bogota/el-clan-del-solar-at-galeria-cafe-libro-parque-93/"
     },
     {
+      "id": "parque-alcala-2026-12-18-tarima-navidena",
+      "bar_id": "parque-alcala",
+      "fecha": "2026-12-18",
+      "hora": "14:00",
+      "titulo": "Tarima navideña bailable de Navidad es Cultura",
+      "artista": null,
+      "genero": "salsa",
+      "precio": "Entrada libre",
+      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-navidad-parques-villa-aranjuez-y-alcala-usaquen-bogota"
+    },
+    {
       "id": "la-terraza-salsera-2026-12-18-viernes-de-acetato",
       "bar_id": "la-terraza-salsera",
       "fecha": "2026-12-18",
@@ -242,6 +253,17 @@
       "genero": "salsa",
       "precio": "$32.500",
       "fuente": "https://www.salsavida.com/event/colombia/bogota/el-tardeo-de-bulevar/"
+    },
+    {
+      "id": "parque-alcala-2026-12-19-tarima-navidena",
+      "bar_id": "parque-alcala",
+      "fecha": "2026-12-19",
+      "hora": "14:00",
+      "titulo": "Tarima navideña bailable de Navidad es Cultura",
+      "artista": null,
+      "genero": "salsa",
+      "precio": "Entrada libre",
+      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-navidad-parques-villa-aranjuez-y-alcala-usaquen-bogota"
     },
     {
       "id": "bogota-dance-club-2026-12-19-tardeo-solos-y-solas",
@@ -297,6 +319,17 @@
       "genero": "salsa",
       "precio": "Desde $30.000",
       "fuente": "https://dancetomic.com/eventos/bogota/golazo-salsero-mulenze-18504"
+    },
+    {
+      "id": "parque-alcala-2026-12-20-tarima-navidena",
+      "bar_id": "parque-alcala",
+      "fecha": "2026-12-20",
+      "hora": "14:00",
+      "titulo": "Tarima navideña bailable de Navidad es Cultura",
+      "artista": null,
+      "genero": "salsa",
+      "precio": "Entrada libre",
+      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-navidad-parques-villa-aranjuez-y-alcala-usaquen-bogota"
     },
     {
       "id": "bogota-dance-club-2026-12-20-domingo-superbailable",

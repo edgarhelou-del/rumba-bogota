@@ -550,6 +550,30 @@
     "verificado": "2026-12-08"
   },
   {
+    "id": "parque-alcala",
+    "nombre": "Parque Alcalá",
+    "tipo": "escenario",
+    "generos": [
+      "salsa"
+    ],
+    "descripcion": "Parque público de Usaquén, cerca de la Autopista Norte, que en diciembre de 2026 recibe la segunda tarima bailable gratuita de Navidad es Cultura en la localidad. Plan al aire libre para bailar en familia.",
+    "barrio": null,
+    "zona": "Usaquén",
+    "direccion": "Carreras 19 a 21 entre calles 136 y 139",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Parque+Alcala+Usaquen+Bogota",
+    "fuentes": [
+      "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-navidad-parques-villa-aranjuez-y-alcala-usaquen-bogota",
+      "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/planes-gratis-en-bogota-de-navidad-es-cultura-2026-diciembre-11-al-23"
+    ],
+    "verificado": "2026-12-10"
+  },
+  {
     "id": "parque-villa-aranjuez",
     "nombre": "Parque Villa Aranjuez",
     "tipo": "escenario",

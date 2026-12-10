@@ -8,5 +8,15 @@
     "integrado": [
       "eventos: quiebracanto-2026-12-11-labia-fina"
     ]
+  },
+  {
+    "id": "2026-12-08-issue-1-mulense",
+    "fecha_reporte": "2026-12-08",
+    "reportado_por": "issue #1 de GitHub (cuenta del dueño, edgarhelou-del, enviado desde el formulario «¿Falta algo?»)",
+    "reporte": "Lugar: Mulense. Género: Salsa. Sin barrio, enlace ni comentario. https://github.com/edgarhelou-del/rumba-bogota/issues/1",
+    "verificacion": "'Mulense' corresponde a Mulenze Salsa Club (Ak 7 # 50-61, Chapinero), ya en data/bares.json (id mulenze) con dos fuentes recientes: https://hardsalsabogota.com/bares-salsa/ y https://dancetomic.com/eventos/bogota/golazo-salsero-mulenze-18504. No hay otro lugar con ese nombre en Bogotá. Nada nuevo que integrar. El issue no se comentó ni se cerró (decisión del director/dueño).",
+    "integrado": [
+      "bares: mulenze (ya existía)"
+    ]
   }
 ]

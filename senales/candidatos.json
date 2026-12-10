@@ -433,8 +433,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-09",
-    "motivo": "Hard Salsa (reciente) + Pulzo (2024, >12 meses). Muy probable; falta una segunda fuente de 2026. 2026-12-09: búsqueda sin fuente nueva de 2026 (solo blog de 2007, Waze y directorios sin fecha)."
+    "revisado": "2026-12-10",
+    "motivo": "Hard Salsa (reciente) + Pulzo (2024, >12 meses). Muy probable; falta una segunda fuente de 2026. 2026-12-09: búsqueda sin fuente nueva de 2026 (solo blog de 2007, Waze y directorios sin fecha). 2026-12-10: búsqueda sin fuente nueva de 2026."
   },
   {
     "id": "habana-93",
@@ -532,8 +532,8 @@
     "confianza": "alta",
     "estado": "integrado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-09",
-    "motivo": "Dos fuentes independientes recientes coinciden en nombre y dirección (Hard Salsa y evento de Dancetomic publicado por la cuenta del lugar con fechas de dic 2026–ene 2027). Sin señales de cierre. 'Mulense' = Mulenze (no hay otro lugar con ese nombre en Bogotá; Mulenze Popayán es otro negocio)."
+    "revisado": "2026-12-10",
+    "motivo": "Dos fuentes independientes recientes coinciden en nombre y dirección (Hard Salsa y evento de Dancetomic publicado por la cuenta del lugar con fechas de dic 2026–ene 2027). Sin señales de cierre. 'Mulense' = Mulenze (no hay otro lugar con ese nombre en Bogotá; Mulenze Popayán es otro negocio). 2026-12-10: issue #1 sigue abierto (lo abrió la cuenta del dueño, edgarhelou-del, desde el formulario del sitio); corresponde a este bar, ya integrado. No se comentó ni cerró en GitHub. Registrado en senales/reportes.json."
   },
   {
     "id": "bilongo",
@@ -561,8 +561,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-09",
-    "motivo": "Coinciden Hard Salsa y Wanderlog, pero las reseñas de Wanderlog tienen más de 12 meses. Falta una fuente de 2026 o una cuenta propia. 2026-12-09: búsqueda sin resultados nuevos."
+    "revisado": "2026-12-10",
+    "motivo": "Coinciden Hard Salsa y Wanderlog, pero las reseñas de Wanderlog tienen más de 12 meses. Falta una fuente de 2026 o una cuenta propia. 2026-12-09: búsqueda sin resultados nuevos. 2026-12-10: búsqueda sin fuente nueva de 2026."
   },
   {
     "id": "el-raton-salsa-club",
@@ -1512,8 +1512,8 @@
     "confianza": "baja",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Fecha no verificada; probablemente fuera de la ventana."
+    "revisado": "2026-12-10",
+    "motivo": "Fecha no verificada; probablemente fuera de la ventana. 2026-12-10: sin novedad."
   },
   {
     "id": "la-barra-del-negro-charly",
@@ -2139,8 +2139,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-09",
-    "motivo": "Solo hay un evento, en una sola fuente. Falta confirmar la dirección, ver si programa cumbia o folclor con regularidad y encontrar su cuenta propia. 2026-12-09: sin fuentes nuevas."
+    "revisado": "2026-12-10",
+    "motivo": "Solo hay un evento, en una sola fuente. Falta confirmar la dirección, ver si programa cumbia o folclor con regularidad y encontrar su cuenta propia. 2026-12-09: sin fuentes nuevas. 2026-12-10: solo apareció technoairlines.com, que copia el mismo evento de RA (no es fuente independiente)."
   },
   {
     "id": "artifice-arte-y-cafe",
@@ -2195,10 +2195,10 @@
     ],
     "evidencia": [],
     "confianza": "media",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-09",
-    "motivo": "Sigue con una sola fuente no oficial. No se encontró la agenda del Colombo Americano ni boletería. Falta dirección exacta de la sede centro, precio y género preciso (Las Áñez: canción colombiana/latinoamericana a capela; encaje con 'andina' dudoso). Si no aparece fuente oficial antes del 10 dic, descartar."
+    "revisado": "2026-12-10",
+    "motivo": "Sigue con una sola fuente no oficial. No se encontró la agenda del Colombo Americano ni boletería. Falta dirección exacta de la sede centro, precio y género preciso (Las Áñez: canción colombiana/latinoamericana a capela; encaje con 'andina' dudoso). Si no aparece fuente oficial antes del 10 dic, descartar. 2026-12-10: tampoco aparece fuente oficial (Colombo Americano ni boletería); es hoy. Descartado según el plazo fijado."
   },
   {
     "id": "kinder",
@@ -2304,14 +2304,31 @@
         "plataforma": "otro",
         "fecha": "2026-12-09",
         "nota": "Oazis: Pedro Bombo y 12 músicos, música andina, 16 dic 6 p. m., Plazoleta del CNA, gratis."
+      },
+      {
+        "url": "https://eneldelia.gov.co/local/teatro-colon/",
+        "plataforma": "otro",
+        "fecha": "2026-12-10",
+        "nota": "Página oficial del Centro Nacional de las Artes (Ministerio de las Culturas), agenda del Teatro Colón/CNA: 'Diciembre CNA: Pedro Bombo', 16 de diciembre, 6:00 p. m., música andina. No muestra precio ni sala."
       }
     ],
-    "evidencia": [],
-    "confianza": "media",
-    "estado": "pendiente",
+    "evidencia": [
+      {
+        "url": "https://eneldelia.gov.co/local/teatro-colon/",
+        "fecha": "2026-12-10",
+        "dice": "Fuente oficial del CNA: 'Diciembre CNA: Pedro Bombo', 16 dic 2026, 6:00 p. m., música andina."
+      },
+      {
+        "url": "https://oazis.app/en/event/diciembre-2026-en-el-centro-nacional-de-las-artes",
+        "fecha": "2026-12-10",
+        "dice": "Pedro Bombo con 12 músicos, música andina, 16 dic 6:00 p. m., Plazoleta del CNA, entrada libre; enlaza la ficha oficial eneldelia.gov.co/event/diciembre-2026-en-el-centro-nacional-de-las-artes/."
+      }
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
     "detectado": "2026-12-09",
-    "revisado": "2026-12-09",
-    "motivo": "Una sola fuente no oficial. Buscar la ficha en eneldelia.gov.co (agenda Diciembre CNA) o en el Ministerio de las Culturas."
+    "revisado": "2026-12-10",
+    "motivo": "Confirmado con la agenda oficial del CNA (eneldelia.gov.co) + Oazis, que coinciden en fecha, hora y género. Lugar en catálogo: teatro-colon (la presentación es en la plazoleta del CNA, Calle 11 #5-60). Entrada libre según Oazis (la página oficial no muestra precio)."
   },
   {
     "id": "evento-melodicos-sinfonico-vive-claro-2026-12-11",
@@ -2334,8 +2351,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-09",
-    "revisado": "2026-12-09",
-    "motivo": "Una sola fuente. No aparece en la portada de viveclaro.co ni en la nota de El Tiempo (10 nov 2026) sobre la agenda de Vive Claro. Hay un resultado de Tuboleta 'Los Melódicos – concierto navideño' (no leído; puede ser el del Teatro Cafam del 19 dic, ya en catálogo). Vive Claro no está en data/bares.json."
+    "revisado": "2026-12-10",
+    "motivo": "Una sola fuente. No aparece en la portada de viveclaro.co ni en la nota de El Tiempo (10 nov 2026) sobre la agenda de Vive Claro. Hay un resultado de Tuboleta 'Los Melódicos – concierto navideño' (no leído; puede ser el del Teatro Cafam del 19 dic, ya en catálogo). Vive Claro no está en data/bares.json. 2026-12-10: Oído en Vivo lo sigue listando (11 dic 5:30 p. m.); búsquedas en Vive Claro/Tuboleta sin resultado. Si mañana no aparece fuente oficial, descartar."
   },
   {
     "id": "evento-ensamble-macondo-biblored",
@@ -2351,14 +2368,20 @@
         "plataforma": "otro",
         "fecha": "2026-12-09",
         "nota": "Agenda Oído en Vivo: 'Ensamble Macondo en Biblored', 10 dic 3 p. m. (Biblioteca Pública La Peña) y 11 dic 2 p. m. (Biblioteca Pública Virgilio Barco); categoría Tradicionales/Folclor."
+      },
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-10",
+        "nota": "Oído en Vivo: Ensamble Macondo en BibloRed, 10 dic 3 p. m. (Biblioteca Pública La Peña) y 11 dic 2 p. m. (Biblioteca Virgilio Barco), categoría Tradicionales/Folclor."
       }
     ],
     "evidencia": [],
     "confianza": "baja",
     "estado": "pendiente",
     "detectado": "2026-12-09",
-    "revisado": "2026-12-09",
-    "motivo": "Una sola fuente y género sin precisar (puede ser música de cuentos o infantil). Buscar la agenda de BibloRed."
+    "revisado": "2026-12-10",
+    "motivo": "Una sola fuente y género sin precisar (puede ser música de cuentos o infantil). Buscar la agenda de BibloRed. 2026-12-10: sigue con una sola fuente; género sin precisar."
   },
   {
     "id": "el-bochinche-cafe-bar",
@@ -2429,8 +2452,8 @@
     "confianza": "baja",
     "estado": "pendiente",
     "detectado": "2026-12-09",
-    "revisado": "2026-12-09",
-    "motivo": "Sin fechas ni horas; buscar la agenda completa en eneldelia.gov.co."
+    "revisado": "2026-12-10",
+    "motivo": "Sin fechas ni horas; buscar la agenda completa en eneldelia.gov.co. 2026-12-10: La Terrorista del Sabor se separó como candidato propio (18 dic). Mokumba Violines Caucanos y La Rueda de Daya Mutis siguen sin fecha publicada; la página oficial del Teatro Colón/CNA solo lista hasta el 16 dic."
   },
   {
     "id": "mr-bum",
@@ -2487,5 +2510,94 @@
     "detectado": "2026-12-09",
     "revisado": "2026-12-09",
     "motivo": "El lugar existe y sigue activo (dos fuentes independientes de 2026), pero no encaja en la guía: es un audiobar de jazz, música de autor y karaoke, sin salsa ni música folclórica colombiana regular. Solo tuvo una noche suelta de marimba (Marimbea con Grupo Viche). No está en data/ (se buscó por nombre y dirección). Se puede volver a evaluar si empieza a programar música colombiana con regularidad."
+  },
+  {
+    "id": "evento-terrorista-del-sabor-cna-2026-12-18",
+    "clase": "evento",
+    "nombre": "Diciembre CNA: La Terrorista del Sabor (Plazoleta del CNA)",
+    "hipotesis": "Concierto gratuito al aire libre de La Terrorista del Sabor (cumbia y vallenato con electrónica y punk, que ella llama 'terro-ritmo') el viernes 18 dic 2026, 8:00–10:30 p. m., en la plazoleta del Centro Nacional de las Artes, junto al Teatro Colón.",
+    "generos_probables": [
+      "cumbia",
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://oazis.app/es/evento/diciembre-cna-la-terrorista-del-sabor",
+        "plataforma": "otro",
+        "fecha": "2026-12-10",
+        "nota": "Oazis: 18 dic 2026, 20:00–22:30, entrada libre, organiza el CNA; dice Teatro Colón en la ficha y Plazoleta del CNA en la descripción. Enlaza la ficha oficial eneldelia.gov.co/event/diciembre-cna-la-terrorista-del-sabor/."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-10",
+    "revisado": "2026-12-10",
+    "motivo": "Una sola fuente no oficial leída. La ficha oficial en eneldelia.gov.co quedó bloqueada (no se pudo abrir) y no aparece en la página del Teatro Colón del CNA, que solo lista hasta el 16 dic. Encaje de género parcial (cumbia/vallenato fusionados con electrónica y punk). Reintentar la ficha oficial mañana."
+  },
+  {
+    "id": "evento-navidad-parque-alcala-2026",
+    "clase": "evento",
+    "nombre": "Navidad es Cultura: La música se toma los parques (Parque Alcalá, Usaquén)",
+    "hipotesis": "Segunda tarima bailable gratuita de 'Navidad es Cultura' en Usaquén: viernes 18 a domingo 20 dic 2026, 2:00–10:00 p. m., Parque Alcalá (carreras 19 a 21 con calles 136 a 139, cerca de la Autopista Norte). Mismo formato que Villa Aranjuez (ya integrado), con artistas bailables como La 33 (salsa) y Los Mirlos (cumbia), sin cartel por parque ni por día. Requiere un escenario nuevo (parque-alcala).",
+    "generos_probables": [
+      "salsa",
+      "cumbia",
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-navidad-parques-villa-aranjuez-y-alcala-usaquen-bogota",
+        "plataforma": "prensa",
+        "fecha": "2026-12-01",
+        "nota": "Alcaldía (publicada 1 dic, modificada 2 dic 2026): Parque Alcalá 18–20 dic, 2–10 p. m., gratis; 'tarimas bailables'; el secretario de Cultura nombra a Los Mirlos, Los 50 de Joselito, La 33, César Morris y Orquesta María Canela para las dos tarimas de Usaquén sin decir cuál."
+      },
+      {
+        "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/planes-gratis-en-bogota-de-navidad-es-cultura-2026-diciembre-11-al-23",
+        "plataforma": "prensa",
+        "fecha": "2026-12-01",
+        "nota": "Alcaldía: Parque Alcalá 18–20 dic, 2–10 p. m., carrera 19 / carrera 21 y calles 136 a 139; agrupaciones musicales y propuestas emergentes; gratis."
+      }
+    ],
+    "evidencia": [
+      {
+        "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-navidad-parques-villa-aranjuez-y-alcala-usaquen-bogota",
+        "fecha": "2026-12-10",
+        "dice": "Fuente oficial: Parque Alcalá, 18 al 20 de diciembre de 2026, 2:00 a 10:00 p. m., entrada gratuita, tarimas bailables con música navideña; artistas citados para las dos tarimas de Usaquén: La 33, Los Mirlos, Los 50 de Joselito, César Morris, Orquesta María Canela."
+      },
+      {
+        "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/planes-gratis-en-bogota-de-navidad-es-cultura-2026-diciembre-11-al-23",
+        "fecha": "2026-12-10",
+        "dice": "Fuente oficial: mismas fechas y horario; dirección carrera 19 / carrera 21 y calles 136 a 139, Usaquén."
+      }
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
+    "detectado": "2026-12-10",
+    "revisado": "2026-12-10",
+    "motivo": "Confirmado con la fuente oficial de la Alcaldía (fechas, horario, dirección y gratuidad), con el mismo criterio con que se integró Villa Aranjuez. Ojo: no hay cartel por parque ni por día, así que el artista va null; el género sale de los artistas nombrados para las dos tarimas de Usaquén. Oído en Vivo todavía no lo lista."
+  },
+  {
+    "id": "fonda-tres-caballos",
+    "clase": "lugar",
+    "nombre": "Fonda Tres Caballos",
+    "hipotesis": "Posible fonda o bar de música tropical/bailable; tiene un evento 'La Última del Año' con los Hermanos Medina el viernes 11 dic 2026 a las 7 p. m.",
+    "generos_probables": [
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-10",
+        "nota": "Oído en Vivo: 'La Última del Año', 11 dic 7 p. m., Fonda Tres Caballos, Hermanos Medina, categoría Tropical."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-10",
+    "revisado": "2026-12-10",
+    "motivo": "Una mención sin dirección; la búsqueda por nombre no dio resultados en Bogotá (puede estar en la Sabana). Falta ubicación, cuenta propia y saber si encaja en los géneros de la guía."
   }
 ]
