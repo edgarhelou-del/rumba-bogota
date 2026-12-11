@@ -427,14 +427,20 @@
         "plataforma": "maps",
         "fecha": "",
         "nota": "Ficha de reseñas en directorio (sin fecha; no leída)."
+      },
+      {
+        "url": "https://vota.org/es/colombia/fontibon/el-panteon-de-la-salsa",
+        "plataforma": "maps",
+        "fecha": "",
+        "nota": "Leída: salsa old-school con vinilos; dirección Calle 2 Cra. 78Q-2a (Fontibón), que no coincide con Waze (Cra. 71D #2A-13 Sur). Sin fechas."
       }
     ],
     "evidencia": [],
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-10",
-    "motivo": "Hard Salsa (reciente) + Pulzo (2024, >12 meses). Muy probable; falta una segunda fuente de 2026. 2026-12-09: búsqueda sin fuente nueva de 2026 (solo blog de 2007, Waze y directorios sin fecha). 2026-12-10: búsqueda sin fuente nueva de 2026."
+    "revisado": "2026-12-11",
+    "motivo": "Hard Salsa (reciente) + Pulzo (2024, >12 meses). Muy probable; falta una segunda fuente de 2026. 2026-12-09: búsqueda sin fuente nueva de 2026 (solo blog de 2007, Waze y directorios sin fecha). 2026-12-10: búsqueda sin fuente nueva de 2026. 2026-12-11: vota.org (leída) dice que es un local de salsa con ambiente old-school y noches de vinilo, pero sin fecha y con otra dirección (Calle 2 / Cra. 78Q, Fontibón). Sigue sin fuente de 2026 distinta de Hard Salsa."
   },
   {
     "id": "habana-93",
@@ -539,7 +545,7 @@
     "id": "bilongo",
     "clase": "lugar",
     "nombre": "Bilongo",
-    "hipotesis": "Bar de salsa en Chapinero Alto, Calle 69A #4-93, mié–sáb.",
+    "hipotesis": "Bar de salsa en Chapinero (Zona G), Calle 69A #4-93, segundo piso. Abre de miércoles a sábado desde las 5 p. m. y hace noches de tributo con música en vivo. Instagram @bilongocolombia.",
     "generos_probables": [
       "salsa"
     ],
@@ -555,14 +561,29 @@
         "plataforma": "maps",
         "fecha": "2026-10",
         "nota": "Ficha con la misma dirección (Cl. 69A #4-93, 2.º piso), horario mié–sáb, menciona música en vivo y show de salsa; reseñas más recientes de ago. 2025"
+      },
+      {
+        "url": "https://eventario.co/places/bilongo-colombia/",
+        "plataforma": "otro",
+        "fecha": "2026-10",
+        "nota": "Eventario: bar de salsa en Cl. 69a #4-93, 2.º piso (Chapinero, Zona G); mié–jue 5 p. m.–12 a. m., vie–sáb 5 p. m.–1 a. m.; eventos en 2026: Tributo a la Feria de Cali (1 oct 2026) y Tributo a Héctor Lavoe y Marc Anthony (7 oct 2026). Instagram @bilongocolombia."
+      },
+      {
+        "url": "https://www.tripadvisor.co/Restaurant_Review-g294074-d24938048-Reviews-Bilongo-Bogota.html",
+        "plataforma": "maps",
+        "fecha": "2022-09",
+        "nota": "TripAdvisor: misma dirección, reseña única de 2022 sobre buena salsa; sin señales de cierre."
       }
     ],
-    "evidencia": [],
-    "confianza": "media",
-    "estado": "pendiente",
+    "evidencia": [
+      "https://hardsalsabogota.com/bares-salsa/",
+      "https://eventario.co/places/bilongo-colombia/"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-10",
-    "motivo": "Coinciden Hard Salsa y Wanderlog, pero las reseñas de Wanderlog tienen más de 12 meses. Falta una fuente de 2026 o una cuenta propia. 2026-12-09: búsqueda sin resultados nuevos. 2026-12-10: búsqueda sin fuente nueva de 2026."
+    "revisado": "2026-12-11",
+    "motivo": "Dos fuentes independientes recientes coinciden en nombre, dirección y género: la guía Hard Salsa (nov 2026) y Eventario, con eventos de octubre de 2026. Los horarios difieren entre Eventario y TripAdvisor: usar los de Eventario (mié–sáb desde 5 p. m.) y dejar la verificación en Instagram."
   },
   {
     "id": "el-raton-salsa-club",
@@ -910,14 +931,26 @@
         "plataforma": "prensa",
         "fecha": "2026-03",
         "nota": "Cierre del Circuito Bajo Chapinero con salsa y cumbia"
+      },
+      {
+        "url": "https://songkick.com/venues/3983284-capital-live-concerts",
+        "plataforma": "otro",
+        "fecha": "2026-11",
+        "nota": "Songkick: Cra. 13 #48-90; programación 2026 casi toda metal/industrial (Opera IX, Bloodbath, Horna, Insite, Leo Middea)."
+      },
+      {
+        "url": "https://www.vamoseventos.com/venue/capital-live-concerts-bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12",
+        "nota": "Vamos Eventos: próximos Dformes 12 y 13 dic (desde $90.000); sin salsa ni cumbia."
       }
     ],
     "evidencia": [],
-    "confianza": "media",
+    "confianza": "baja",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
+    "revisado": "2026-12-11",
+    "motivo": "Existe (Cra. 13 #48-90), pero su programación de 2026 es casi toda metal/industrial; la noche de salsa y cumbia fue puntual. Encaje dudoso: descartar el 2026-12-22 si no aparece más programación de los géneros de la guía."
   },
   {
     "id": "teatro-acto-latino",
@@ -1408,14 +1441,20 @@
         "plataforma": "otro",
         "fecha": "2026-08",
         "nota": "Mulatos de Colombia, Renato Carranga"
+      },
+      {
+        "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-bogota-jornada-salsa-y-literatura-12-de-diciembre-2026",
+        "plataforma": "otro",
+        "fecha": "2026-12",
+        "nota": "Alcaldía: \"La salsa más allá del baile – Salsa con letras\", sáb 12 dic 2026, 2–4 p. m., Cra. 8A #15-63 sótano, con Filantrópika en vivo; entrada libre."
       }
     ],
     "evidencia": [],
     "confianza": "baja",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Actividad ocasional."
+    "revisado": "2026-12-11",
+    "motivo": "Existe y tiene actividad musical ocasional (carranga en ago 2026, salsa el 12 dic 2026). Se separa el evento del 12 dic como candidato propio. Como lugar fijo de la guía sigue siendo dudoso."
   },
   {
     "id": "teatro-mayor-jmsd",
@@ -1431,14 +1470,20 @@
         "plataforma": "prensa",
         "fecha": "2019-08-29",
         "nota": "Uber blog"
+      },
+      {
+        "url": "https://teatromayor.checkout.tuboleta.com/list/events",
+        "plataforma": "otro",
+        "fecha": "2026-12-11",
+        "nota": "Boletería oficial: en dic 2026 solo Navidad Filarmónica 17–20 dic."
       }
     ],
     "evidencia": [],
     "confianza": "baja",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "No se buscaron fechas dic 2026; revisar cartelera."
+    "revisado": "2026-12-11",
+    "motivo": "2026-12-11: la boletería oficial (teatromayor.checkout.tuboleta.com) solo muestra Navidad Filarmónica (17–20 dic) en la parte legible; no hay programación de los géneros de la guía en la ventana."
   },
   {
     "id": "casa-de-las-flores",
@@ -1506,14 +1551,20 @@
         "plataforma": "prensa",
         "fecha": "2026-05",
         "nota": ""
+      },
+      {
+        "url": "https://www.ntn24.com/noticias-entretenimiento/kevin-florez-zaider-y-la-factoria-encabezaran-el-champetiza-fest-2026-en-bogota-621207",
+        "plataforma": "prensa",
+        "fecha": "2026-05-09",
+        "nota": "NTN24: Champetiza Fest 2026 fue el 23 may 2026 en el Centro de Eventos Autopista Norte."
       }
     ],
     "evidencia": [],
-    "confianza": "baja",
-    "estado": "pendiente",
+    "confianza": "alta",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-10",
-    "motivo": "Fecha no verificada; probablemente fuera de la ventana. 2026-12-10: sin novedad."
+    "revisado": "2026-12-11",
+    "motivo": "Ya ocurrió: NTN24 (9 may 2026) fecha el festival el 23 de mayo de 2026 en el Centro de Eventos Autopista Norte. Fuera de la ventana."
   },
   {
     "id": "la-barra-del-negro-charly",
@@ -2139,8 +2190,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-10",
-    "motivo": "Solo hay un evento, en una sola fuente. Falta confirmar la dirección, ver si programa cumbia o folclor con regularidad y encontrar su cuenta propia. 2026-12-09: sin fuentes nuevas. 2026-12-10: solo apareció technoairlines.com, que copia el mismo evento de RA (no es fuente independiente)."
+    "revisado": "2026-12-11",
+    "motivo": "Solo hay un evento, en una sola fuente. Falta confirmar la dirección, ver si programa cumbia o folclor con regularidad y encontrar su cuenta propia. 2026-12-09: sin fuentes nuevas. 2026-12-10: solo apareció technoairlines.com, que copia el mismo evento de RA (no es fuente independiente). 2026-12-11: búsqueda por dirección sin fuentes nuevas."
   },
   {
     "id": "artifice-arte-y-cafe",
@@ -2345,23 +2396,27 @@
         "plataforma": "otro",
         "fecha": "2026-12-09",
         "nota": "Agenda Oído en Vivo: 'Melódicos Sinfónico', vie 11 dic 5:30 p. m., Vive Claro Distrito Cultural; Los Melódicos, Sinfónica Bogotá y José Ricardo; Tropical, Sinfónica, Salsa. Ficha no se pudo abrir."
+      },
+      {
+        "url": "https://www.songkick.com/es/venues/4600747-vive-claro-distrito-cultural",
+        "plataforma": "otro",
+        "fecha": "2026-12-11",
+        "nota": "Songkick de Vive Claro: en diciembre solo lista Slayer (5 dic); no aparece Melódicos Sinfónico."
       }
     ],
     "evidencia": [],
     "confianza": "media",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-09",
-    "revisado": "2026-12-10",
-    "motivo": "Una sola fuente. No aparece en la portada de viveclaro.co ni en la nota de El Tiempo (10 nov 2026) sobre la agenda de Vive Claro. Hay un resultado de Tuboleta 'Los Melódicos – concierto navideño' (no leído; puede ser el del Teatro Cafam del 19 dic, ya en catálogo). Vive Claro no está en data/bares.json. 2026-12-10: Oído en Vivo lo sigue listando (11 dic 5:30 p. m.); búsquedas en Vive Claro/Tuboleta sin resultado. Si mañana no aparece fuente oficial, descartar."
+    "revisado": "2026-12-11",
+    "motivo": "Una sola fuente. No aparece en la portada de viveclaro.co ni en la nota de El Tiempo (10 nov 2026) sobre la agenda de Vive Claro. Hay un resultado de Tuboleta 'Los Melódicos – concierto navideño' (no leído; puede ser el del Teatro Cafam del 19 dic, ya en catálogo). Vive Claro no está en data/bares.json. 2026-12-10: Oído en Vivo lo sigue listando (11 dic 5:30 p. m.); búsquedas en Vive Claro/Tuboleta sin resultado. Si mañana no aparece fuente oficial, descartar. 2026-12-11: el evento es hoy y sigue sin fuente oficial ni segunda fuente (Songkick de Vive Claro y búsquedas en Tuboleta sin resultado). Descartado por no verificable."
   },
   {
     "id": "evento-ensamble-macondo-biblored",
     "clase": "evento",
     "nombre": "Ensamble Macondo en BibloRed",
-    "hipotesis": "Presentaciones gratuitas del Ensamble Macondo (folclor) en bibliotecas públicas: jue 10 dic 2026, 3 p. m., Biblioteca La Peña, y vie 11 dic, 2 p. m., Biblioteca Virgilio Barco.",
-    "generos_probables": [
-      "caribe"
-    ],
+    "hipotesis": "Macondo Ensamble: ensamble de jazz (cuatro saxofones, batería y voz) que fusiona ritmos colombianos; gira gratuita por BibloRed, la última fecha en la ventana es el vie 11 dic 2026, 2 p. m., Biblioteca Pública Virgilio Barco.",
+    "generos_probables": [],
     "senales": [
       {
         "url": "https://oidoenvivo.com/ciudad/bogota",
@@ -2374,14 +2429,20 @@
         "plataforma": "otro",
         "fecha": "2026-12-10",
         "nota": "Oído en Vivo: Ensamble Macondo en BibloRed, 10 dic 3 p. m. (Biblioteca Pública La Peña) y 11 dic 2 p. m. (Biblioteca Virgilio Barco), categoría Tradicionales/Folclor."
+      },
+      {
+        "url": "https://radionacional.co/regiones/macondo-ensamble-bogota",
+        "plataforma": "prensa",
+        "fecha": "2026-11-30",
+        "nota": "Radio Nacional: Macondo Ensamble es jazz (cuatro saxofones, batería y voz) que fusiona ritmos tradicionales colombianos; gira gratuita por BibloRed, último 11 dic 2 p. m. en la Virgilio Barco; siguiente fecha 23 ene 2027 (Biblioteca Julio Mario Santo Domingo)."
       }
     ],
     "evidencia": [],
-    "confianza": "baja",
-    "estado": "pendiente",
+    "confianza": "alta",
+    "estado": "descartado",
     "detectado": "2026-12-09",
-    "revisado": "2026-12-10",
-    "motivo": "Una sola fuente y género sin precisar (puede ser música de cuentos o infantil). Buscar la agenda de BibloRed. 2026-12-10: sigue con una sola fuente; género sin precisar."
+    "revisado": "2026-12-11",
+    "motivo": "Dos fuentes coinciden en las fechas, pero el eje es jazz, no los géneros de la guía (encaje parcial). La única fecha restante en la ventana es hoy a las 2 p. m. en una biblioteca. La función del 23 ene 2027 queda fuera de la ventana."
   },
   {
     "id": "el-bochinche-cafe-bar",
@@ -2452,8 +2513,8 @@
     "confianza": "baja",
     "estado": "pendiente",
     "detectado": "2026-12-09",
-    "revisado": "2026-12-10",
-    "motivo": "Sin fechas ni horas; buscar la agenda completa en eneldelia.gov.co. 2026-12-10: La Terrorista del Sabor se separó como candidato propio (18 dic). Mokumba Violines Caucanos y La Rueda de Daya Mutis siguen sin fecha publicada; la página oficial del Teatro Colón/CNA solo lista hasta el 16 dic."
+    "revisado": "2026-12-11",
+    "motivo": "Sin fechas ni horas; buscar la agenda completa en eneldelia.gov.co. 2026-12-10: La Terrorista del Sabor se separó como candidato propio (18 dic). Mokumba Violines Caucanos y La Rueda de Daya Mutis siguen sin fecha publicada; la página oficial del Teatro Colón/CNA solo lista hasta el 16 dic. 2026-12-11: Oazis sigue sin fechas para Mokumba y La Rueda de Daya Mutis; la búsqueda no encontró otra fuente. El PDF de eneldelia.gov.co que aparece es de diciembre de 2025 y no los menciona."
   },
   {
     "id": "mr-bum",
@@ -2526,14 +2587,20 @@
         "plataforma": "otro",
         "fecha": "2026-12-10",
         "nota": "Oazis: 18 dic 2026, 20:00–22:30, entrada libre, organiza el CNA; dice Teatro Colón en la ficha y Plazoleta del CNA en la descripción. Enlaza la ficha oficial eneldelia.gov.co/event/diciembre-cna-la-terrorista-del-sabor/."
+      },
+      {
+        "url": "https://www.songkick.com/artists/10179314-la-terrorista-del-sabor/calendar",
+        "plataforma": "otro",
+        "fecha": "2026-12-11",
+        "nota": "Songkick de la artista: sin fechas publicadas. Shotgun: tampoco."
       }
     ],
     "evidencia": [],
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-10",
-    "revisado": "2026-12-10",
-    "motivo": "Una sola fuente no oficial leída. La ficha oficial en eneldelia.gov.co quedó bloqueada (no se pudo abrir) y no aparece en la página del Teatro Colón del CNA, que solo lista hasta el 16 dic. Encaje de género parcial (cumbia/vallenato fusionados con electrónica y punk). Reintentar la ficha oficial mañana."
+    "revisado": "2026-12-11",
+    "motivo": "Una sola fuente no oficial leída. La ficha oficial en eneldelia.gov.co quedó bloqueada (no se pudo abrir) y no aparece en la página del Teatro Colón del CNA, que solo lista hasta el 16 dic. Encaje de género parcial (cumbia/vallenato fusionados con electrónica y punk). Reintentar la ficha oficial mañana. 2026-12-11: la ficha oficial de eneldelia.gov.co sigue inaccesible (bloqueo del proxy/permiso). Songkick y Shotgun de la artista no listan la fecha. Sigue con una sola fuente."
   },
   {
     "id": "evento-navidad-parque-alcala-2026",
@@ -2599,5 +2666,86 @@
     "detectado": "2026-12-10",
     "revisado": "2026-12-10",
     "motivo": "Una mención sin dirección; la búsqueda por nombre no dio resultados en Bogotá (puede estar en la Sabana). Falta ubicación, cuenta propia y saber si encaja en los géneros de la guía."
+  },
+  {
+    "id": "evento-salsa-con-letras-ccl-2026-12-12",
+    "clase": "evento",
+    "nombre": "La salsa más allá del baile – Salsa con letras (Centro Cultural del Libro)",
+    "hipotesis": "Jornada gratuita de salsa y literatura el sábado 12 dic 2026, de 2:00 a 4:00 p. m., en el Centro Cultural del Libro (Carrera 8A No. 15-63, sótano; localidad Santa Fe). Música en vivo con Filantrópika y presentación del libro \"Las claves de la salsa en Colombia\" de Nelson Gómez, más baile y lectura de textos. Entrada libre.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-bogota-jornada-salsa-y-literatura-12-de-diciembre-2026",
+        "plataforma": "otro",
+        "fecha": "2026-12",
+        "nota": "Portal oficial de la Alcaldía: fecha, hora, dirección, artista y gratuidad."
+      }
+    ],
+    "evidencia": [
+      "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-bogota-jornada-salsa-y-literatura-12-de-diciembre-2026"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
+    "detectado": "2026-12-11",
+    "revisado": "2026-12-11",
+    "motivo": "Fuente oficial (Alcaldía de Bogotá). El lugar no está en data/bares.json: el backend debe crear el escenario centro-cultural-del-libro (Cra. 8A #15-63, sótano, Santa Fe) o anotarlo como lugar del evento. Es una charla con música en vivo, no una rumba."
+  },
+  {
+    "id": "evento-gran-baile-mayor-2026-12-15",
+    "clase": "evento",
+    "nombre": "Gran Baile Mayor (Navidad es Cultura) con Los 50 de Joselito, Los Mirlos y Los Rolling Ruanas",
+    "hipotesis": "Segunda edición del Gran Baile Mayor, gratis, el martes 15 dic 2026 desde las 2:00 p. m. en El Corazón de Bogotá Arena (antiguo Movistar Arena), Diagonal 61C #26-35, junto a El Campín. Tocan Los 50 de Joselito (tropical decembrino), Los Mirlos (cumbia amazónica) y Los Rolling Ruanas (carranga con rock), con danza de personas mayores. Entrada libre hasta completar aforo, desde los 10 años.",
+    "generos_probables": [
+      "cumbia",
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-en-bogota-en-navidad-gran-baile-mayor-en-movistar-arena",
+        "plataforma": "otro",
+        "fecha": "2026-12",
+        "nota": "Portal oficial de la Alcaldía: fecha, hora, lugar, dirección, artistas y gratuidad."
+      },
+      {
+        "url": "https://bogota.gov.co/que-hacer/agenda-cultural",
+        "plataforma": "otro",
+        "fecha": "2026-12-11",
+        "nota": "Agenda cultural oficial lo lista para el 15 dic, gratis."
+      }
+    ],
+    "evidencia": [
+      "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-en-bogota-en-navidad-gran-baile-mayor-en-movistar-arena"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
+    "detectado": "2026-12-11",
+    "revisado": "2026-12-11",
+    "motivo": "Fuente oficial. El lugar (El Corazón de Bogotá Arena / Movistar Arena) no está en data/bares.json y el backend debe crearlo como escenario. La página no nombra géneros: los asigno por los artistas (Los Mirlos = cumbia; Los 50 de Joselito = tropical/caribe)."
+  },
+  {
+    "id": "el-sitio",
+    "clase": "lugar",
+    "nombre": "El Sitio",
+    "hipotesis": "Bar de rumba con orquesta en vivo y DJ en El Chicó (Carrera 13 #85-65, edificio 85 Trece, 3.er piso). Abre de martes a domingo y lleva 27 años; antes estaba en el Parque de la 93. Probablemente crossover (salsa, merengue, vallenato y pop latino).",
+    "generos_probables": [
+      "salsa",
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://www.infobae.com/colombia/2026/11/24/el-sitio-se-mantiene-como-un-simbolo-de-la-rumba-bogotana-con-27-anos-de-historia-y-musica-en-vivo/",
+        "plataforma": "prensa",
+        "fecha": "2026-11-24",
+        "nota": "Infobae: dirección, mar–dom, música en vivo con orquesta y DJ; no nombra géneros."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-11",
+    "revisado": "2026-12-11",
+    "motivo": "Una sola fuente reciente, y no dice qué géneros toca. Falta su cuenta propia y confirmar si la salsa o lo tropical son el eje o solo parte del crossover."
   }
 ]

@@ -1,28 +1,6 @@
 {
-  "actualizado": "2026-12-10T10:05:38-05:00",
+  "actualizado": "2026-12-11T10:07:51-05:00",
   "eventos": [
-    {
-      "id": "teatro-colon-2026-12-10-grupo-bahia",
-      "bar_id": "teatro-colon",
-      "fecha": "2026-12-10",
-      "hora": "19:30",
-      "titulo": "Grupo Bahía en concierto",
-      "artista": "Grupo Bahía y Hugo Candelario González",
-      "genero": "currulao",
-      "precio": "$71.743 a $98.987 + servicio (Tuboleta)",
-      "fuente": "https://tuboleta.com/es/eventos/grupo-bahia"
-    },
-    {
-      "id": "galeria-cafe-libro-parque-93-2026-12-10-nick-salas",
-      "bar_id": "galeria-cafe-libro-parque-93",
-      "fecha": "2026-12-10",
-      "hora": "22:30",
-      "titulo": "Nick Salas Orquesta en vivo",
-      "artista": "Nick Salas Orquesta",
-      "genero": "salsa",
-      "precio": "$20.000",
-      "fuente": "https://www.salsavida.com/event/colombia/bogota/nick-salas-orquesta-at-galeria-cafe-libro-parque-93/"
-    },
     {
       "id": "parque-villa-aranjuez-2026-12-11-tarima-navidena",
       "bar_id": "parque-villa-aranjuez",
@@ -88,6 +66,17 @@
       "genero": "cumbia",
       "precio": null,
       "fuente": "https://www.120dbbogota.com/post/agenda-semanal-120db-bogot%C3%A1-7-de-diciembre-a-13-de-diciembre"
+    },
+    {
+      "id": "centro-cultural-del-libro-2026-12-12-salsa-con-letras",
+      "bar_id": "centro-cultural-del-libro",
+      "fecha": "2026-12-12",
+      "hora": "14:00",
+      "titulo": "Salsa con letras: libro y música en vivo",
+      "artista": "Filantrópika; Nelson Gómez (autor)",
+      "genero": "salsa",
+      "precio": "Entrada libre",
+      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-bogota-jornada-salsa-y-literatura-12-de-diciembre-2026"
     },
     {
       "id": "parque-villa-aranjuez-2026-12-12-tarima-navidena",
@@ -187,6 +176,17 @@
       "genero": "salsa",
       "precio": "$20.000 (incluye una bebida)",
       "fuente": "https://www.salsavida.com/event/colombia/bogota/domingo-superbailable-at-bogota-dance-club/"
+    },
+    {
+      "id": "el-corazon-de-bogota-arena-2026-12-15-gran-baile-mayor",
+      "bar_id": "el-corazon-de-bogota-arena",
+      "fecha": "2026-12-15",
+      "hora": "14:00",
+      "titulo": "Gran Baile Mayor de Navidad",
+      "artista": "Los 50 de Joselito, Los Mirlos, Los Rolling Ruanas",
+      "genero": "cumbia",
+      "precio": "Entrada libre",
+      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-en-bogota-en-navidad-gran-baile-mayor-en-movistar-arena"
     },
     {
       "id": "teatro-colon-2026-12-16-pedro-bombo",

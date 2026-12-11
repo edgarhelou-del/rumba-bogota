@@ -27,6 +27,30 @@
     "verificado": "2026-12-08"
   },
   {
+    "id": "bilongo",
+    "nombre": "Bilongo",
+    "tipo": "bar",
+    "generos": [
+      "salsa"
+    ],
+    "descripcion": "Bar de salsa en un segundo piso de la Zona G, con pista para bailar, orquestas y grupos en vivo y cócteles con sabores del Pacífico. Para bailar salsa con música en vivo.",
+    "barrio": "Chapinero (Zona G)",
+    "zona": "Chapinero",
+    "direccion": "Calle 69A # 4-93, piso 2",
+    "horario": "Mié–Jue 5 p. m.–12 a. m.; Vie–Sáb 5 p. m.–1 a. m.",
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": "https://www.instagram.com/bilongocolombia/",
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Bilongo+Calle+69A+4-93+Bogota",
+    "fuentes": [
+      "https://eventario.co/places/bilongo-colombia/",
+      "https://hardsalsabogota.com/bares-salsa/"
+    ],
+    "verificado": "2026-12-11"
+  },
+  {
     "id": "bogota-dance-club",
     "nombre": "Bogotá Dance Club",
     "tipo": "bar",
@@ -200,6 +224,29 @@
     "verificado": "2026-12-07"
   },
   {
+    "id": "centro-cultural-del-libro",
+    "nombre": "Centro Cultural del Libro",
+    "tipo": "escenario",
+    "generos": [
+      "salsa"
+    ],
+    "descripcion": "Centro cultural con librerías en pleno centro de Bogotá que acoge charlas y presentaciones; de vez en cuando programa jornadas de salsa y literatura con música en vivo. Plan para escuchar y conversar.",
+    "barrio": null,
+    "zona": "Centro",
+    "direccion": "Cra 8A # 15-63 (sótano)",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Centro+Cultural+del+Libro+Cra+8A+15-63+Bogota",
+    "fuentes": [
+      "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-bogota-jornada-salsa-y-literatura-12-de-diciembre-2026"
+    ],
+    "verificado": "2026-12-11"
+  },
+  {
     "id": "chan-chan-latino",
     "nombre": "Chan Chan Latino",
     "tipo": "bar",
@@ -299,6 +346,29 @@
       "https://www.infobae.com/colombia/2026/09/28/bogota-tendra-dos-meses-de-musica-en-vivo-mas-de-500-artistas-llegaran-a-33-espacios-en-7-localidades-conozca-la-programacion/"
     ],
     "verificado": "2026-12-07"
+  },
+  {
+    "id": "el-corazon-de-bogota-arena",
+    "nombre": "El Corazón de Bogotá Arena (antiguo Movistar Arena)",
+    "tipo": "escenario",
+    "generos": [
+      "cumbia"
+    ],
+    "descripcion": "Gran recinto cubierto junto al estadio El Campín para conciertos masivos; en diciembre recibe el Gran Baile Mayor gratuito con orquestas tropicales y cumbia.",
+    "barrio": null,
+    "zona": "Teusaquillo",
+    "direccion": "Diagonal 61C # 26-35",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=El+Corazon+de+Bogota+Arena+Diagonal+61C+26-35+Bogota",
+    "fuentes": [
+      "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-en-bogota-en-navidad-gran-baile-mayor-en-movistar-arena"
+    ],
+    "verificado": "2026-12-11"
   },
   {
     "id": "el-goce-pagano",
