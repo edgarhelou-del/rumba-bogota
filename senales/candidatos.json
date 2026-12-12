@@ -439,8 +439,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-11",
-    "motivo": "Hard Salsa (reciente) + Pulzo (2024, >12 meses). Muy probable; falta una segunda fuente de 2026. 2026-12-09: búsqueda sin fuente nueva de 2026 (solo blog de 2007, Waze y directorios sin fecha). 2026-12-10: búsqueda sin fuente nueva de 2026. 2026-12-11: vota.org (leída) dice que es un local de salsa con ambiente old-school y noches de vinilo, pero sin fecha y con otra dirección (Calle 2 / Cra. 78Q, Fontibón). Sigue sin fuente de 2026 distinta de Hard Salsa."
+    "revisado": "2026-12-12",
+    "motivo": "Hard Salsa (reciente) + Pulzo (2024, >12 meses). Muy probable; falta una segunda fuente de 2026. 2026-12-09: búsqueda sin fuente nueva de 2026 (solo blog de 2007, Waze y directorios sin fecha). 2026-12-10: búsqueda sin fuente nueva de 2026. 2026-12-11: vota.org (leída) dice que es un local de salsa con ambiente old-school y noches de vinilo, pero sin fecha y con otra dirección (Calle 2 / Cra. 78Q, Fontibón). Sigue sin fuente de 2026 distinta de Hard Salsa. 2026-12-12: búsqueda sin fuentes nuevas."
   },
   {
     "id": "habana-93",
@@ -605,8 +605,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-09",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
+    "revisado": "2026-12-12",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-12: búsqueda sin fuentes nuevas."
   },
   {
     "id": "la-diez-salsa",
@@ -634,8 +634,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-09",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
+    "revisado": "2026-12-12",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-12: se releyó Visit Bogotá (ya registrada, sin fecha) y no hay fuente nueva. Sigue pendiente."
   },
   {
     "id": "siguelo",
@@ -657,8 +657,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-09",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
+    "revisado": "2026-12-12",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-12: búsqueda sin fuentes nuevas."
   },
   {
     "id": "bulevar-salsa-bar-chapinero",
@@ -815,8 +815,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
+    "revisado": "2026-12-12",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-12: La ficha de Eventario (Cra. 72 #64C-97, El Encanto; salsa, jazz y ritmos caribeños) no tiene eventos futuros y su único evento es de abril. Sin segunda fuente."
   },
   {
     "id": "pedro-mandinga-rum-bar",
@@ -844,8 +844,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Directorio de la Alcaldía (2026) y Wanderlog coinciden en dirección y en salsa/son, pero Wanderlog no tiene fechas y no hay evidencia de música en vivo ni de pista de baile. Falta cuenta propia."
+    "revisado": "2026-12-12",
+    "motivo": "Directorio de la Alcaldía (2026) y Wanderlog coinciden en dirección y en salsa/son, pero Wanderlog no tiene fechas y no hay evidencia de música en vivo ni de pista de baile. Falta cuenta propia. 2026-12-12: búsqueda sin fuentes nuevas."
   },
   {
     "id": "pacha-wasi",
@@ -890,8 +890,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
+    "revisado": "2026-12-12",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-12: búsqueda sin fuentes nuevas."
   },
   {
     "id": "pulso-cafe-bar",
@@ -1528,8 +1528,8 @@
     "confianza": "baja",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Falta el nombre."
+    "revisado": "2026-12-12",
+    "motivo": "Falta el nombre. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-12: El Tiempo (6 abr 2026) da el nombre del cofundador (Cristian Quevedo), pero no el del bar; la búsqueda por su nombre no dio resultado."
   },
   {
     "id": "evento-champetiza-fest-2026",
@@ -2483,14 +2483,20 @@
         "plataforma": "prensa",
         "fecha": "",
         "nota": "Visit Bogotá (sin fecha): nombra Chaney, La Diez, Natural, El Sonero y otros en el Outlet Las Américas."
+      },
+      {
+        "url": "https://files.visitbogota.co/drpl/en/node/5291",
+        "plataforma": "otro",
+        "fecha": "2026-12-12",
+        "nota": "Lista Chaney, La Diez, Natural, El Sonero."
       }
     ],
     "evidencia": [],
     "confianza": "baja",
     "estado": "pendiente",
     "detectado": "2026-12-09",
-    "revisado": "2026-12-09",
-    "motivo": "Mención sin fecha y sin dirección por local. Separar en candidatos individuales si aparecen fuentes propias."
+    "revisado": "2026-12-12",
+    "motivo": "Mención sin fecha y sin dirección por local. Separar en candidatos individuales si aparecen fuentes propias. 2026-12-12: Visit Bogotá (sin fecha) nombra Chaney, La Diez, Natural y El Sonero en el Outlet Las Américas (Cra. 60 #12-55). Natural y El Sonero sin otras fuentes."
   },
   {
     "id": "evento-cna-programacion-gratuita-diciembre",
@@ -2507,14 +2513,26 @@
         "plataforma": "otro",
         "fecha": "2026-12-09",
         "nota": "Oazis lista estos grupos en la programación gratuita del CNA sin fecha ni hora."
+      },
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-12",
+        "nota": "Tornamesas Abiertas Vol. 10 (12 dic, CNA) marcado cancelado."
+      },
+      {
+        "url": "https://eneldelia.gov.co/wp-content/uploads/2026/04/Libro_CNA_digital_Programacion_anual_Centro_Nacional_de_las_Artes.pdf",
+        "plataforma": "otro",
+        "fecha": "2026-04",
+        "nota": "Planeación anual: 13 dic Montevioleta (carranga) + Lalo Cortés en la Plazoleta; 20 dic Tornamesas Vol. 9 Punto Parlante. Sin horas."
       }
     ],
     "evidencia": [],
     "confianza": "baja",
     "estado": "pendiente",
     "detectado": "2026-12-09",
-    "revisado": "2026-12-11",
-    "motivo": "Sin fechas ni horas; buscar la agenda completa en eneldelia.gov.co. 2026-12-10: La Terrorista del Sabor se separó como candidato propio (18 dic). Mokumba Violines Caucanos y La Rueda de Daya Mutis siguen sin fecha publicada; la página oficial del Teatro Colón/CNA solo lista hasta el 16 dic. 2026-12-11: Oazis sigue sin fechas para Mokumba y La Rueda de Daya Mutis; la búsqueda no encontró otra fuente. El PDF de eneldelia.gov.co que aparece es de diciembre de 2025 y no los menciona."
+    "revisado": "2026-12-12",
+    "motivo": "Sin fechas ni horas; buscar la agenda completa en eneldelia.gov.co. 2026-12-10: La Terrorista del Sabor se separó como candidato propio (18 dic). Mokumba Violines Caucanos y La Rueda de Daya Mutis siguen sin fecha publicada; la página oficial del Teatro Colón/CNA solo lista hasta el 16 dic. 2026-12-11: Oazis sigue sin fechas para Mokumba y La Rueda de Daya Mutis; la búsqueda no encontró otra fuente. El PDF de eneldelia.gov.co que aparece es de diciembre de 2025 y no los menciona. 2026-12-12: Oído en Vivo marca como CANCELADO «Así Suena Diciembre – Tornamesas Abiertas Vol. 10» (12 dic, 15:00, CNA, El Mismo Perro). El libro anual del CNA (abril 2026) programa el 13 dic en la Plazoleta a Lalo Cortés y Montevioleta (Mercados Campesinos) y el 20 dic «Tornamesas Abiertas Vol. 9: Punto Parlante», sin horas; la numeración ya no coincide con la de diciembre, así que la planeación de abril no sirve como confirmación."
   },
   {
     "id": "mr-bum",
@@ -2599,8 +2617,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-10",
-    "revisado": "2026-12-11",
-    "motivo": "Una sola fuente no oficial leída. La ficha oficial en eneldelia.gov.co quedó bloqueada (no se pudo abrir) y no aparece en la página del Teatro Colón del CNA, que solo lista hasta el 16 dic. Encaje de género parcial (cumbia/vallenato fusionados con electrónica y punk). Reintentar la ficha oficial mañana. 2026-12-11: la ficha oficial de eneldelia.gov.co sigue inaccesible (bloqueo del proxy/permiso). Songkick y Shotgun de la artista no listan la fecha. Sigue con una sola fuente."
+    "revisado": "2026-12-12",
+    "motivo": "Una sola fuente no oficial leída. La ficha oficial en eneldelia.gov.co quedó bloqueada (no se pudo abrir) y no aparece en la página del Teatro Colón del CNA, que solo lista hasta el 16 dic. Encaje de género parcial (cumbia/vallenato fusionados con electrónica y punk). Reintentar la ficha oficial mañana. 2026-12-11: la ficha oficial de eneldelia.gov.co sigue inaccesible (bloqueo del proxy/permiso). Songkick y Shotgun de la artista no listan la fecha. Sigue con una sola fuente. 2026-12-12: No aparece en el libro de programación anual del CNA (PDF de abril de 2026, leído en parte) ni en buscadores. Sigue con una sola fuente."
   },
   {
     "id": "evento-navidad-parque-alcala-2026",
@@ -2745,7 +2763,121 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-11",
-    "revisado": "2026-12-11",
-    "motivo": "Una sola fuente reciente, y no dice qué géneros toca. Falta su cuenta propia y confirmar si la salsa o lo tropical son el eje o solo parte del crossover."
+    "revisado": "2026-12-12",
+    "motivo": "Una sola fuente reciente, y no dice qué géneros toca. Falta su cuenta propia y confirmar si la salsa o lo tropical son el eje o solo parte del crossover. 2026-12-12: búsqueda sin fuentes nuevas."
+  },
+  {
+    "id": "evento-puerto-candelaria-virgilio-barco-2026-12-13",
+    "clase": "evento",
+    "nombre": "Puerto Candelaria en el cierre de la feria La Vuelta",
+    "hipotesis": "Concierto gratuito de Puerto Candelaria (banda de Medellín que mezcla cumbia y jazz) el domingo 13 de diciembre de 2026 a las 15:30, en el auditorio de la Biblioteca Pública Virgilio Barco (Av. La Esmeralda #57-60). Cierra la feria de editoriales independientes La Vuelta. El escenario no está en data/bares.json.",
+    "generos_probables": [
+      "cumbia"
+    ],
+    "senales": [
+      {
+        "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/navidad-en-bogota-2026-con-programacion-feria-gratuita-la-vuelta",
+        "plataforma": "otro",
+        "fecha": "2026-12",
+        "nota": "Alcaldía de Bogotá: feria del 10 al 13 dic, de 10:00 a 19:00, en la Biblioteca Virgilio Barco (Av. La Esmeralda #57-60), conciertos en el auditorio, entrada libre; Puerto Candelaria el domingo 13 dic a las 15:30."
+      },
+      {
+        "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-y-eventos-imperdibles-en-bogota-del-11-al-17-de-diciembre-2026",
+        "plataforma": "otro",
+        "fecha": "2026-12",
+        "nota": "Imperdibles de la Alcaldía: Puerto Candelaria, domingo 13 dic, 15:30, Biblioteca Virgilio Barco, gratis."
+      }
+    ],
+    "evidencia": [
+      "https://bogota.gov.co/que-hacer/cultura/2026-12/navidad-en-bogota-2026-con-programacion-feria-gratuita-la-vuelta",
+      "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-y-eventos-imperdibles-en-bogota-del-11-al-17-de-diciembre-2026"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
+    "detectado": "2026-12-12",
+    "revisado": "2026-12-12",
+    "motivo": "Fuente oficial (Alcaldía) con fecha, hora, lugar y gratuidad, y la agenda de imperdibles coincide. El backend debe crear el escenario biblioteca-virgilio-barco (Av. La Esmeralda #57-60, auditorio). Ninguna de las dos fuentes nombra el género; la etiqueta de cumbia sale de lo que es conocido del grupo. Integrado el 2026-12-12 como biblioteca-virgilio-barco-2026-12-13-puerto-candelaria."
+  },
+  {
+    "id": "evento-una-novena-por-bogota-2026-12-16",
+    "clase": "evento",
+    "nombre": "Una Novena por Bogotá (Los 50 de Joselito, Pipe Bueno, Filarmónica de Mujeres)",
+    "hipotesis": "Concierto solidario del Banco de Alimentos el miércoles 16 de diciembre de 2026 a las 18:30 en El Corazón de Bogotá Arena. Toca Los 50 de Joselito (música tropical decembrina) con Pipe Bueno y la Orquesta Filarmónica de Mujeres. Para entrar hay boleta en TuBoleta o se donan 4 kg de granos en tiendas D1.",
+    "generos_probables": [
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-y-eventos-imperdibles-en-bogota-del-11-al-17-de-diciembre-2026",
+        "plataforma": "otro",
+        "fecha": "2026-12",
+        "nota": "Alcaldía: 16 dic, 18:30, El Corazón de Bogotá Arena; boleta TuBoleta o donación de 4 kg de granos en 14 tiendas D1."
+      },
+      {
+        "url": "https://cambiocolombia.com/pais/articulo/2026/12/una-novena-por-bogota-la-alegria-de-ser-solidarios",
+        "plataforma": "prensa",
+        "fecha": "2026-12",
+        "nota": "Cambio: 16 dic en Corazón de Bogotá, Pipe Bueno, Los 50 de Joselito y Filarmónica de Mujeres; TuBoleta o donación en D1. No da hora."
+      }
+    ],
+    "evidencia": [
+      "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-y-eventos-imperdibles-en-bogota-del-11-al-17-de-diciembre-2026",
+      "https://cambiocolombia.com/pais/articulo/2026/12/una-novena-por-bogota-la-alegria-de-ser-solidarios"
+    ],
+    "confianza": "alta",
+    "estado": "descartado",
+    "detectado": "2026-12-12",
+    "revisado": "2026-12-12",
+    "motivo": "Retirado por el director el 2026-12-12: cartel mayormente fuera de los géneros de la guía (Pipe Bueno, popular; Filarmónica, orquestal); solo Los 50 de Joselito encaja en lo tropical. Dudoso, no se publica."
+  },
+  {
+    "id": "evento-natividad-negra-ensueno-2026-12-12",
+    "clase": "evento",
+    "nombre": "La Natividad Negra: Retablo de la Costa Pacífica",
+    "hipotesis": "Montaje de danza, música y tradiciones del Pacífico afrocolombiano, de la Fundación Instituto Folclórico Colombiano Delia Zapata Olivella. Es el sábado 12 de diciembre de 2026 a las 16:00 en el Teatro El Ensueño (Tv. 70D #60-90 Sur), dura unos 90 minutos y la entrada es libre con inscripción previa. Lo apoya Idartes (Beca LEP 2026).",
+    "generos_probables": [
+      "pacifico"
+    ],
+    "senales": [
+      {
+        "url": "https://radionacional.co/cultura/la-natividad-negra-bogota",
+        "plataforma": "prensa",
+        "fecha": "2026-12-10",
+        "nota": "Radio Nacional: 12 dic 2026, 16:00, Teatro El Ensueño, gratis con inscripción, unos 90 min."
+      },
+      {
+        "url": "https://www.rtvcnoticias.com/actualidad/cultura/teatro-el-ensueno-recibe-la-natividad-negra-de-delia-zapata-olivella",
+        "plataforma": "prensa",
+        "fecha": "2026-12-10",
+        "nota": "RTVC Noticias: mismos datos; inscripción por formulario de Google; no nombra grupos ni instrumentos."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-12",
+    "revisado": "2026-12-12",
+    "motivo": "Las dos notas son de RTVC (Radio Nacional y RTVC Noticias), así que no son independientes, y no se encontró una ficha de Idartes ni del teatro. Además es un montaje escénico de danza con música, no un concierto (como el caso de Monserrate). Es hoy a las 16:00: si el director lo quiere, la decisión es suya. El lugar ya está en el catálogo (teatro-el-ensueno)."
+  },
+  {
+    "id": "evento-el-kalvo-latino-power-2026-12-12",
+    "clase": "evento",
+    "nombre": "El Kalvo en Latino Power",
+    "hipotesis": "Oído en Vivo lista a El Kalvo en Latino Power el 12 de diciembre, sin hora, con la etiqueta Tropical entre otras.",
+    "generos_probables": [],
+    "senales": [
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-12",
+        "nota": "Etiquetas: Tropical, Rock/Punk/Metal, Reggae/Ska."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "descartado",
+    "detectado": "2026-12-12",
+    "revisado": "2026-12-12",
+    "motivo": "El Kalvo es un rapero bogotano (la Alcaldía cubrió su concierto de 20 años de rap en el Gaitán, oct. 2026). Está fuera de los géneros de la guía."
   }
 ]

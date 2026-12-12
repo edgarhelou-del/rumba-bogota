@@ -1,72 +1,6 @@
 {
-  "actualizado": "2026-12-11T10:07:51-05:00",
+  "actualizado": "2026-12-12T10:08:19-05:00",
   "eventos": [
-    {
-      "id": "parque-villa-aranjuez-2026-12-11-tarima-navidena",
-      "bar_id": "parque-villa-aranjuez",
-      "fecha": "2026-12-11",
-      "hora": "14:00",
-      "titulo": "Tarima navideña con orquestas tropicales y salsa",
-      "artista": null,
-      "genero": "salsa",
-      "precio": "Entrada libre",
-      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-navidad-parques-villa-aranjuez-y-alcala-usaquen-bogota"
-    },
-    {
-      "id": "la-terraza-salsera-2026-12-11-viernes-de-acetato",
-      "bar_id": "la-terraza-salsera",
-      "fecha": "2026-12-11",
-      "hora": "19:00",
-      "titulo": "Viernes de Acetato",
-      "artista": null,
-      "genero": "salsa",
-      "precio": "Entrada libre",
-      "fuente": "https://www.salsavida.com/event/colombia/bogota/viernes-de-acetato-at-la-terraza-salsera/"
-    },
-    {
-      "id": "bulevar-salsa-bar-chapinero-2026-12-11-viernes-de-bulevar-petronio",
-      "bar_id": "bulevar-salsa-bar-chapinero",
-      "fecha": "2026-12-11",
-      "hora": "20:00",
-      "titulo": "Viernes de Bulevar – Petronio",
-      "artista": null,
-      "genero": "salsa",
-      "precio": "$10.000 + $1.500 de servicio",
-      "fuente": "https://www.fiesgo.com/312-viernes-de-bulevar-petronio"
-    },
-    {
-      "id": "latino-power-2026-12-11-muchacumbia-fest",
-      "bar_id": "latino-power",
-      "fecha": "2026-12-11",
-      "hora": "21:00",
-      "titulo": "Muchacumbia Fest",
-      "artista": "Turbo Sonidero, Orihuela MSS, Negro Dub, Melaninas, Cinko y El Último Romántico",
-      "genero": "cumbia",
-      "precio": null,
-      "fuente": "https://www.120dbbogota.com/post/muchacumbia-fest-2026-regresa-a-bogot%C3%A1-con-turbo-sonidero-orihuela-mss-y-negro-dub"
-    },
-    {
-      "id": "quiebracanto-2026-12-11-labia-fina",
-      "bar_id": "quiebracanto",
-      "fecha": "2026-12-11",
-      "hora": null,
-      "titulo": "Labia Fina en vivo",
-      "artista": "Labia Fina",
-      "genero": "salsa",
-      "precio": null,
-      "fuente": "https://github.com/edgarhelou-del/rumba-bogota/blob/main/senales/reportes.json"
-    },
-    {
-      "id": "matik-matik-2026-12-11-cotopla-boys",
-      "bar_id": "matik-matik",
-      "fecha": "2026-12-11",
-      "hora": null,
-      "titulo": "Los Cotopla Boys con la Nueva Estudiantina Electrónica",
-      "artista": "Los Cotopla Boys; Nueva Estudiantina Electrónica",
-      "genero": "cumbia",
-      "precio": null,
-      "fuente": "https://www.120dbbogota.com/post/agenda-semanal-120db-bogot%C3%A1-7-de-diciembre-a-13-de-diciembre"
-    },
     {
       "id": "centro-cultural-del-libro-2026-12-12-salsa-con-letras",
       "bar_id": "centro-cultural-del-libro",
@@ -176,6 +110,17 @@
       "genero": "salsa",
       "precio": "$20.000 (incluye una bebida)",
       "fuente": "https://www.salsavida.com/event/colombia/bogota/domingo-superbailable-at-bogota-dance-club/"
+    },
+    {
+      "id": "biblioteca-virgilio-barco-2026-12-13-puerto-candelaria",
+      "bar_id": "biblioteca-virgilio-barco",
+      "fecha": "2026-12-13",
+      "hora": "15:30",
+      "titulo": "Puerto Candelaria cierra la feria La Vuelta",
+      "artista": "Puerto Candelaria",
+      "genero": "cumbia",
+      "precio": "Entrada libre",
+      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/navidad-en-bogota-2026-con-programacion-feria-gratuita-la-vuelta"
     },
     {
       "id": "el-corazon-de-bogota-arena-2026-12-15-gran-baile-mayor",

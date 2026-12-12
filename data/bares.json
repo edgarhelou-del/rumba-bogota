@@ -27,6 +27,29 @@
     "verificado": "2026-12-08"
   },
   {
+    "id": "biblioteca-virgilio-barco",
+    "nombre": "Biblioteca Pública Virgilio Barco",
+    "tipo": "escenario",
+    "generos": [
+      "cumbia"
+    ],
+    "descripcion": "Gran biblioteca pública de BibloRed junto al Simón Bolívar. Su auditorio recibe conciertos gratuitos en ferias y temporadas especiales; plan para escuchar, no para bailar.",
+    "barrio": null,
+    "zona": "Teusaquillo",
+    "direccion": "Av. La Esmeralda # 57-60",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": null,
+    "web": "https://www.biblored.gov.co/bibliotecas/biblioteca-virgilio",
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Biblioteca+Virgilio+Barco+Bogota",
+    "fuentes": [
+      "https://bogota.gov.co/que-hacer/cultura/2026-12/navidad-en-bogota-2026-con-programacion-feria-gratuita-la-vuelta"
+    ],
+    "verificado": "2026-12-12"
+  },
+  {
     "id": "bilongo",
     "nombre": "Bilongo",
     "tipo": "bar",
