@@ -439,8 +439,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-12",
-    "motivo": "Hard Salsa (reciente) + Pulzo (2024, >12 meses). Muy probable; falta una segunda fuente de 2026. 2026-12-09: búsqueda sin fuente nueva de 2026 (solo blog de 2007, Waze y directorios sin fecha). 2026-12-10: búsqueda sin fuente nueva de 2026. 2026-12-11: vota.org (leída) dice que es un local de salsa con ambiente old-school y noches de vinilo, pero sin fecha y con otra dirección (Calle 2 / Cra. 78Q, Fontibón). Sigue sin fuente de 2026 distinta de Hard Salsa. 2026-12-12: búsqueda sin fuentes nuevas."
+    "revisado": "2026-12-13",
+    "motivo": "Hard Salsa (reciente) + Pulzo (2024, >12 meses). Muy probable; falta una segunda fuente de 2026. 2026-12-09: búsqueda sin fuente nueva de 2026 (solo blog de 2007, Waze y directorios sin fecha). 2026-12-10: búsqueda sin fuente nueva de 2026. 2026-12-11: vota.org (leída) dice que es un local de salsa con ambiente old-school y noches de vinilo, pero sin fecha y con otra dirección (Calle 2 / Cra. 78Q, Fontibón). Sigue sin fuente de 2026 distinta de Hard Salsa. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-13: búsqueda sin fuentes nuevas."
   },
   {
     "id": "habana-93",
@@ -2167,8 +2167,8 @@
     "confianza": "alta",
     "estado": "confirmado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-09",
-    "motivo": "pendiente de entrar en ventana (desde 2026-12-30)"
+    "revisado": "2026-12-13",
+    "motivo": "Pendiente de entrar en la ventana de 30 días (entra el 2026-12-30). 2026-12-13: el calendario de Hard Salsa (leído hoy) sigue listando el 29 ene 2027, 7:30–10:30 p. m., en el Teatro Colsubsidio."
   },
   {
     "id": "surco",
@@ -2525,14 +2525,20 @@
         "plataforma": "otro",
         "fecha": "2026-04",
         "nota": "Planeación anual: 13 dic Montevioleta (carranga) + Lalo Cortés en la Plazoleta; 20 dic Tornamesas Vol. 9 Punto Parlante. Sin horas."
+      },
+      {
+        "url": "https://eneldelia.gov.co/binomio-de-oro-grupo-bahia-artistas-regionales-y-rock-diciembre-en-el-cna/",
+        "plataforma": "otro",
+        "fecha": "2026-12-11",
+        "nota": "Nota oficial: Mokumba Violines Caucanos va en la programación gratuita, sin fecha. La Rueda de Daya Mutis (bullerengue) ya abrió la temporada, antes del 11 dic. La temporada cierra el 20 dic."
       }
     ],
     "evidencia": [],
     "confianza": "baja",
     "estado": "pendiente",
     "detectado": "2026-12-09",
-    "revisado": "2026-12-12",
-    "motivo": "Sin fechas ni horas; buscar la agenda completa en eneldelia.gov.co. 2026-12-10: La Terrorista del Sabor se separó como candidato propio (18 dic). Mokumba Violines Caucanos y La Rueda de Daya Mutis siguen sin fecha publicada; la página oficial del Teatro Colón/CNA solo lista hasta el 16 dic. 2026-12-11: Oazis sigue sin fechas para Mokumba y La Rueda de Daya Mutis; la búsqueda no encontró otra fuente. El PDF de eneldelia.gov.co que aparece es de diciembre de 2025 y no los menciona. 2026-12-12: Oído en Vivo marca como CANCELADO «Así Suena Diciembre – Tornamesas Abiertas Vol. 10» (12 dic, 15:00, CNA, El Mismo Perro). El libro anual del CNA (abril 2026) programa el 13 dic en la Plazoleta a Lalo Cortés y Montevioleta (Mercados Campesinos) y el 20 dic «Tornamesas Abiertas Vol. 9: Punto Parlante», sin horas; la numeración ya no coincide con la de diciembre, así que la planeación de abril no sirve como confirmación."
+    "revisado": "2026-12-13",
+    "motivo": "Sin fechas ni horas; buscar la agenda completa en eneldelia.gov.co. 2026-12-10: La Terrorista del Sabor se separó como candidato propio (18 dic). Mokumba Violines Caucanos y La Rueda de Daya Mutis siguen sin fecha publicada; la página oficial del Teatro Colón/CNA solo lista hasta el 16 dic. 2026-12-11: Oazis sigue sin fechas para Mokumba y La Rueda de Daya Mutis; la búsqueda no encontró otra fuente. El PDF de eneldelia.gov.co que aparece es de diciembre de 2025 y no los menciona. 2026-12-12: Oído en Vivo marca como CANCELADO «Así Suena Diciembre – Tornamesas Abiertas Vol. 10» (12 dic, 15:00, CNA, El Mismo Perro). El libro anual del CNA (abril 2026) programa el 13 dic en la Plazoleta a Lalo Cortés y Montevioleta (Mercados Campesinos) y el 20 dic «Tornamesas Abiertas Vol. 9: Punto Parlante», sin horas; la numeración ya no coincide con la de diciembre, así que la planeación de abril no sirve como confirmación. 2026-12-13: según la nota oficial del CNA (11 dic), La Rueda de Daya Mutis ya se presentó en la apertura de la temporada (pasó). Mokumba Violines Caucanos sigue en la lista gratuita, sin fecha. Oazis lista el jueves 17 dic a las 18:00 a Monte Olimpa en la plazoleta, no a Mokumba. Quedan los días 18 a 20 dic: si no aparece una fecha, se descarta el 2026-12-20."
   },
   {
     "id": "mr-bum",
@@ -2611,14 +2617,23 @@
         "plataforma": "otro",
         "fecha": "2026-12-11",
         "nota": "Songkick de la artista: sin fechas publicadas. Shotgun: tampoco."
+      },
+      {
+        "url": "https://eneldelia.gov.co/binomio-de-oro-grupo-bahia-artistas-regionales-y-rock-diciembre-en-el-cna/",
+        "plataforma": "otro",
+        "fecha": "2026-12-11",
+        "nota": "Nota oficial del CNA (Ministerio de las Culturas), 11 dic 2026: incluye a La Terrorista del Sabor en la programación de entrada libre de Diciembre CNA. No da fecha ni hora."
       }
     ],
-    "evidencia": [],
-    "confianza": "media",
-    "estado": "pendiente",
+    "evidencia": [
+      "https://eneldelia.gov.co/binomio-de-oro-grupo-bahia-artistas-regionales-y-rock-diciembre-en-el-cna/",
+      "https://oazis.app/es/evento/diciembre-cna-la-terrorista-del-sabor"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
     "detectado": "2026-12-10",
-    "revisado": "2026-12-12",
-    "motivo": "Una sola fuente no oficial leída. La ficha oficial en eneldelia.gov.co quedó bloqueada (no se pudo abrir) y no aparece en la página del Teatro Colón del CNA, que solo lista hasta el 16 dic. Encaje de género parcial (cumbia/vallenato fusionados con electrónica y punk). Reintentar la ficha oficial mañana. 2026-12-11: la ficha oficial de eneldelia.gov.co sigue inaccesible (bloqueo del proxy/permiso). Songkick y Shotgun de la artista no listan la fecha. Sigue con una sola fuente. 2026-12-12: No aparece en el libro de programación anual del CNA (PDF de abril de 2026, leído en parte) ni en buscadores. Sigue con una sola fuente."
+    "revisado": "2026-12-13",
+    "motivo": "Una sola fuente no oficial leída. La ficha oficial en eneldelia.gov.co quedó bloqueada (no se pudo abrir) y no aparece en la página del Teatro Colón del CNA, que solo lista hasta el 16 dic. Encaje de género parcial (cumbia/vallenato fusionados con electrónica y punk). Reintentar la ficha oficial mañana. 2026-12-11: la ficha oficial de eneldelia.gov.co sigue inaccesible (bloqueo del proxy/permiso). Songkick y Shotgun de la artista no listan la fecha. Sigue con una sola fuente. 2026-12-12: No aparece en el libro de programación anual del CNA (PDF de abril de 2026, leído en parte) ni en buscadores. Sigue con una sola fuente. 2026-12-13: la nota oficial del CNA en eneldelia.gov.co (11 dic 2026, leída) confirma que la artista hace parte de la programación gratuita de Diciembre CNA. Oazis (leída) da la fecha y la hora: viernes 18 dic, 20:00–22:30, en la plazoleta, con entrada libre. Las dos fuentes coinciden y ninguna contradice a la otra; la hora exacta solo la da Oazis. La ficha oficial eneldelia.gov.co/event/diciembre-cna-la-terrorista-del-sabor/ siguió bloqueada (permiso no concedido). El encaje de género es parcial (cumbia/vallenato con electrónica): lo decide el director. | Integrado 2026-12-13 en data/eventos.json como teatro-colon-2026-12-18-la-terrorista-del-sabor."
   },
   {
     "id": "evento-navidad-parque-alcala-2026",
@@ -2763,8 +2778,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-11",
-    "revisado": "2026-12-12",
-    "motivo": "Una sola fuente reciente, y no dice qué géneros toca. Falta su cuenta propia y confirmar si la salsa o lo tropical son el eje o solo parte del crossover. 2026-12-12: búsqueda sin fuentes nuevas."
+    "revisado": "2026-12-13",
+    "motivo": "Una sola fuente reciente, y no dice qué géneros toca. Falta su cuenta propia y confirmar si la salsa o lo tropical son el eje o solo parte del crossover. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-13: búsqueda sin fuentes nuevas."
   },
   {
     "id": "evento-puerto-candelaria-virgilio-barco-2026-12-13",
@@ -2854,10 +2869,10 @@
     ],
     "evidencia": [],
     "confianza": "media",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-12",
-    "revisado": "2026-12-12",
-    "motivo": "Las dos notas son de RTVC (Radio Nacional y RTVC Noticias), así que no son independientes, y no se encontró una ficha de Idartes ni del teatro. Además es un montaje escénico de danza con música, no un concierto (como el caso de Monserrate). Es hoy a las 16:00: si el director lo quiere, la decisión es suya. El lugar ya está en el catálogo (teatro-el-ensueno)."
+    "revisado": "2026-12-13",
+    "motivo": "Las dos notas son de RTVC (Radio Nacional y RTVC Noticias), así que no son independientes, y no se encontró una ficha de Idartes ni del teatro. Además es un montaje escénico de danza con música, no un concierto (como el caso de Monserrate). Es hoy a las 16:00: si el director lo quiere, la decisión es suya. El lugar ya está en el catálogo (teatro-el-ensueno). 2026-12-13: descartado porque la fecha (12 dic) ya pasó sin que hubiera una fuente independiente ni una decisión de publicarlo."
   },
   {
     "id": "evento-el-kalvo-latino-power-2026-12-12",
@@ -2879,5 +2894,151 @@
     "detectado": "2026-12-12",
     "revisado": "2026-12-12",
     "motivo": "El Kalvo es un rapero bogotano (la Alcaldía cubrió su concierto de 20 años de rap en el Gaitán, oct. 2026). Está fuera de los géneros de la guía."
+  },
+  {
+    "id": "evento-tortazo-navideno-media-torta-2026-12-20",
+    "clase": "evento",
+    "nombre": "Tortazo Navideño (La Media Torta)",
+    "hipotesis": "Concierto navideño gratuito de Idartes el domingo 20 dic 2026 a las 2:00 p. m. en el Teatro al Aire Libre La Media Torta. Encabezan Los Hermanos Aicardi, herederos de Rodolfo Aicardi, con música tropical y clásicos decembrinos, y cierra Willy Vergara con un DJ set, probablemente de orquestas tropicales. Completan el cartel propuestas ganadoras de la Beca LEP (según Parche x Bogotá: Frailejón, Jade y Lo Mismo Decían de Juana).",
+    "generos_probables": [
+      "caribe",
+      "cumbia"
+    ],
+    "senales": [
+      {
+        "url": "https://www.idartes.gov.co/es/agenda",
+        "plataforma": "otro",
+        "fecha": "2026-12-13",
+        "nota": "Agenda oficial de Idartes: Tortazo Navideño, 20 dic, 2:00 p. m., Los Hermanos Aicardi y Willy Vergara DJ Set con propuestas de la Beca LEP, entrada libre. En el extracto leído no figura el escenario."
+      },
+      {
+        "url": "https://www.parchexbogota.com/navidad-bogota-2026-planes-confirmados/",
+        "plataforma": "prensa",
+        "fecha": "2026-12-12",
+        "nota": "Dom 20 dic, 2:00 p. m., Teatro al aire libre La Media Torta, gratis: Hermanos Aicardi, Frailejón, Jade, Lo Mismo Decían de Juana y Willy Vergara (DJ)."
+      },
+      {
+        "url": "https://bogota.gov.co/que-hacer/cultura/hermanos-aicardi-se-presentaran-este-2-de-diciembre-en-bogota",
+        "plataforma": "otro",
+        "fecha": "",
+        "nota": "Antecedente (título en el buscador): Los Hermanos Aicardi con clásicos navideños en Bogotá. Sirve para el género; no se leyó."
+      }
+    ],
+    "evidencia": [
+      "https://www.idartes.gov.co/es/agenda",
+      "https://www.parchexbogota.com/navidad-bogota-2026-planes-confirmados/"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
+    "detectado": "2026-12-13",
+    "revisado": "2026-12-13",
+    "motivo": "Fuente oficial (agenda de Idartes) más una segunda fuente reciente, que coinciden en fecha, hora, artistas y entrada libre. El escenario (La Media Torta) lo da Parche x Bogotá y se deduce del nombre del ciclo «Tortazo», que es propio de La Media Torta, ya en el catálogo (la-media-torta). No hay URL oficial individual del evento. | Integrado 2026-12-13 en data/eventos.json como la-media-torta-2026-12-20-tortazo-navideno."
+  },
+  {
+    "id": "evento-binomio-de-oro-cna-2026-12-17",
+    "clase": "evento",
+    "nombre": "Diciembre CNA: El Binomio de Oro de América (Teatro Colón)",
+    "hipotesis": "Concierto con boletería de El Binomio de Oro de América el jueves 17 dic 2026 a las 7:30 p. m. en el Teatro Colón, dentro de Diciembre CNA. Es vallenato clásico de orquesta, no tradicional de acordeón, caja y guacharaca en formato de parranda.",
+    "generos_probables": [
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://eneldelia.gov.co/binomio-de-oro-grupo-bahia-artistas-regionales-y-rock-diciembre-en-el-cna/",
+        "plataforma": "otro",
+        "fecha": "2026-12-11",
+        "nota": "Nota oficial del CNA: 17 dic, Teatro Colón, boletería en Tuboleta; sin hora ni precio."
+      },
+      {
+        "url": "https://oazis.app/en/event/diciembre-2026-en-el-centro-nacional-de-las-artes",
+        "plataforma": "otro",
+        "fecha": "2026-12-10",
+        "nota": "Oazis: jueves 17, 7:30 p. m., Teatro Colón, con boleta."
+      },
+      {
+        "url": "https://www.vamoseventos.com/bogota/conciertos",
+        "plataforma": "otro",
+        "fecha": "2026-12-13",
+        "nota": "Lista «Binomio de Oro de América» el 17 dic en la Cl. 10 #5-32 (Teatro Colón) y una «Parranda Vallenata» el mismo día en el Teatro Colón, que probablemente es el mismo concierto."
+      }
+    ],
+    "evidencia": [
+      "https://eneldelia.gov.co/binomio-de-oro-grupo-bahia-artistas-regionales-y-rock-diciembre-en-el-cna/",
+      "https://oazis.app/en/event/diciembre-2026-en-el-centro-nacional-de-las-artes"
+    ],
+    "confianza": "alta",
+    "estado": "pendiente",
+    "detectado": "2026-12-13",
+    "revisado": "2026-12-13",
+    "motivo": "La evidencia es suficiente (fuente oficial más Oazis), pero el encaje de género es dudoso: ESQUEMA admite «vallenato tradicional» dentro de caribe y el Binomio es vallenato comercial clásico. Lo decide el director (precedente: «Una Novena por Bogotá» se retiró por género). Si lo aprueba, pasa a confirmado. Falta el precio."
+  },
+  {
+    "id": "evento-novena-marimba-a-seis-manos-2026-12-18",
+    "clase": "evento",
+    "nombre": "Novena al son de marimba (A Seis Manos)",
+    "hipotesis": "Novena navideña con marimba de chonta (música del Pacífico) el viernes 18 dic 2026 en A Seis Manos, con entrada de COP 30.000. Faltan la hora y los artistas.",
+    "generos_probables": [
+      "pacifico"
+    ],
+    "senales": [
+      {
+        "url": "https://www.vamoseventos.com/bogota/conciertos",
+        "plataforma": "otro",
+        "fecha": "2026-12-13",
+        "nota": "«Novena al son de marimba», vie 18 dic, A Seis Manos, COP 30000; sin hora ni artistas."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-13",
+    "revisado": "2026-12-13",
+    "motivo": "Una sola fuente no oficial (agregador). Songkick de A Seis Manos no lista fechas próximas, y la búsqueda del título exacto no dio otra fuente. Falta la cuenta o la boletería del lugar (Instagram o la web de A Seis Manos), con hora y artistas. El lugar ya está en el catálogo (a-seis-manos)."
+  },
+  {
+    "id": "evento-niche-vs-guayacan-galeria-cafe-libro-2026-12-17",
+    "clase": "evento",
+    "nombre": "Niche vs. Guayacán (Galería Café Libro)",
+    "hipotesis": "Noche temática de salsa que enfrenta el repertorio del Grupo Niche y Guayacán Orquesta, el jueves 17 dic 2026 en Galería Café Libro, por COP 25.000. Seguramente es un homenaje con orquesta o DJ, no las orquestas originales. La sede no está clara: el mismo día Parque 93 tiene a El Clan del Solar, así que podría ser Palermo.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://www.vamoseventos.com/bogota/conciertos",
+        "plataforma": "otro",
+        "fecha": "2026-12-13",
+        "nota": "«Niche vs. Guayacán», jue 17 dic, Galería Café Libro, COP 25000; sin hora ni sede."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-13",
+    "revisado": "2026-12-13",
+    "motivo": "Una sola fuente no oficial, que no aparece en Salsavida ni en buscadores. Falta la sede (Parque 93 o Palermo), la hora y quién toca. Las dos sedes ya están en el catálogo."
+  },
+  {
+    "id": "evento-salsa-vive-candelaria-citypark-2026-12-13",
+    "clase": "evento",
+    "nombre": "La Salsa Vive en La Candelaria (CityPark)",
+    "hipotesis": "Tarde de salsa con DJ (Efrén «tremendo guaguancó», Juan Castaño, Rubén Tafur) y Yesid Campuzano, el domingo 13 dic 2026 desde las 12:00 en «CityPark», en La Candelaria.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-13",
+        "nota": "Dos funciones el 13 dic (12:00 y 14:50) en CITYPARK, sin precio."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "descartado",
+    "detectado": "2026-12-13",
+    "revisado": "2026-12-13",
+    "motivo": "Es hoy y solo lo lista Oído en Vivo. No se identificó qué es «CityPark» ni se encontró otra fuente, y la búsqueda del título exacto no dio nada. Se descarta porque vence hoy. Si reaparece como ciclo, vale la pena averiguar qué es CityPark."
   }
 ]
