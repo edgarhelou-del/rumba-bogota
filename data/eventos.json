@@ -1,39 +1,6 @@
 {
-  "actualizado": "2026-12-13T10:07:17-05:00",
+  "actualizado": "2026-12-14T10:07:36-05:00",
   "eventos": [
-    {
-      "id": "parque-villa-aranjuez-2026-12-13-tarima-navidena",
-      "bar_id": "parque-villa-aranjuez",
-      "fecha": "2026-12-13",
-      "hora": "14:00",
-      "titulo": "Tarima navideña con orquestas tropicales y salsa",
-      "artista": null,
-      "genero": "salsa",
-      "precio": "Entrada libre",
-      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-navidad-parques-villa-aranjuez-y-alcala-usaquen-bogota"
-    },
-    {
-      "id": "bogota-dance-club-2026-12-13-domingo-superbailable",
-      "bar_id": "bogota-dance-club",
-      "fecha": "2026-12-13",
-      "hora": "15:00",
-      "titulo": "Domingo Superbailable",
-      "artista": null,
-      "genero": "salsa",
-      "precio": "$20.000 (incluye una bebida)",
-      "fuente": "https://www.salsavida.com/event/colombia/bogota/domingo-superbailable-at-bogota-dance-club/"
-    },
-    {
-      "id": "biblioteca-virgilio-barco-2026-12-13-puerto-candelaria",
-      "bar_id": "biblioteca-virgilio-barco",
-      "fecha": "2026-12-13",
-      "hora": "15:30",
-      "titulo": "Puerto Candelaria cierra la feria La Vuelta",
-      "artista": "Puerto Candelaria",
-      "genero": "cumbia",
-      "precio": "Entrada libre",
-      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/navidad-en-bogota-2026-con-programacion-feria-gratuita-la-vuelta"
-    },
     {
       "id": "el-corazon-de-bogota-arena-2026-12-15-gran-baile-mayor",
       "bar_id": "el-corazon-de-bogota-arena",

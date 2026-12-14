@@ -589,7 +589,7 @@
     "id": "el-raton-salsa-club",
     "clase": "lugar",
     "nombre": "El Ratón Salsa Club",
-    "hipotesis": "Bar de salsa en la Zona Rosa, Cra. 14A #82-14, jue–sáb 8 p. m.–3 a. m.",
+    "hipotesis": "Bar de salsa en la Zona Rosa, Cra. 14A #82-14, tercer piso (zona de la calle 82), jue–sáb 8 p. m.–3 a. m. (horario según Hard Salsa). Nombre en las fuentes: El Ratón Salsa Club / El Ratón de la Salsa.",
     "generos_probables": [
       "salsa"
     ],
@@ -599,14 +599,23 @@
         "plataforma": "otro",
         "fecha": "2026-11",
         "nota": "Guía Hard Salsa"
+      },
+      {
+        "url": "https://www.salsaculto.com/cultura/donde-bailar-salsa-en-bogota",
+        "plataforma": "prensa",
+        "fecha": "2026-10-09",
+        "nota": "Salsaculto (9 oct 2026), 'Dónde bailar salsa en Bogotá': El Ratón de la Salsa, Carrera 14A # 82-14, tercer piso, Zona Rosa."
       }
     ],
-    "evidencia": [],
-    "confianza": "media",
-    "estado": "pendiente",
+    "evidencia": [
+      "https://hardsalsabogota.com/bares-salsa/",
+      "https://www.salsaculto.com/cultura/donde-bailar-salsa-en-bogota"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-12",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-12: búsqueda sin fuentes nuevas."
+    "revisado": "2026-12-14",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-14: segunda fuente independiente y reciente: Salsaculto (9 oct 2026) coincide en nombre y dirección (Cra. 14A #82-14, piso 3) con la guía de Hard Salsa (nov 2026). No hay señales de cierre. Pasa a confirmado. El horario viene solo de Hard Salsa."
   },
   {
     "id": "la-diez-salsa",
@@ -995,14 +1004,20 @@
         "plataforma": "otro",
         "fecha": "2025-12",
         "nota": "Programa 24/7"
+      },
+      {
+        "url": "https://oazis.app/es/evento/espacio-kb-presenta-santiago-rivas",
+        "plataforma": "otro",
+        "fecha": "2026-12-11",
+        "nota": "Oazis: 'Espacio KB presenta Santiago Rivas – Full Crossover Bravo', vie 11 dic 2026, 9 p. m. Fiesta con DJ que mezcla salsa, rock, new wave, hip hop, funk, cumbia, reguetón y britpop. Gratis antes de las 9:30 p. m. y $15.000 después. Dirección: Cl. 74 #20-22 (no #22-20)."
       }
     ],
     "evidencia": [],
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
+    "revisado": "2026-12-14",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-14: Oazis muestra que el lugar sigue activo en dic 2026 (Cl. 74 #20-22), pero la fiesta es crossover con DJ: la salsa no es el eje. Se baja el interés y se mantiene pendiente."
   },
   {
     "id": "la-piel-roja",
@@ -2167,8 +2182,8 @@
     "confianza": "alta",
     "estado": "confirmado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-13",
-    "motivo": "Pendiente de entrar en la ventana de 30 días (entra el 2026-12-30). 2026-12-13: el calendario de Hard Salsa (leído hoy) sigue listando el 29 ene 2027, 7:30–10:30 p. m., en el Teatro Colsubsidio."
+    "revisado": "2026-12-14",
+    "motivo": "Pendiente de entrar en la ventana de 30 días (entra el 2026-12-30). 2026-12-13: el calendario de Hard Salsa (leído hoy) sigue listando el 29 ene 2027, 7:30–10:30 p. m., en el Teatro Colsubsidio. 2026-12-14: el 29 ene 2027 queda fuera de la ventana de hoy (14 dic 2026 a 13 ene 2027). Entra el 2026-12-30. Sigue confirmado y a la espera; no se integra todavía. No se pudo releer el calendario de Hard Salsa porque el permiso de la URL no se respondió."
   },
   {
     "id": "surco",
@@ -2466,8 +2481,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-09",
-    "revisado": "2026-12-09",
-    "motivo": "Una sola fuente no oficial; año del evento no explícito. Falta cuenta propia, programación regular y confirmar que sigue abierto."
+    "revisado": "2026-12-14",
+    "motivo": "Una sola fuente no oficial; año del evento no explícito. Falta cuenta propia, programación regular y confirmar que sigue abierto. 2026-12-14: Eventario releído: 'Jueves 01 OCT' solo encaja con 2026, porque el 1 oct 2026 fue jueves (en 2025 fue miércoles). La señal es reciente, pero sigue siendo una sola fuente no oficial."
   },
   {
     "id": "salsotecas-outlet-las-americas",
@@ -2531,14 +2546,20 @@
         "plataforma": "otro",
         "fecha": "2026-12-11",
         "nota": "Nota oficial: Mokumba Violines Caucanos va en la programación gratuita, sin fecha. La Rueda de Daya Mutis (bullerengue) ya abrió la temporada, antes del 11 dic. La temporada cierra el 20 dic."
+      },
+      {
+        "url": "https://oazis.app/en/event/diciembre-2026-en-el-centro-nacional-de-las-artes",
+        "plataforma": "otro",
+        "fecha": "2026-12-14",
+        "nota": "Releído: Mokumba sigue sin fecha. Del 16 al 19 dic solo aparecen Pedro Bombo, Las Mijas, Goranchacha, Monte Olimpa, Binomio, Thaissa y Lolabúm, Don Alirio, La Terrorista del Sabor, Motilonas Rap, Rose Se Fue, Tres Llamados y Mortis."
       }
     ],
     "evidencia": [],
     "confianza": "baja",
     "estado": "pendiente",
     "detectado": "2026-12-09",
-    "revisado": "2026-12-13",
-    "motivo": "Sin fechas ni horas; buscar la agenda completa en eneldelia.gov.co. 2026-12-10: La Terrorista del Sabor se separó como candidato propio (18 dic). Mokumba Violines Caucanos y La Rueda de Daya Mutis siguen sin fecha publicada; la página oficial del Teatro Colón/CNA solo lista hasta el 16 dic. 2026-12-11: Oazis sigue sin fechas para Mokumba y La Rueda de Daya Mutis; la búsqueda no encontró otra fuente. El PDF de eneldelia.gov.co que aparece es de diciembre de 2025 y no los menciona. 2026-12-12: Oído en Vivo marca como CANCELADO «Así Suena Diciembre – Tornamesas Abiertas Vol. 10» (12 dic, 15:00, CNA, El Mismo Perro). El libro anual del CNA (abril 2026) programa el 13 dic en la Plazoleta a Lalo Cortés y Montevioleta (Mercados Campesinos) y el 20 dic «Tornamesas Abiertas Vol. 9: Punto Parlante», sin horas; la numeración ya no coincide con la de diciembre, así que la planeación de abril no sirve como confirmación. 2026-12-13: según la nota oficial del CNA (11 dic), La Rueda de Daya Mutis ya se presentó en la apertura de la temporada (pasó). Mokumba Violines Caucanos sigue en la lista gratuita, sin fecha. Oazis lista el jueves 17 dic a las 18:00 a Monte Olimpa en la plazoleta, no a Mokumba. Quedan los días 18 a 20 dic: si no aparece una fecha, se descarta el 2026-12-20."
+    "revisado": "2026-12-14",
+    "motivo": "Sin fechas ni horas; buscar la agenda completa en eneldelia.gov.co. 2026-12-10: La Terrorista del Sabor se separó como candidato propio (18 dic). Mokumba Violines Caucanos y La Rueda de Daya Mutis siguen sin fecha publicada; la página oficial del Teatro Colón/CNA solo lista hasta el 16 dic. 2026-12-11: Oazis sigue sin fechas para Mokumba y La Rueda de Daya Mutis; la búsqueda no encontró otra fuente. El PDF de eneldelia.gov.co que aparece es de diciembre de 2025 y no los menciona. 2026-12-12: Oído en Vivo marca como CANCELADO «Así Suena Diciembre – Tornamesas Abiertas Vol. 10» (12 dic, 15:00, CNA, El Mismo Perro). El libro anual del CNA (abril 2026) programa el 13 dic en la Plazoleta a Lalo Cortés y Montevioleta (Mercados Campesinos) y el 20 dic «Tornamesas Abiertas Vol. 9: Punto Parlante», sin horas; la numeración ya no coincide con la de diciembre, así que la planeación de abril no sirve como confirmación. 2026-12-13: según la nota oficial del CNA (11 dic), La Rueda de Daya Mutis ya se presentó en la apertura de la temporada (pasó). Mokumba Violines Caucanos sigue en la lista gratuita, sin fecha. Oazis lista el jueves 17 dic a las 18:00 a Monte Olimpa en la plazoleta, no a Mokumba. Quedan los días 18 a 20 dic: si no aparece una fecha, se descarta el 2026-12-20. 2026-12-14: Oazis, releído hoy, sigue sin fecha para Mokumba Violines Caucanos. El listado de Oído en Vivo del 15 al 18 dic tampoco lo incluye. Se mantiene la regla: si no aparece una fecha, se descarta el 2026-12-20."
   },
   {
     "id": "mr-bum",
@@ -2657,6 +2678,12 @@
         "plataforma": "prensa",
         "fecha": "2026-12-01",
         "nota": "Alcaldía: Parque Alcalá 18–20 dic, 2–10 p. m., carrera 19 / carrera 21 y calles 136 a 139; agrupaciones musicales y propuestas emergentes; gratis."
+      },
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-14",
+        "nota": "Oído en Vivo ya lista 'Usaquén Suena a Navidad 2026' en Parque Alcalá desde el vie 18 dic, 2:00 p. m. Géneros: tropical, vallenato, salsa y folclor. Cartel parcial: Son Pimienta, Calentanos Brass, Giovanni Parra Quinteto, César Mora y su Orquesta María Candela, Los Tambores de Toto, La Pambelé. No da reparto por día. (No se pudo abrir la ficha del evento: el permiso no se respondió.)"
       }
     ],
     "evidencia": [
@@ -2674,7 +2701,7 @@
     "confianza": "alta",
     "estado": "integrado",
     "detectado": "2026-12-10",
-    "revisado": "2026-12-10",
+    "revisado": "2026-12-14",
     "motivo": "Confirmado con la fuente oficial de la Alcaldía (fechas, horario, dirección y gratuidad), con el mismo criterio con que se integró Villa Aranjuez. Ojo: no hay cartel por parque ni por día, así que el artista va null; el género sale de los artistas nombrados para las dos tarimas de Usaquén. Oído en Vivo todavía no lo lista."
   },
   {
@@ -2960,6 +2987,12 @@
         "plataforma": "otro",
         "fecha": "2026-12-13",
         "nota": "Lista «Binomio de Oro de América» el 17 dic en la Cl. 10 #5-32 (Teatro Colón) y una «Parranda Vallenata» el mismo día en el Teatro Colón, que probablemente es el mismo concierto."
+      },
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-14",
+        "nota": "Oído en Vivo: 'Binomio de Oro de América, Homenaje de Oro a Rafael Orozco y a Ismael Romero' (Gotok Music S.A.S., dirige Ismael Romero), jue 17 dic, 8:00 p. m., Teatro Cristóbal Colón, género vallenato. Sin precio."
       }
     ],
     "evidencia": [
@@ -2969,8 +3002,8 @@
     "confianza": "alta",
     "estado": "pendiente",
     "detectado": "2026-12-13",
-    "revisado": "2026-12-13",
-    "motivo": "La evidencia es suficiente (fuente oficial más Oazis), pero el encaje de género es dudoso: ESQUEMA admite «vallenato tradicional» dentro de caribe y el Binomio es vallenato comercial clásico. Lo decide el director (precedente: «Una Novena por Bogotá» se retiró por género). Si lo aprueba, pasa a confirmado. Falta el precio."
+    "revisado": "2026-12-14",
+    "motivo": "La evidencia es suficiente (fuente oficial más Oazis), pero el encaje de género es dudoso: ESQUEMA admite «vallenato tradicional» dentro de caribe y el Binomio es vallenato comercial clásico. Lo decide el director (precedente: «Una Novena por Bogotá» se retiró por género). Si lo aprueba, pasa a confirmado. Falta el precio. 2026-12-14: Oído en Vivo confirma la fecha, pero da las 8:00 p. m. (Oazis dice 7:30 p. m.). Sigue sin precio. Hay que resolver la hora con Tuboleta antes de publicar. El género sigue pendiente de lo que decida el director."
   },
   {
     "id": "evento-novena-marimba-a-seis-manos-2026-12-18",
@@ -2992,8 +3025,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-13",
-    "revisado": "2026-12-13",
-    "motivo": "Una sola fuente no oficial (agregador). Songkick de A Seis Manos no lista fechas próximas, y la búsqueda del título exacto no dio otra fuente. Falta la cuenta o la boletería del lugar (Instagram o la web de A Seis Manos), con hora y artistas. El lugar ya está en el catálogo (a-seis-manos)."
+    "revisado": "2026-12-14",
+    "motivo": "Una sola fuente no oficial (agregador). Songkick de A Seis Manos no lista fechas próximas, y la búsqueda del título exacto no dio otra fuente. Falta la cuenta o la boletería del lugar (Instagram o la web de A Seis Manos), con hora y artistas. El lugar ya está en el catálogo (a-seis-manos). 2026-12-14: la búsqueda 'A Seis Manos' de diciembre de 2026 no dio nueva fuente: Songkick y Bandsintown no listan el evento y el Facebook @6manos no se pudo leer. No se pudo releer vamoseventos.com porque el permiso de la URL no se respondió. Sigue con una sola fuente. Si el 17 dic no aparece una fuente oficial, se descarta."
   },
   {
     "id": "evento-niche-vs-guayacan-galeria-cafe-libro-2026-12-17",
@@ -3015,8 +3048,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-13",
-    "revisado": "2026-12-13",
-    "motivo": "Una sola fuente no oficial, que no aparece en Salsavida ni en buscadores. Falta la sede (Parque 93 o Palermo), la hora y quién toca. Las dos sedes ya están en el catálogo."
+    "revisado": "2026-12-14",
+    "motivo": "Una sola fuente no oficial, que no aparece en Salsavida ni en buscadores. Falta la sede (Parque 93 o Palermo), la hora y quién toca. Las dos sedes ya están en el catálogo. 2026-12-14: la búsqueda del título exacto no encontró resultados. Oído en Vivo lista para ese jueves en Galería Café Libro solo a El Clan del Solar (10:30 p. m.), que ya está en el catálogo. vamoseventos.com no se pudo releer porque el permiso de la URL no se respondió. Sigue con una sola fuente. Si el 16 dic no aparece otra, se descarta."
   },
   {
     "id": "evento-salsa-vive-candelaria-citypark-2026-12-13",
@@ -3040,5 +3073,107 @@
     "detectado": "2026-12-13",
     "revisado": "2026-12-13",
     "motivo": "Es hoy y solo lo lista Oído en Vivo. No se identificó qué es «CityPark» ni se encontró otra fuente, y la búsqueda del título exacto no dio nada. Se descarta porque vence hoy. Si reaparece como ciclo, vale la pena averiguar qué es CityPark."
+  },
+  {
+    "id": "evento-novenas-pilona-cununo-sound-2026-12-16",
+    "clase": "evento",
+    "nombre": "Novenas en La Pilona 10: Cununo Sound (16 dic) y Fiestera K-Ribe (17 dic)",
+    "hipotesis": "Novenas navideñas gratuitas de Idartes en el Centro Cultural Compartir La Pilona 10 (Ciudad Bolívar), con música en vivo a las 4:00 p. m.: Cununo Sound el miércoles 16 dic 2026 (por el nombre, percusión del Pacífico) y Fiestera K-Ribe el jueves 17 dic (por el nombre, aires del Caribe). El lugar ya está en el catálogo (la-pilona-10).",
+    "generos_probables": [
+      "currulao",
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-14",
+        "nota": "Oído en Vivo: 'Novenas - Cununo Sound', mié 16 dic, 4:00 p. m., y 'Novenas - Fiestera K-Ribe', jue 17 dic, 4:00 p. m., en el 'Centro Cultural Compartir en Sumapaz, La Pilona 10'. Género: Tradicionales/Folclor. Sin precio. Las fichas propias (oidoenvivo.com/eventos/novenas-cununo-sound/2026-12-16-bogota y novenas-fiestera-k-ribe/2026-12-17-bogota) no se pudieron abrir porque el permiso no se respondió."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-14",
+    "revisado": "2026-12-14",
+    "motivo": "Una sola fuente no oficial. La búsqueda en bogota.gov.co e Idartes no encontró las novenas de La Pilona (solo 'Burrito Sabanero' el 19 dic y 'La Payanavidad' el 13 dic). Faltan una fuente oficial de Idartes y el género real de los dos grupos. El texto 'en Sumapaz' es ambiguo y hay que aclararlo."
+  },
+  {
+    "id": "evento-montevioleta-mercado-campesino-cna-2026-12-15",
+    "clase": "evento",
+    "nombre": "Mercado Campesino con Montevioleta (CNA Delia Zapata)",
+    "hipotesis": "Concierto gratuito de carranga de Montevioleta (grupo femenino) en el Mercado Campesino del Centro Nacional de las Artes Delia Zapata, el martes 15 dic 2026 a las 4:00 p. m. Se publicaría con el mismo bar_id que los eventos de la plazoleta del CNA (teatro-colon).",
+    "generos_probables": [
+      "andina"
+    ],
+    "senales": [
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-14",
+        "nota": "Oído en Vivo: 'Mercado Campesino (Montevioleta)', mar 15 dic, 4:00 p. m., Delia Zapata, carranga."
+      },
+      {
+        "url": "https://eneldelia.gov.co/wp-content/uploads/2026/04/Libro_CNA_digital_Programacion_anual_Centro_Nacional_de_las_Artes.pdf",
+        "plataforma": "otro",
+        "fecha": "2026-04",
+        "nota": "La planeación anual del CNA ponía a Montevioleta en los Mercados Campesinos del 13 dic, en la Plazoleta. La fecha no coincide."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-14",
+    "revisado": "2026-12-14",
+    "motivo": "Una sola fuente reciente (agregador), y la planeación oficial de abril da otra fecha (13 dic). Falta que eneldelia.gov.co o Tuboleta confirmen el 15 dic. Es mañana: si no se confirma hoy, se descarta."
+  },
+  {
+    "id": "evento-olimpica-suba-2026-12-20",
+    "clase": "evento",
+    "nombre": "Concierto de Olímpica Stereo en la Plaza Fundacional de Suba",
+    "hipotesis": "Concierto navideño gratuito de la Alcaldía Local de Suba con Olímpica Stereo, el domingo 20 dic 2026 en la Plaza Fundacional de Suba (Calle 146C Bis #90-57). Tocan Jhon Onofre, Alquimia, Nico Hernández y Rafa Pérez, sobre todo vallenato y música popular. Si 'Alquimia' es Alquimia La Sonora del XXI, hay algo de salsa.",
+    "generos_probables": [
+      "caribe",
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://bogota.gov.co/mi-ciudad/gobierno/2026-12/navidad-en-bogota-2026-con-conciertos-y-actividades-culturales-en-suba",
+        "plataforma": "prensa",
+        "fecha": "2026-12-08",
+        "nota": "Alcaldía (8 dic 2026): concierto de Olímpica Stereo el dom 20 dic en la Plaza Fundacional, con Jhon Onofre, Alquimia, Nico Hernández y Rafa Pérez. Sin hora ni género."
+      }
+    ],
+    "evidencia": [
+      "https://bogota.gov.co/mi-ciudad/gobierno/2026-12/navidad-en-bogota-2026-con-conciertos-y-actividades-culturales-en-suba"
+    ],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-14",
+    "revisado": "2026-12-14",
+    "motivo": "El evento existe según una fuente oficial, pero no tiene hora y el cartel es de vallenato comercial y popular, como el precedente de 'Una Novena por Bogotá', retirada por género. Falta saber si Alquimia es la orquesta de salsa y conseguir la hora. La plaza no está en el catálogo. Lo decide el director por género."
+  },
+  {
+    "id": "botanico-hostel",
+    "clase": "lugar",
+    "nombre": "Botánico Hostel",
+    "hipotesis": "Hostal en La Candelaria (Carrera 2 # 9-87) que organiza noches de salsa de vez en cuando, por ejemplo como parada del Tour de la Salsa en Halloween.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://www.salsaculto.com/cultura/donde-bailar-salsa-en-bogota",
+        "plataforma": "prensa",
+        "fecha": "2026-10-09",
+        "nota": "Salsaculto: 'Botánico Hostel, Carrera 2 # 9-87, recibe noches salseras', como una parada del Tour de la Salsa."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-14",
+    "revisado": "2026-12-14",
+    "motivo": "Es un hostal con noches ocasionales, no un sitio de salsa con programación regular. Hay una sola mención y es vaga. Falta ver si tiene noches fijas. Si no mejora en 14 días, se descarta."
   }
 ]
