@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T10:07:36-05:00",
+  "actualizado": "2026-12-15T10:13:02-05:00",
   "eventos": [
     {
       "id": "el-corazon-de-bogota-arena-2026-12-15-gran-baile-mayor",
@@ -119,7 +119,7 @@
       "titulo": "Los Melódicos: concierto navideño (funciones 5 y 8 p. m.)",
       "artista": "Los Melódicos",
       "genero": "salsa",
-      "precio": "$160.000 a $208.000 (preventa)",
+      "precio": "$228.600 a $297.200",
       "fuente": "https://cafam.checkout.tuboleta.com/selection/event/date?productId=10230581839583"
     },
     {
@@ -132,6 +132,17 @@
       "genero": "salsa",
       "precio": null,
       "fuente": "https://www.salsavida.com/event/colombia/bogota/tornamesa-abierta-pal-bailador-at-la-terraza-salsera/"
+    },
+    {
+      "id": "latino-power-2026-12-19-cumbia-y-salsa",
+      "bar_id": "latino-power",
+      "fecha": "2026-12-19",
+      "hora": "21:00",
+      "titulo": "Cumbia y salsa vol. 1: fiesta prenavideña con DJ",
+      "artista": "Pandemic, Sonico Fatal, Barba Roja, Toro Moratto (DJ sets)",
+      "genero": "cumbia",
+      "precio": "$22.600",
+      "fuente": "https://tickets.latinopower.com.co/evento/cumbia-y-salsa-vol-1/"
     },
     {
       "id": "galeria-cafe-libro-parque-93-2026-12-19-los-melodicos",
@@ -152,7 +163,7 @@
       "titulo": "Golazo Salsero",
       "artista": null,
       "genero": "salsa",
-      "precio": "Desde $30.000",
+      "precio": "$40.000 (preventa hasta el 18 dic)",
       "fuente": "https://dancetomic.com/eventos/bogota/golazo-salsero-mulenze-18504"
     },
     {
@@ -172,10 +183,10 @@
       "fecha": "2026-12-20",
       "hora": "14:00",
       "titulo": "Tortazo Navideño con música tropical decembrina",
-      "artista": "Los Hermanos Aicardi, Willy Vergara (DJ)",
+      "artista": "Los Hermanos Aicardi, Frailejón, Lo Mismo Decían de Juana, Jade, Willy Vergara (DJ)",
       "genero": "cumbia",
       "precio": "Entrada libre",
-      "fuente": "https://www.parchexbogota.com/navidad-bogota-2026-planes-confirmados/"
+      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-bogota-tortazo-navideno-en-la-media-torta-diciembre-20"
     },
     {
       "id": "bogota-dance-club-2026-12-20-domingo-superbailable",
@@ -196,8 +207,19 @@
       "titulo": "La última fiesta del año",
       "artista": null,
       "genero": "cumbia",
-      "precio": "$35.000",
+      "precio": "$35.000 (cover agotado en la web)",
       "fuente": "https://cumbiahouse.com/eventos/la-ultima-fiesta-del-ano-2026/"
+    },
+    {
+      "id": "plaza-fundacional-fontibon-2026-12-23-novena-olimpica",
+      "bar_id": "plaza-fundacional-fontibon",
+      "fecha": "2026-12-23",
+      "hora": null,
+      "titulo": "Novena Olímpica: cierre con concierto gratuito",
+      "artista": "Afrosound, Los Alfa 8, Chakal del Sur, Yo Me Llamo Sergio Vargas",
+      "genero": "cumbia",
+      "precio": "Entrada libre",
+      "fuente": "https://olimpicastereo.com.co/secciones/noticias/novenas-olimpica-2026-fechas-horarios-lugares-y-artistas-que-estaran-en-bogota-y-soacha"
     },
     {
       "id": "galeria-cafe-libro-parque-93-2026-12-24-fiesta-navidena",
@@ -236,6 +258,17 @@
       "id": "mulenze-2027-01-02-golazo-salsero",
       "bar_id": "mulenze",
       "fecha": "2027-01-02",
+      "hora": null,
+      "titulo": "Golazo Salsero",
+      "artista": null,
+      "genero": "salsa",
+      "precio": "Desde $30.000",
+      "fuente": "https://dancetomic.com/eventos/bogota/golazo-salsero-mulenze-18504"
+    },
+    {
+      "id": "mulenze-2027-01-09-golazo-salsero",
+      "bar_id": "mulenze",
+      "fecha": "2027-01-09",
       "hora": null,
       "titulo": "Golazo Salsero",
       "artista": null,

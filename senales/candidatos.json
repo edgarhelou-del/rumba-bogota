@@ -439,8 +439,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-13",
-    "motivo": "Hard Salsa (reciente) + Pulzo (2024, >12 meses). Muy probable; falta una segunda fuente de 2026. 2026-12-09: búsqueda sin fuente nueva de 2026 (solo blog de 2007, Waze y directorios sin fecha). 2026-12-10: búsqueda sin fuente nueva de 2026. 2026-12-11: vota.org (leída) dice que es un local de salsa con ambiente old-school y noches de vinilo, pero sin fecha y con otra dirección (Calle 2 / Cra. 78Q, Fontibón). Sigue sin fuente de 2026 distinta de Hard Salsa. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-13: búsqueda sin fuentes nuevas."
+    "revisado": "2026-12-15",
+    "motivo": "Hard Salsa (reciente) + Pulzo (2024, >12 meses). Muy probable; falta una segunda fuente de 2026. 2026-12-09: búsqueda sin fuente nueva de 2026 (solo blog de 2007, Waze y directorios sin fecha). 2026-12-10: búsqueda sin fuente nueva de 2026. 2026-12-11: vota.org (leída) dice que es un local de salsa con ambiente old-school y noches de vinilo, pero sin fecha y con otra dirección (Calle 2 / Cra. 78Q, Fontibón). Sigue sin fuente de 2026 distinta de Hard Salsa. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-13: búsqueda sin fuentes nuevas. 2026-12-15: búsqueda sin fuente nueva de 2026."
   },
   {
     "id": "habana-93",
@@ -1097,10 +1097,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Solo menciones viejas; verificar si sigue abierto."
+    "revisado": "2026-12-15",
+    "motivo": "Solo menciones viejas; verificar si sigue abierto. 2026-12-15: el catálogo ya recoge que Boogaloop es el nombre anterior de Latino Power (latino-power). Duplicado."
   },
   {
     "id": "el-bembe",
@@ -1466,10 +1466,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "integrado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-11",
-    "motivo": "Existe y tiene actividad musical ocasional (carranga en ago 2026, salsa el 12 dic 2026). Se separa el evento del 12 dic como candidato propio. Como lugar fijo de la guía sigue siendo dudoso."
+    "revisado": "2026-12-15",
+    "motivo": "Existe y tiene actividad musical ocasional (carranga en ago 2026, salsa el 12 dic 2026). Se separa el evento del 12 dic como candidato propio. Como lugar fijo de la guía sigue siendo dudoso. 2026-12-15: ya está en data/bares.json (centro-cultural-del-libro); se cierra el pendiente."
   },
   {
     "id": "teatro-mayor-jmsd",
@@ -2182,8 +2182,8 @@
     "confianza": "alta",
     "estado": "confirmado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-14",
-    "motivo": "Pendiente de entrar en la ventana de 30 días (entra el 2026-12-30). 2026-12-13: el calendario de Hard Salsa (leído hoy) sigue listando el 29 ene 2027, 7:30–10:30 p. m., en el Teatro Colsubsidio. 2026-12-14: el 29 ene 2027 queda fuera de la ventana de hoy (14 dic 2026 a 13 ene 2027). Entra el 2026-12-30. Sigue confirmado y a la espera; no se integra todavía. No se pudo releer el calendario de Hard Salsa porque el permiso de la URL no se respondió."
+    "revisado": "2026-12-15",
+    "motivo": "Pendiente de entrar en la ventana de 30 días (entra el 2026-12-30). 2026-12-13: el calendario de Hard Salsa (leído hoy) sigue listando el 29 ene 2027, 7:30–10:30 p. m., en el Teatro Colsubsidio. 2026-12-14: el 29 ene 2027 queda fuera de la ventana de hoy (14 dic 2026 a 13 ene 2027). Entra el 2026-12-30. Sigue confirmado y a la espera; no se integra todavía. No se pudo releer el calendario de Hard Salsa porque el permiso de la URL no se respondió. 2026-12-15: quehacer.enbogota.app lo pone el 27 ene a las 7:00 a. m., pero sus fechas y horas de Tuboleta salen mal en otros eventos; se mantiene el 29 ene. Reconfirmar al entrar en ventana."
   },
   {
     "id": "surco",
@@ -2205,8 +2205,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-11",
-    "motivo": "Solo hay un evento, en una sola fuente. Falta confirmar la dirección, ver si programa cumbia o folclor con regularidad y encontrar su cuenta propia. 2026-12-09: sin fuentes nuevas. 2026-12-10: solo apareció technoairlines.com, que copia el mismo evento de RA (no es fuente independiente). 2026-12-11: búsqueda por dirección sin fuentes nuevas."
+    "revisado": "2026-12-15",
+    "motivo": "Solo hay un evento, en una sola fuente. Falta confirmar la dirección, ver si programa cumbia o folclor con regularidad y encontrar su cuenta propia. 2026-12-09: sin fuentes nuevas. 2026-12-10: solo apareció technoairlines.com, que copia el mismo evento de RA (no es fuente independiente). 2026-12-11: búsqueda por dirección sin fuentes nuevas. 2026-12-15: búsqueda sin eventos nuevos; solo reaparece Cumbia Skalacabra."
   },
   {
     "id": "artifice-arte-y-cafe",
@@ -2556,10 +2556,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-09",
-    "revisado": "2026-12-14",
-    "motivo": "Sin fechas ni horas; buscar la agenda completa en eneldelia.gov.co. 2026-12-10: La Terrorista del Sabor se separó como candidato propio (18 dic). Mokumba Violines Caucanos y La Rueda de Daya Mutis siguen sin fecha publicada; la página oficial del Teatro Colón/CNA solo lista hasta el 16 dic. 2026-12-11: Oazis sigue sin fechas para Mokumba y La Rueda de Daya Mutis; la búsqueda no encontró otra fuente. El PDF de eneldelia.gov.co que aparece es de diciembre de 2025 y no los menciona. 2026-12-12: Oído en Vivo marca como CANCELADO «Así Suena Diciembre – Tornamesas Abiertas Vol. 10» (12 dic, 15:00, CNA, El Mismo Perro). El libro anual del CNA (abril 2026) programa el 13 dic en la Plazoleta a Lalo Cortés y Montevioleta (Mercados Campesinos) y el 20 dic «Tornamesas Abiertas Vol. 9: Punto Parlante», sin horas; la numeración ya no coincide con la de diciembre, así que la planeación de abril no sirve como confirmación. 2026-12-13: según la nota oficial del CNA (11 dic), La Rueda de Daya Mutis ya se presentó en la apertura de la temporada (pasó). Mokumba Violines Caucanos sigue en la lista gratuita, sin fecha. Oazis lista el jueves 17 dic a las 18:00 a Monte Olimpa en la plazoleta, no a Mokumba. Quedan los días 18 a 20 dic: si no aparece una fecha, se descarta el 2026-12-20. 2026-12-14: Oazis, releído hoy, sigue sin fecha para Mokumba Violines Caucanos. El listado de Oído en Vivo del 15 al 18 dic tampoco lo incluye. Se mantiene la regla: si no aparece una fecha, se descarta el 2026-12-20."
+    "revisado": "2026-12-15",
+    "motivo": "Sin fechas ni horas; buscar la agenda completa en eneldelia.gov.co. 2026-12-10: La Terrorista del Sabor se separó como candidato propio (18 dic). Mokumba Violines Caucanos y La Rueda de Daya Mutis siguen sin fecha publicada; la página oficial del Teatro Colón/CNA solo lista hasta el 16 dic. 2026-12-11: Oazis sigue sin fechas para Mokumba y La Rueda de Daya Mutis; la búsqueda no encontró otra fuente. El PDF de eneldelia.gov.co que aparece es de diciembre de 2025 y no los menciona. 2026-12-12: Oído en Vivo marca como CANCELADO «Así Suena Diciembre – Tornamesas Abiertas Vol. 10» (12 dic, 15:00, CNA, El Mismo Perro). El libro anual del CNA (abril 2026) programa el 13 dic en la Plazoleta a Lalo Cortés y Montevioleta (Mercados Campesinos) y el 20 dic «Tornamesas Abiertas Vol. 9: Punto Parlante», sin horas; la numeración ya no coincide con la de diciembre, así que la planeación de abril no sirve como confirmación. 2026-12-13: según la nota oficial del CNA (11 dic), La Rueda de Daya Mutis ya se presentó en la apertura de la temporada (pasó). Mokumba Violines Caucanos sigue en la lista gratuita, sin fecha. Oazis lista el jueves 17 dic a las 18:00 a Monte Olimpa en la plazoleta, no a Mokumba. Quedan los días 18 a 20 dic: si no aparece una fecha, se descarta el 2026-12-20. 2026-12-14: Oazis, releído hoy, sigue sin fecha para Mokumba Violines Caucanos. El listado de Oído en Vivo del 15 al 18 dic tampoco lo incluye. Se mantiene la regla: si no aparece una fecha, se descarta el 2026-12-20. 2026-12-15: la programación del 15 al 20 dic en Oazis no incluye a Mokumba Violines Caucanos ni a La Rueda de Daya Mutis; sin fechas futuras. La Terrorista del Sabor ya se integró aparte. Descartado."
   },
   {
     "id": "mr-bum",
@@ -3002,8 +3002,8 @@
     "confianza": "alta",
     "estado": "pendiente",
     "detectado": "2026-12-13",
-    "revisado": "2026-12-14",
-    "motivo": "La evidencia es suficiente (fuente oficial más Oazis), pero el encaje de género es dudoso: ESQUEMA admite «vallenato tradicional» dentro de caribe y el Binomio es vallenato comercial clásico. Lo decide el director (precedente: «Una Novena por Bogotá» se retiró por género). Si lo aprueba, pasa a confirmado. Falta el precio. 2026-12-14: Oído en Vivo confirma la fecha, pero da las 8:00 p. m. (Oazis dice 7:30 p. m.). Sigue sin precio. Hay que resolver la hora con Tuboleta antes de publicar. El género sigue pendiente de lo que decida el director."
+    "revisado": "2026-12-15",
+    "motivo": "La evidencia es suficiente (fuente oficial más Oazis), pero el encaje de género es dudoso: ESQUEMA admite «vallenato tradicional» dentro de caribe y el Binomio es vallenato comercial clásico. Lo decide el director (precedente: «Una Novena por Bogotá» se retiró por género). Si lo aprueba, pasa a confirmado. Falta el precio. 2026-12-14: Oído en Vivo confirma la fecha, pero da las 8:00 p. m. (Oazis dice 7:30 p. m.). Sigue sin precio. Hay que resolver la hora con Tuboleta antes de publicar. El género sigue pendiente de lo que decida el director. 2026-12-15: Oazis (releído) lo mantiene el jue 17 a las 7:30 p. m. en el Teatro Colón y lo llama concierto de vallenato; Oído en Vivo decía 8:00 p. m. Sigue sin precio. Solo falta la decisión de género del director; vence el 17 dic."
   },
   {
     "id": "evento-novena-marimba-a-seis-manos-2026-12-18",
@@ -3025,8 +3025,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-13",
-    "revisado": "2026-12-14",
-    "motivo": "Una sola fuente no oficial (agregador). Songkick de A Seis Manos no lista fechas próximas, y la búsqueda del título exacto no dio otra fuente. Falta la cuenta o la boletería del lugar (Instagram o la web de A Seis Manos), con hora y artistas. El lugar ya está en el catálogo (a-seis-manos). 2026-12-14: la búsqueda 'A Seis Manos' de diciembre de 2026 no dio nueva fuente: Songkick y Bandsintown no listan el evento y el Facebook @6manos no se pudo leer. No se pudo releer vamoseventos.com porque el permiso de la URL no se respondió. Sigue con una sola fuente. Si el 17 dic no aparece una fuente oficial, se descarta."
+    "revisado": "2026-12-15",
+    "motivo": "Una sola fuente no oficial (agregador). Songkick de A Seis Manos no lista fechas próximas, y la búsqueda del título exacto no dio otra fuente. Falta la cuenta o la boletería del lugar (Instagram o la web de A Seis Manos), con hora y artistas. El lugar ya está en el catálogo (a-seis-manos). 2026-12-14: la búsqueda 'A Seis Manos' de diciembre de 2026 no dio nueva fuente: Songkick y Bandsintown no listan el evento y el Facebook @6manos no se pudo leer. No se pudo releer vamoseventos.com porque el permiso de la URL no se respondió. Sigue con una sola fuente. Si el 17 dic no aparece una fuente oficial, se descarta. 2026-12-15: búsquedas del título y en Instagram sin resultado; el agregador original no se pudo releer (permiso). Sin segunda fuente. Vence el 18 dic."
   },
   {
     "id": "evento-niche-vs-guayacan-galeria-cafe-libro-2026-12-17",
@@ -3048,8 +3048,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-13",
-    "revisado": "2026-12-14",
-    "motivo": "Una sola fuente no oficial, que no aparece en Salsavida ni en buscadores. Falta la sede (Parque 93 o Palermo), la hora y quién toca. Las dos sedes ya están en el catálogo. 2026-12-14: la búsqueda del título exacto no encontró resultados. Oído en Vivo lista para ese jueves en Galería Café Libro solo a El Clan del Solar (10:30 p. m.), que ya está en el catálogo. vamoseventos.com no se pudo releer porque el permiso de la URL no se respondió. Sigue con una sola fuente. Si el 16 dic no aparece otra, se descarta."
+    "revisado": "2026-12-15",
+    "motivo": "Una sola fuente no oficial, que no aparece en Salsavida ni en buscadores. Falta la sede (Parque 93 o Palermo), la hora y quién toca. Las dos sedes ya están en el catálogo. 2026-12-14: la búsqueda del título exacto no encontró resultados. Oído en Vivo lista para ese jueves en Galería Café Libro solo a El Clan del Solar (10:30 p. m.), que ya está en el catálogo. vamoseventos.com no se pudo releer porque el permiso de la URL no se respondió. Sigue con una sola fuente. Si el 16 dic no aparece otra, se descarta. 2026-12-15: la web propia (galeriacafelibro.com.co) solo lista Los Melódicos del 19 dic; Salsavida, Songkick y FindGlocal tampoco lo tienen. Si no hay fuente el 17 dic, se descarta."
   },
   {
     "id": "evento-salsa-vive-candelaria-citypark-2026-12-13",
@@ -3095,8 +3095,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-14",
-    "revisado": "2026-12-14",
-    "motivo": "Una sola fuente no oficial. La búsqueda en bogota.gov.co e Idartes no encontró las novenas de La Pilona (solo 'Burrito Sabanero' el 19 dic y 'La Payanavidad' el 13 dic). Faltan una fuente oficial de Idartes y el género real de los dos grupos. El texto 'en Sumapaz' es ambiguo y hay que aclararlo."
+    "revisado": "2026-12-15",
+    "motivo": "Una sola fuente no oficial. La búsqueda en bogota.gov.co e Idartes no encontró las novenas de La Pilona (solo 'Burrito Sabanero' el 19 dic y 'La Payanavidad' el 13 dic). Faltan una fuente oficial de Idartes y el género real de los dos grupos. El texto 'en Sumapaz' es ambiguo y hay que aclararlo. 2026-12-15: dos búsquedas más sin fuente oficial: bogota.gov.co solo publica obras de teatro de La Pilona en diciembre, y la nota oficial de actividades del 16 dic no la menciona. Cununo Sound es mañana: si no se confirma, se descarta."
   },
   {
     "id": "evento-montevioleta-mercado-campesino-cna-2026-12-15",
@@ -3122,10 +3122,10 @@
     ],
     "evidencia": [],
     "confianza": "media",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-14",
-    "revisado": "2026-12-14",
-    "motivo": "Una sola fuente reciente (agregador), y la planeación oficial de abril da otra fecha (13 dic). Falta que eneldelia.gov.co o Tuboleta confirmen el 15 dic. Es mañana: si no se confirma hoy, se descarta."
+    "revisado": "2026-12-15",
+    "motivo": "Una sola fuente reciente (agregador), y la planeación oficial de abril da otra fecha (13 dic). Falta que eneldelia.gov.co o Tuboleta confirmen el 15 dic. Es mañana: si no se confirma hoy, se descarta. 2026-12-15: es hoy y no apareció ninguna fuente oficial; la programación del CNA en Oazis no lo lista. Descartado como se había previsto."
   },
   {
     "id": "evento-olimpica-suba-2026-12-20",
@@ -3142,16 +3142,22 @@
         "plataforma": "prensa",
         "fecha": "2026-12-08",
         "nota": "Alcaldía (8 dic 2026): concierto de Olímpica Stereo el dom 20 dic en la Plaza Fundacional, con Jhon Onofre, Alquimia, Nico Hernández y Rafa Pérez. Sin hora ni género."
+      },
+      {
+        "url": "https://olimpicastereo.com.co/secciones/noticias/novenas-olimpica-2026-fechas-horarios-lugares-y-artistas-que-estaran-en-bogota-y-soacha",
+        "plataforma": "otro",
+        "fecha": "2026-12-10",
+        "nota": "Cartel y franja horaria del 20 dic en la Plaza Fundacional de Suba."
       }
     ],
     "evidencia": [
       "https://bogota.gov.co/mi-ciudad/gobierno/2026-12/navidad-en-bogota-2026-con-conciertos-y-actividades-culturales-en-suba"
     ],
-    "confianza": "media",
-    "estado": "pendiente",
+    "confianza": "alta",
+    "estado": "descartado",
     "detectado": "2026-12-14",
-    "revisado": "2026-12-14",
-    "motivo": "El evento existe según una fuente oficial, pero no tiene hora y el cartel es de vallenato comercial y popular, como el precedente de 'Una Novena por Bogotá', retirada por género. Falta saber si Alquimia es la orquesta de salsa y conseguir la hora. La plaza no está en el catálogo. Lo decide el director por género."
+    "revisado": "2026-12-15",
+    "motivo": "El evento existe según una fuente oficial, pero no tiene hora y el cartel es de vallenato comercial y popular, como el precedente de 'Una Novena por Bogotá', retirada por género. Falta saber si Alquimia es la orquesta de salsa y conseguir la hora. La plaza no está en el catálogo. Lo decide el director por género. 2026-12-15: Olímpica (10 dic) confirma el cartel (Alquimia, Nico Hernández, Rafa Pérez, Jhon Onofre): novena entre 5:00 y 6:00 p. m. y música hasta cerca de las 11:00 p. m. El evento es cierto, pero predomina el vallenato comercial y popular; se descarta por género, con el precedente de «Una Novena por Bogotá». El director puede revertirlo."
   },
   {
     "id": "botanico-hostel",
@@ -3173,7 +3179,188 @@
     "confianza": "baja",
     "estado": "pendiente",
     "detectado": "2026-12-14",
-    "revisado": "2026-12-14",
-    "motivo": "Es un hostal con noches ocasionales, no un sitio de salsa con programación regular. Hay una sola mención y es vaga. Falta ver si tiene noches fijas. Si no mejora en 14 días, se descarta."
+    "revisado": "2026-12-15",
+    "motivo": "Es un hostal con noches ocasionales, no un sitio de salsa con programación regular. Hay una sola mención y es vaga. Falta ver si tiene noches fijas. Si no mejora en 14 días, se descarta. 2026-12-15: sin señales nuevas en las búsquedas del día. Plazo: 2026-12-28."
+  },
+  {
+    "id": "evento-latino-power-cumbia-y-salsa-2026-12-19",
+    "clase": "evento",
+    "nombre": "Cumbia y salsa vol. 1 (Latino Power)",
+    "hipotesis": "Fiesta previa a la Navidad con DJ sets de cumbia y salsa de Pandemic (Nueva York), Sonico Fatal (Medellín), Barba Roja y Toro Moratto, el sábado 19 dic 2026 de 9:00 p. m. a 3:00 a. m. en Latino Power (Calle 58 #13-88, Chapinero).",
+    "generos_probables": [
+      "cumbia",
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://tickets.latinopower.com.co/evento/cumbia-y-salsa-vol-1/",
+        "plataforma": "otro",
+        "fecha": "2026-12-15",
+        "nota": "Boletería propia: 19 dic 21:00 a 20 dic 03:00; boleta 22.600 (muestra «$23»); preventa de 20k."
+      }
+    ],
+    "evidencia": [
+      "https://tickets.latinopower.com.co/evento/cumbia-y-salsa-vol-1/"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
+    "detectado": "2026-12-15",
+    "revisado": "2026-12-15",
+    "motivo": "Fuente oficial: boletería del propio lugar. Lugar ya en el catálogo (latino-power). El precio aparece como 22.600 en la compra y «$23» en la ficha, sin moneda explícita. | Integrado 2026-12-15 en data/eventos.json como latino-power-2026-12-19-cumbia-y-salsa."
+  },
+  {
+    "id": "evento-olimpica-fontibon-2026-12-23",
+    "clase": "evento",
+    "nombre": "Novena Olímpica en Fontibón: Afrosound, Los Alfa 8, Chakal del Sur y Yo Me Llamo Sergio Vargas",
+    "hipotesis": "Cierre gratuito de las Novenas Olímpica el miércoles 23 dic 2026 en la Plaza Fundacional de Fontibón (Calle 18 entre carreras 99 y 100). La novena empieza entre 5:00 y 6:00 p. m. y después hay música hasta cerca de las 11:00 p. m. Cartel mayormente tropical.",
+    "generos_probables": [
+      "cumbia",
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://olimpicastereo.com.co/secciones/noticias/novenas-olimpica-2026-fechas-horarios-lugares-y-artistas-que-estaran-en-bogota-y-soacha",
+        "plataforma": "otro",
+        "fecha": "2026-12-10",
+        "nota": "Organizador: fecha, lugar, cartel, entrada gratuita y franja horaria."
+      },
+      {
+        "url": "https://www.regioncapital.co/navidad-fontibon-contrato-novenas-alumbrado-2026/",
+        "plataforma": "prensa",
+        "fecha": "2026-12",
+        "nota": "Confirma una actividad especial el 23 dic en la Plaza Fundacional con Olímpica Stereo; sin hora ni artistas."
+      },
+      {
+        "url": "https://olimpicastereo.com.co/secciones/enterate/la-ruta-navidena-de-olimpica-stereo-llega-a-bogota-con-conciertos-gratuitos-y-artistas-destacados-programese",
+        "plataforma": "otro",
+        "fecha": "2025-11-25",
+        "nota": "Nota de 2025 del mismo organizador: dirección de la plaza."
+      }
+    ],
+    "evidencia": [
+      "https://olimpicastereo.com.co/secciones/noticias/novenas-olimpica-2026-fechas-horarios-lugares-y-artistas-que-estaran-en-bogota-y-soacha",
+      "https://www.regioncapital.co/navidad-fontibon-contrato-novenas-alumbrado-2026/"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
+    "detectado": "2026-12-15",
+    "revisado": "2026-12-15",
+    "motivo": "Fuente oficial del organizador más prensa local. La plaza no está en el catálogo: habría que crearla como escenario. La dirección viene de la nota de 2025. La hora es una franja, no una hora exacta. Que el cartel sea tropical es conocimiento general sobre los artistas, la nota no da géneros. | Integrado 2026-12-15 en data/eventos.json como plaza-fundacional-fontibon-2026-12-23-novena-olimpica."
+  },
+  {
+    "id": "evento-olimpica-otras-novenas-2026-12",
+    "clase": "evento",
+    "nombre": "Novenas Olímpica de cartel mixto: Puente Aranda (16), San Cristóbal (17) y Engativá (22)",
+    "hipotesis": "Novenas gratuitas con conciertos: 16 dic, Parque El Jazmín, 5:00 p. m. (Extrellas Orquesta, Matecaña y Luis Alfonso); 17 dic, Plazoleta del 20 de Julio (Banda Fiesta, Checo Acosta y Jhon Alex Castaño); 22 dic, frente al Santuario del Señor de los Milagros, Bachué (Los 50 de Joselito, Omar Enrique, Omar Acedo y Pipe Bueno).",
+    "generos_probables": [
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://olimpicastereo.com.co/secciones/noticias/novenas-olimpica-2026-fechas-horarios-lugares-y-artistas-que-estaran-en-bogota-y-soacha",
+        "plataforma": "otro",
+        "fecha": "2026-12-10",
+        "nota": "Organizador: fechas, lugares y artistas; novena entre 5:00 y 6:00 p. m., música hasta cerca de las 11:00 p. m."
+      }
+    ],
+    "evidencia": [
+      "https://olimpicastereo.com.co/secciones/noticias/novenas-olimpica-2026-fechas-horarios-lugares-y-artistas-que-estaran-en-bogota-y-soacha"
+    ],
+    "confianza": "alta",
+    "estado": "pendiente",
+    "detectado": "2026-12-15",
+    "revisado": "2026-12-15",
+    "motivo": "Eventos ciertos, pero cada cartel mezcla orquestas tropicales con música popular, como «Una Novena por Bogotá», retirada por género. Lo decide el director. Falta la dirección vigente: para El Jazmín, Olímpica dio direcciones distintas en 2024 (Calle 1G con Cra. 41) y 2025 (Av. Cra. 50 #1D-28)."
+  },
+  {
+    "id": "evento-latino-power-salsa-y-punk-2026-12-18",
+    "clase": "evento",
+    "nombre": "Salsa & Punk (Latino Power)",
+    "hipotesis": "Noche de punk en vivo con salsa pesada en los discos, el viernes 18 dic 2026 de 9:00 p. m. a 3:00 a. m. en Latino Power (Calle 58 #13-88), boleta de 25.000. La ficha nombra a Dosiis, Rattus Rattus, DJ Lichigo y DJ Elon Moska; Maelo, La Conspiración, Eskorbuto y Agent Orange parecen ser lo que se pincha, no invitados en vivo.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://tickets.latinopower.com.co/evento/salsa-punk-en-latino-power-bogota/",
+        "plataforma": "otro",
+        "fecha": "2026-12-15",
+        "nota": "Boletería propia; el listado de hoy mantiene el evento. La ficha leída era una copia del 30 nov."
+      }
+    ],
+    "evidencia": [
+      "https://tickets.latinopower.com.co/evento/salsa-punk-en-latino-power-bogota/"
+    ],
+    "confianza": "alta",
+    "estado": "pendiente",
+    "detectado": "2026-12-15",
+    "revisado": "2026-12-15",
+    "motivo": "Evidencia oficial suficiente, pero la mitad en vivo es punk y la salsa es solo de DJ. Decide el director por género. Si se publica, no anunciar a Maelo ni a La Conspiración como presentación en vivo."
+  },
+  {
+    "id": "evento-pico-tropico-planetario-2026-12",
+    "clase": "evento",
+    "nombre": "Picó Trópico: show inmersivo (Planetario de Bogotá)",
+    "hipotesis": "Show audiovisual en 360 grados con cumbia eléctrica, psicodelia tropical, afro-house y ritmos de picó: 17, 19 y 26 dic a las 7:00 p. m.; 23 y 30 dic a las 6:00 p. m. en el Planetario (Calle 26B #5-93). Con boleta en TuBoleta o taquilla.",
+    "generos_probables": [
+      "cumbia",
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/show-inmersivo-pico-tropico-en-planetario-de-bogota-diciembre-2026",
+        "plataforma": "otro",
+        "fecha": "2026-12",
+        "nota": "Alcaldía: fechas y horas por función; nombra repertorio de Bomba Estéreo, Systema Solar, Ondatrópica, Frente Cumbiero y otros; sin precio."
+      },
+      {
+        "url": "https://bogota.gov.co/mi-ciudad/desarrollo-economico/2026-12/planes-en-bogota-en-el-planetario-de-bogota-en-navidad",
+        "plataforma": "otro",
+        "fecha": "2026-12",
+        "nota": "Otra nota de la Alcaldía: del 10 al 30 dic, canciones acompañadas de ilustraciones y proyecciones; sin horas."
+      }
+    ],
+    "evidencia": [
+      "https://bogota.gov.co/que-hacer/cultura/2026-12/show-inmersivo-pico-tropico-en-planetario-de-bogota-diciembre-2026",
+      "https://bogota.gov.co/mi-ciudad/desarrollo-economico/2026-12/planes-en-bogota-en-el-planetario-de-bogota-en-navidad"
+    ],
+    "confianza": "alta",
+    "estado": "pendiente",
+    "detectado": "2026-12-15",
+    "revisado": "2026-12-15",
+    "motivo": "Evidencia oficial suficiente, pero parece música grabada con proyecciones, no concierto ni baile. Decide el director si cabe en la guía. Las dos notas difieren en el inicio (10 o 17 dic). Falta el precio."
+  },
+  {
+    "id": "evento-fiesta-reyes-magos-2027",
+    "clase": "evento",
+    "nombre": "Fiesta de Reyes Magos y Epifanía 2027 (La Candelaria)",
+    "hipotesis": "Fiesta popular los días 9, 10 y 11 de enero de 2027 en La Candelaria. A las audiciones del 15 y 16 dic van 49 participantes, entre ellos Charanga Premiere y Orquesta Son de Ají, así que es probable que haya salsa y folclor en tarima.",
+    "generos_probables": [
+      "salsa",
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://bogota.gov.co/mi-ciudad/gobierno/2026-11/consulta-ya-los-resultados-de-la-fiesta-de-reyes-2027-en-bogota",
+        "plataforma": "otro",
+        "fecha": "2026-11",
+        "nota": "Alcaldía: 9, 10 y 11 de enero de 2027, La Candelaria; sin horarios."
+      },
+      {
+        "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/audiciones-para-fiesta-de-reyes-magos-y-epifania-2027-en-la-candelaria",
+        "plataforma": "otro",
+        "fecha": "2026-12",
+        "nota": "Alcaldía: 49 participantes en audiciones (32 grupos musicales)."
+      }
+    ],
+    "evidencia": [
+      "https://bogota.gov.co/mi-ciudad/gobierno/2026-11/consulta-ya-los-resultados-de-la-fiesta-de-reyes-2027-en-bogota",
+      "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/audiciones-para-fiesta-de-reyes-magos-y-epifania-2027-en-la-candelaria"
+    ],
+    "confianza": "alta",
+    "estado": "pendiente",
+    "detectado": "2026-12-15",
+    "revisado": "2026-12-15",
+    "motivo": "Fechas oficiales dentro de la ventana, pero aún no hay cartel, horas ni lugar exacto. Buscar la programación después de las audiciones y en la primera semana de enero."
   }
 ]

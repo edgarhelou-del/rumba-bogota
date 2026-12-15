@@ -586,7 +586,8 @@
     "nombre": "Latino Power",
     "tipo": "bar",
     "generos": [
-      "cumbia"
+      "cumbia",
+      "salsa"
     ],
     "descripcion": "Sala de conciertos de Chapinero, antes llamada Boogaloop, conocida por mezclar ritmos afrocolombianos y folclor con sonidos electrónicos y DJ. Para descubrir bandas de nueva música colombiana.",
     "barrio": "Chapinero",
@@ -596,15 +597,16 @@
     "programacion_fija": [],
     "cover": null,
     "instagram": null,
-    "web": null,
+    "web": "https://tickets.latinopower.com.co/",
     "facebook": null,
     "mapa": "https://www.google.com/maps/search/?api=1&query=Latino+Power+Cl+58+13-88+Bogota",
     "fuentes": [
       "https://wanderlog.com/es/list/geoCategory/815193/los-mejores-lugares-de-m%C3%BAsica-en-vivo-y-salas-de-conciertos-en-bogota",
       "https://theculturetrip.com/articles/the-best-clubs-for-traditional-music-in-colombia",
-      "https://radionica.rocks/analisis/ecos-de-la-noche-lugares-que-han-forjado-la-cultura-bogotana"
+      "https://radionica.rocks/analisis/ecos-de-la-noche-lugares-que-han-forjado-la-cultura-bogotana",
+      "https://tickets.latinopower.com.co/evento/cumbia-y-salsa-vol-1/"
     ],
-    "verificado": "2026-12-07"
+    "verificado": "2026-12-15"
   },
   {
     "id": "matik-matik",
@@ -737,6 +739,30 @@
       "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-10/concierto-electronico-pacifico-en-el-planetario-18-septiembre-2026"
     ],
     "verificado": "2026-12-14"
+  },
+  {
+    "id": "plaza-fundacional-fontibon",
+    "nombre": "Plaza Fundacional de Fontibón",
+    "tipo": "escenario",
+    "generos": [
+      "cumbia"
+    ],
+    "descripcion": "Plaza pública de Fontibón que en diciembre recibe novenas con conciertos gratuitos al aire libre. No tiene programación fija de estos géneros: conviene ir por el evento.",
+    "barrio": null,
+    "zona": "Occidente",
+    "direccion": "Calle 18 entre carreras 99 y 100",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Plaza+Fundacional+de+Fontibon+Bogota",
+    "fuentes": [
+      "https://olimpicastereo.com.co/secciones/noticias/novenas-olimpica-2026-fechas-horarios-lugares-y-artistas-que-estaran-en-bogota-y-soacha",
+      "https://olimpicastereo.com.co/secciones/enterate/la-ruta-navidena-de-olimpica-stereo-llega-a-bogota-con-conciertos-gratuitos-y-artistas-destacados-programese"
+    ],
+    "verificado": "2026-12-15"
   },
   {
     "id": "quiebracanto",
