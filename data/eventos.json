@@ -1,17 +1,6 @@
 {
-  "actualizado": "2026-12-15T10:13:02-05:00",
+  "actualizado": "2026-12-16T10:02:56-05:00",
   "eventos": [
-    {
-      "id": "el-corazon-de-bogota-arena-2026-12-15-gran-baile-mayor",
-      "bar_id": "el-corazon-de-bogota-arena",
-      "fecha": "2026-12-15",
-      "hora": "14:00",
-      "titulo": "Gran Baile Mayor de Navidad",
-      "artista": "Los 50 de Joselito, Los Mirlos, Los Rolling Ruanas",
-      "genero": "cumbia",
-      "precio": "Entrada libre",
-      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-en-bogota-en-navidad-gran-baile-mayor-en-movistar-arena"
-    },
     {
       "id": "teatro-colon-2026-12-16-pedro-bombo",
       "bar_id": "teatro-colon",
