@@ -2182,8 +2182,8 @@
     "confianza": "alta",
     "estado": "confirmado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-16",
-    "motivo": "Pendiente de entrar en la ventana de 30 días (entra el 2026-12-30). 2026-12-13: el calendario de Hard Salsa (leído hoy) sigue listando el 29 ene 2027, 7:30–10:30 p. m., en el Teatro Colsubsidio. 2026-12-14: el 29 ene 2027 queda fuera de la ventana de hoy (14 dic 2026 a 13 ene 2027). Entra el 2026-12-30. Sigue confirmado y a la espera; no se integra todavía. No se pudo releer el calendario de Hard Salsa porque el permiso de la URL no se respondió. 2026-12-15: quehacer.enbogota.app lo pone el 27 ene a las 7:00 a. m., pero sus fechas y horas de Tuboleta salen mal en otros eventos; se mantiene el 29 ene. Reconfirmar al entrar en ventana. 2026-12-16: el calendario de Hard Salsa (copia del 15 dic) mantiene el 29 ene 2027, 7:30 p. m. Sigue fuera de la ventana hasta el 2026-12-30."
+    "revisado": "2026-12-17",
+    "motivo": "Pendiente de entrar en la ventana de 30 días (entra el 2026-12-30). 2026-12-13: el calendario de Hard Salsa (leído hoy) sigue listando el 29 ene 2027, 7:30–10:30 p. m., en el Teatro Colsubsidio. 2026-12-14: el 29 ene 2027 queda fuera de la ventana de hoy (14 dic 2026 a 13 ene 2027). Entra el 2026-12-30. Sigue confirmado y a la espera; no se integra todavía. No se pudo releer el calendario de Hard Salsa porque el permiso de la URL no se respondió. 2026-12-15: quehacer.enbogota.app lo pone el 27 ene a las 7:00 a. m., pero sus fechas y horas de Tuboleta salen mal en otros eventos; se mantiene el 29 ene. Reconfirmar al entrar en ventana. 2026-12-16: el calendario de Hard Salsa (copia del 15 dic) mantiene el 29 ene 2027, 7:30 p. m. Sigue fuera de la ventana hasta el 2026-12-30. 2026-12-17: Hard Salsa, leído hoy, mantiene el 29 ene 2027, 7:30 p. m. No se integra porque faltan 43 días y la guía solo publica a 30: entra el 2026-12-30."
   },
   {
     "id": "surco",
@@ -3009,8 +3009,8 @@
     "confianza": "alta",
     "estado": "pendiente",
     "detectado": "2026-12-13",
-    "revisado": "2026-12-16",
-    "motivo": "La evidencia es suficiente (fuente oficial más Oazis), pero el encaje de género es dudoso: ESQUEMA admite «vallenato tradicional» dentro de caribe y el Binomio es vallenato comercial clásico. Lo decide el director (precedente: «Una Novena por Bogotá» se retiró por género). Si lo aprueba, pasa a confirmado. Falta el precio. 2026-12-14: Oído en Vivo confirma la fecha, pero da las 8:00 p. m. (Oazis dice 7:30 p. m.). Sigue sin precio. Hay que resolver la hora con Tuboleta antes de publicar. El género sigue pendiente de lo que decida el director. 2026-12-15: Oazis (releído) lo mantiene el jue 17 a las 7:30 p. m. en el Teatro Colón y lo llama concierto de vallenato; Oído en Vivo decía 8:00 p. m. Sigue sin precio. Solo falta la decisión de género del director; vence el 17 dic. 2026-12-16: Tuboleta (boletería oficial) lo lista el jue 17 dic a las 8:00 p. m. en la Sala Teatro Colón, género vallenato; resuelve la hora (Oazis decía 7:30). Sin precio visible. Solo falta la decisión de género del director; vence mañana."
+    "revisado": "2026-12-17",
+    "motivo": "La evidencia es suficiente (fuente oficial más Oazis), pero el encaje de género es dudoso: ESQUEMA admite «vallenato tradicional» dentro de caribe y el Binomio es vallenato comercial clásico. Lo decide el director (precedente: «Una Novena por Bogotá» se retiró por género). Si lo aprueba, pasa a confirmado. Falta el precio. 2026-12-14: Oído en Vivo confirma la fecha, pero da las 8:00 p. m. (Oazis dice 7:30 p. m.). Sigue sin precio. Hay que resolver la hora con Tuboleta antes de publicar. El género sigue pendiente de lo que decida el director. 2026-12-15: Oazis (releído) lo mantiene el jue 17 a las 7:30 p. m. en el Teatro Colón y lo llama concierto de vallenato; Oído en Vivo decía 8:00 p. m. Sigue sin precio. Solo falta la decisión de género del director; vence el 17 dic. 2026-12-16: Tuboleta (boletería oficial) lo lista el jue 17 dic a las 8:00 p. m. en la Sala Teatro Colón, género vallenato; resuelve la hora (Oazis decía 7:30). Sin precio visible. Solo falta la decisión de género del director; vence mañana. 2026-12-17: es hoy a las 8:00 p. m.; Oído en Vivo mantiene la hora y el género vallenato. Sin decisión de género ni precio. Cerrar mañana como pasado."
   },
   {
     "id": "evento-novena-marimba-a-seis-manos-2026-12-18",
@@ -3038,8 +3038,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-13",
-    "revisado": "2026-12-16",
-    "motivo": "Una sola fuente no oficial (agregador). Songkick de A Seis Manos no lista fechas próximas, y la búsqueda del título exacto no dio otra fuente. Falta la cuenta o la boletería del lugar (Instagram o la web de A Seis Manos), con hora y artistas. El lugar ya está en el catálogo (a-seis-manos). 2026-12-14: la búsqueda 'A Seis Manos' de diciembre de 2026 no dio nueva fuente: Songkick y Bandsintown no listan el evento y el Facebook @6manos no se pudo leer. No se pudo releer vamoseventos.com porque el permiso de la URL no se respondió. Sigue con una sola fuente. Si el 17 dic no aparece una fuente oficial, se descarta. 2026-12-15: búsquedas del título y en Instagram sin resultado; el agregador original no se pudo releer (permiso). Sin segunda fuente. Vence el 18 dic. 2026-12-16: la ficha de Vamos se pudo abrir y da la hora (9:30 p. m.), la dirección (Calle 22 #8-60, la del lugar) y músicos del Pacífico y de Bogotá, sin nombres ni boletería. Dos búsquedas más sin segunda fuente. Sigue siendo una sola fuente no oficial: no se confirma. Vence el 18 dic."
+    "revisado": "2026-12-17",
+    "motivo": "Una sola fuente no oficial (agregador). Songkick de A Seis Manos no lista fechas próximas, y la búsqueda del título exacto no dio otra fuente. Falta la cuenta o la boletería del lugar (Instagram o la web de A Seis Manos), con hora y artistas. El lugar ya está en el catálogo (a-seis-manos). 2026-12-14: la búsqueda 'A Seis Manos' de diciembre de 2026 no dio nueva fuente: Songkick y Bandsintown no listan el evento y el Facebook @6manos no se pudo leer. No se pudo releer vamoseventos.com porque el permiso de la URL no se respondió. Sigue con una sola fuente. Si el 17 dic no aparece una fuente oficial, se descarta. 2026-12-15: búsquedas del título y en Instagram sin resultado; el agregador original no se pudo releer (permiso). Sin segunda fuente. Vence el 18 dic. 2026-12-16: la ficha de Vamos se pudo abrir y da la hora (9:30 p. m.), la dirección (Calle 22 #8-60, la del lugar) y músicos del Pacífico y de Bogotá, sin nombres ni boletería. Dos búsquedas más sin segunda fuente. Sigue siendo una sola fuente no oficial: no se confirma. Vence el 18 dic. 2026-12-17: dos búsquedas más sin segunda fuente. El Instagram del lugar (@aseismanos) no permite lectura automática. Vamos la mantiene en su listado (COP 30.000), pero sigue siendo la única fuente. No se confirma; última revisión el 18 dic."
   },
   {
     "id": "evento-niche-vs-guayacan-galeria-cafe-libro-2026-12-17",
@@ -3271,8 +3271,8 @@
   {
     "id": "evento-olimpica-otras-novenas-2026-12",
     "clase": "evento",
-    "nombre": "Novenas Olímpica de cartel mixto: Puente Aranda (16), San Cristóbal (17) y Engativá (22)",
-    "hipotesis": "Novenas gratuitas con conciertos: 16 dic, Parque El Jazmín, 5:00 p. m. (Extrellas Orquesta, Matecaña y Luis Alfonso); 17 dic, Plazoleta del 20 de Julio (Banda Fiesta, Checo Acosta y Jhon Alex Castaño); 22 dic, frente al Santuario del Señor de los Milagros, Bachué (Los 50 de Joselito, Omar Enrique, Omar Acedo y Pipe Bueno).",
+    "nombre": "Novenas Olímpica de cartel mixto: San Cristóbal (17), Engativá y Ciudad Bolívar (22)",
+    "hipotesis": "Novenas gratuitas con conciertos; novena de 5:00 a 6:00 p. m. y música hasta cerca de las 11:00 p. m. 17 dic, Plazoleta del 20 de Julio (Banda Fiesta, Checo Acosta y Jhon Alex Castaño); 22 dic, frente al Santuario del Señor de los Milagros, Bachué (Los 50 de Joselito, Omar Enrique, Omar Acedo y Pipe Bueno); 22 dic, Casa de la Cultura Arborizadora Baja, Ciudad Bolívar (Los Hermanos Medina, Rafael Santos y un artista sorpresa).",
     "generos_probables": [
       "caribe"
     ],
@@ -3282,6 +3282,12 @@
         "plataforma": "otro",
         "fecha": "2026-12-10",
         "nota": "Organizador: fechas, lugares y artistas; novena entre 5:00 y 6:00 p. m., música hasta cerca de las 11:00 p. m."
+      },
+      {
+        "url": "https://olimpicastereo.com.co/secciones/noticias/novenas-olimpica-2026-fechas-horarios-lugares-y-artistas-que-estaran-en-bogota-y-soacha",
+        "plataforma": "otro",
+        "fecha": "2026-12-17",
+        "nota": "Releída: 17 (San Cristóbal), 19 (Puente Aranda), 22 (Engativá y Ciudad Bolívar) y 23 dic (Fontibón, ya integrada); sin direcciones."
       }
     ],
     "evidencia": [
@@ -3290,8 +3296,8 @@
     "confianza": "alta",
     "estado": "pendiente",
     "detectado": "2026-12-15",
-    "revisado": "2026-12-16",
-    "motivo": "Eventos ciertos, pero cada cartel mezcla orquestas tropicales con música popular, como «Una Novena por Bogotá», retirada por género. Lo decide el director. Falta la dirección vigente: para El Jazmín, Olímpica dio direcciones distintas en 2024 (Calle 1G con Cra. 41) y 2025 (Av. Cra. 50 #1D-28). 2026-12-16: la del 16 dic es hoy; quedan la del 17 (20 de Julio) y la del 22 (Bachué). No se releyó la página de Olímpica. Sigue pendiente la decisión de género del director."
+    "revisado": "2026-12-17",
+    "motivo": "Eventos ciertos, pero cada cartel mezcla orquestas tropicales con música popular, como «Una Novena por Bogotá», retirada por género. Lo decide el director. Falta la dirección vigente: para El Jazmín, Olímpica dio direcciones distintas en 2024 (Calle 1G con Cra. 41) y 2025 (Av. Cra. 50 #1D-28). 2026-12-16: la del 16 dic es hoy; quedan la del 17 (20 de Julio) y la del 22 (Bachué). No se releyó la página de Olímpica. Sigue pendiente la decisión de género del director. 2026-12-17: Olímpica releída: hoy 20 de Julio; 22 dic Bachué, y también 22 dic en la Casa de la Cultura Arborizadora Baja, Ciudad Bolívar (Los Hermanos Medina, Rafael Santos y un artista sorpresa). La del 19 dic, en la Plazoleta Outlet Factory de Puente Aranda (Banda Parranda, Fer Ariza, Juan Pablo Navarrete y Aniel Velásquez), no tiene orquesta de género claro. Sigue sin direcciones. La del 16 ya pasó. Decide el director."
   },
   {
     "id": "evento-latino-power-salsa-y-punk-2026-12-18",
@@ -3321,8 +3327,8 @@
     "confianza": "alta",
     "estado": "pendiente",
     "detectado": "2026-12-15",
-    "revisado": "2026-12-16",
-    "motivo": "Evidencia oficial suficiente, pero la mitad en vivo es punk y la salsa es solo de DJ. Decide el director por género. Si se publica, no anunciar a Maelo ni a La Conspiración como presentación en vivo. 2026-12-16: Vamos también lo lista el 18 dic en Latino Power, solo como Dosiispunk y Rattusrattusbogota (punk). Refuerza que lo vivo es punk: se recomienda no publicarlo. Decide el director; vence el 18 dic."
+    "revisado": "2026-12-17",
+    "motivo": "Evidencia oficial suficiente, pero la mitad en vivo es punk y la salsa es solo de DJ. Decide el director por género. Si se publica, no anunciar a Maelo ni a La Conspiración como presentación en vivo. 2026-12-16: Vamos también lo lista el 18 dic en Latino Power, solo como Dosiispunk y Rattusrattusbogota (punk). Refuerza que lo vivo es punk: se recomienda no publicarlo. Decide el director; vence el 18 dic. 2026-12-17: sin novedades; Vamos lo mantiene solo como concierto de dos bandas de punk. Se recomienda no publicarlo. Cerrar el 19 dic."
   },
   {
     "id": "evento-pico-tropico-planetario-2026-12",
@@ -3394,7 +3400,7 @@
     "id": "evento-novenas-titan-plaza-2026-12",
     "clase": "evento",
     "nombre": "Novenas musicales en Titán Plaza",
-    "hipotesis": "Novenas navideñas del 16 al 24 dic 2026 en la Plazoleta de Eventos del centro comercial Titán Plaza, con El Clan del Solar (salsa) y Los 50 de Joselito (tropical y cumbia) entre los invitados. No se sabe qué día toca cada uno.",
+    "hipotesis": "Conciertos dentro de las novenas del centro comercial Titán Plaza (avenida Boyacá #80-94, Engativá), Plazoleta de Eventos: El Clan del Solar (salsa) el viernes 18 dic 2026 y Los 50 de Joselito (tropical y cumbia) el sábado 19 dic 2026, ambos de 7:00 a 8:00 p. m. Las fuentes no indican precio.",
     "generos_probables": [
       "salsa",
       "cumbia"
@@ -3405,14 +3411,23 @@
         "plataforma": "prensa",
         "fecha": "2026-12",
         "nota": "Colombia.com: 16 al 24 dic, Plazoleta de Eventos, con Clan del Solar, Los 50 de Joselito, Iván y sus Bam Band y otros; sin hora, día por artista, dirección ni precio."
+      },
+      {
+        "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/llegaron-las-novenas-consulta-la-programacion-en-centros-comerciales",
+        "plataforma": "otro",
+        "fecha": "2026-12-17",
+        "nota": "Alcaldía: Titán Plaza, avenida Boyacá #80-94; Clan del Solar vie 18 dic, 7:00–8:00 p. m.; Los 50 de Joselito sáb 19 dic, 7:00–8:00 p. m."
       }
     ],
-    "evidencia": [],
-    "confianza": "media",
-    "estado": "pendiente",
+    "evidencia": [
+      "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/llegaron-las-novenas-consulta-la-programacion-en-centros-comerciales",
+      "https://colombia.com/turismo/noticias/novenas-y-conciertos-en-centros-comerciales-de-bogota-2026-con-artistas-musicales-616870"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
     "detectado": "2026-12-16",
-    "revisado": "2026-12-16",
-    "motivo": "Una sola fuente no oficial. Faltan el día y la hora de El Clan del Solar y de Los 50 de Joselito, y la dirección. Buscar la programación propia de Titán Plaza. Vence el 24 dic."
+    "revisado": "2026-12-17",
+    "motivo": "Una sola fuente no oficial. Faltan el día y la hora de El Clan del Solar y de Los 50 de Joselito, y la dirección. Buscar la programación propia de Titán Plaza. Vence el 24 dic. 2026-12-17: la Alcaldía publica el programa por día y hora y coincide con Colombia.com en los artistas. Confirmado, listo para integrar: son dos eventos (18 y 19 dic). Integrado 2026-12-17 como titan-plaza-2026-12-18-clan-del-solar y titan-plaza-2026-12-19-los-50-de-joselito."
   },
   {
     "id": "evento-jazz-room-cuba-royal-center-2027-01-16",
@@ -3428,14 +3443,22 @@
         "plataforma": "otro",
         "fecha": "2026-12-15",
         "nota": "Eventario, en «otros eventos»: 16 de enero, 6 p. m., Royal Center; sin año ni precio."
+      },
+      {
+        "url": "https://feverup.com/en/bogota/the-jazz-room",
+        "plataforma": "otro",
+        "fecha": "2026-12-17",
+        "nota": "Fever: «A Journey to the Heart of Cuba», Royal Center, 16 ene a 4 abr, desde COP 70.000."
       }
     ],
-    "evidencia": [],
-    "confianza": "media",
+    "evidencia": [
+      "https://feverup.com/en/bogota/the-jazz-room"
+    ],
+    "confianza": "alta",
     "estado": "pendiente",
     "detectado": "2026-12-16",
-    "revisado": "2026-12-16",
-    "motivo": "Una sola fuente y sin año explícito. Queda un día fuera de la ventana de hoy (hasta el 2027-01-15). Falta la boletería (Fever o Royal Center) y saber si es son cubano o jazz."
+    "revisado": "2026-12-17",
+    "motivo": "Una sola fuente y sin año explícito. Queda un día fuera de la ventana de hoy (hasta el 2027-01-15). Falta la boletería (Fever o Royal Center) y saber si es son cubano o jazz. 2026-12-17: Fever (boletería) lo lista en Royal Center del 16 ene al 4 abr, desde COP 70.000, sin horas ni año visible. El 16 de enero ya entra en la ventana. Solo falta saber si la música es son cubano o jazz: Fever no lo dice. No se confirma por género."
   },
   {
     "id": "evento-son-cubano-brewpub-2026-12-17",
@@ -3455,10 +3478,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-16",
-    "revisado": "2026-12-16",
-    "motivo": "Una sola fuente, sin hora ni dirección. Vence el 17 dic; sirve como pista para saber si el lugar tiene noches fijas de son."
+    "revisado": "2026-12-17",
+    "motivo": "Una sola fuente, sin hora ni dirección. Vence el 17 dic; sirve como pista para saber si el lugar tiene noches fijas de son. 2026-12-17: es hoy y no apareció segunda fuente, hora ni artistas. Descartado. El lugar pasa a candidato propio (brewpub-rooftop)."
   },
   {
     "id": "evento-ofb-navidad-colombiana-teatro-mayor-2026-12-17",
@@ -3514,5 +3537,146 @@
     "detectado": "2026-12-16",
     "revisado": "2026-12-16",
     "motivo": "Cena de hotel sin género ni orquesta identificados; no encaja en la guía."
+  },
+  {
+    "id": "evento-los-hispanos-andres-dc-2026-12-30",
+    "clase": "evento",
+    "nombre": "La Última del Año: Los Hispanos en vivo (Andrés D.C.)",
+    "hipotesis": "Los Hispanos, orquesta de música tropical y cumbia, en vivo el miércoles 30 dic 2026 en Andrés D.C. (Calle 82 #12-21). Puertas 7:00 p. m., show 10:00 p. m.",
+    "generos_probables": [
+      "cumbia"
+    ],
+    "senales": [
+      {
+        "url": "https://www.ticketmaster.co/event/la-ultima-del-ao",
+        "plataforma": "otro",
+        "fecha": "2026-12-17",
+        "nota": "Ticketmaster: 30 dic 2026, puertas 7:00 p. m., show 10:00 p. m.; $40.000 + $5.300 de servicio hasta el 20 dic; $50.000 + $6.600 desde el 21 dic."
+      }
+    ],
+    "evidencia": [
+      "https://www.ticketmaster.co/event/la-ultima-del-ao"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
+    "detectado": "2026-12-17",
+    "revisado": "2026-12-17",
+    "motivo": "Boletería oficial leída. La página no nombra el género: cumbia es inferencia por el repertorio conocido de la orquesta. El lugar no está en el catálogo; hay que crearlo para publicar. Integrado 2026-12-17 como andres-dc-2026-12-30-los-hispanos."
+  },
+  {
+    "id": "evento-los-50-de-joselito-andres-dc-2026-12-31",
+    "clase": "evento",
+    "nombre": "San Silvestre con Los 50 de Joselito (Andrés D.C.)",
+    "hipotesis": "Fiesta de fin de año con Los 50 de Joselito (tropical y parrandera) el jueves 31 dic 2026 desde las 7:00 p. m. en Andrés D.C. (Calle 82 #12-21).",
+    "generos_probables": [
+      "cumbia"
+    ],
+    "senales": [
+      {
+        "url": "https://visitbogota.co/es/blog/fiesta-de-san-silvestre-en-bogota-te-contamos-donde-celebrar-y-recibir-el-2027",
+        "plataforma": "otro",
+        "fecha": "2026-12-17",
+        "nota": "Visit Bogotá (turismo oficial): Los 50 de Joselito, desde las 7:00 p. m., música tropical y parrandera; da Calle 81 #12-21."
+      },
+      {
+        "url": "https://oazis.app/en/profile/50-de-joselito",
+        "plataforma": "otro",
+        "fecha": "2026-12-17",
+        "nota": "Oazis: San Silvestre 2026, 31 dic, 7 p. m., Andrés DC, COP 170.000–195.000."
+      }
+    ],
+    "evidencia": [
+      "https://visitbogota.co/es/blog/fiesta-de-san-silvestre-en-bogota-te-contamos-donde-celebrar-y-recibir-el-2027",
+      "https://oazis.app/en/profile/50-de-joselito"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
+    "detectado": "2026-12-17",
+    "revisado": "2026-12-17",
+    "motivo": "Dos fuentes coinciden en artista, fecha, hora y lugar. El precio solo lo da Oazis. Dirección: Ticketmaster pone Calle 82 #12-21 y Visit Bogotá Calle 81 #12-21; se toma la de la boletería. El lugar no está en el catálogo. Integrado 2026-12-17 como andres-dc-2026-12-31-los-50-de-joselito."
+  },
+  {
+    "id": "evento-matecana-casa-dann-carlton-2026-12-31",
+    "clase": "evento",
+    "nombre": "San Silvestre con Matecaña Orquesta (Casa Dann Carlton)",
+    "hipotesis": "Cena y fiesta de fin de año con Matecaña Orquesta (salsa) en vivo el jueves 31 dic 2026, de 8:00 p. m. a 3:00 a. m., en el Salón Britannia del hotel Casa Dann Carlton (Calle 93B #19-44, piso 6).",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://hotelesdann.com/2026/10/16/celebra-san-silvestre/",
+        "plataforma": "otro",
+        "fecha": "2026-10-16",
+        "nota": "Web del hotel: 31 dic, 8:00 p. m.–3:00 a. m., Matecaña Orquesta en vivo; adultos $750.000, niños de 5 a 11 años $170.000, con impuestos."
+      },
+      {
+        "url": "https://visitbogota.co/es/blog/fiesta-de-san-silvestre-en-bogota-te-contamos-donde-celebrar-y-recibir-el-2027",
+        "plataforma": "otro",
+        "fecha": "2026-12-17",
+        "nota": "Visit Bogotá: Matecaña Orquesta, salsa, Calle 93B #19-44, desde las 10:00 p. m."
+      }
+    ],
+    "evidencia": [
+      "https://hotelesdann.com/2026/10/16/celebra-san-silvestre/",
+      "https://visitbogota.co/es/blog/fiesta-de-san-silvestre-en-bogota-te-contamos-donde-celebrar-y-recibir-el-2027"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
+    "detectado": "2026-12-17",
+    "revisado": "2026-12-17",
+    "motivo": "Fuente oficial del hotel más Visit Bogotá. La hora difiere (8:00 p. m. el hotel, 10:00 p. m. Visit Bogotá); se toma la del hotel. El lugar no está en el catálogo. Es una cena de hotel con boleta cara, pero con orquesta y género identificados, a diferencia del JW Marriott, ya descartado. Integrado 2026-12-17 como casa-dann-carlton-2026-12-31-matecana-orquesta."
+  },
+  {
+    "id": "evento-don-alirio-cna-2026-12-18",
+    "clase": "evento",
+    "nombre": "Diciembre CNA: Don Alirio (DJ)",
+    "hipotesis": "DJ set gratuito de sonidos latinoamericanos y africanos el viernes 18 dic 2026 a las 7:30 p. m. en la Plazoleta del CNA, la misma noche que La Terrorista del Sabor.",
+    "generos_probables": [
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://oazis.app/en/event/diciembre-cna-don-alirio",
+        "plataforma": "otro",
+        "fecha": "2026-12-17",
+        "nota": "Oazis: vie 18 dic, 7:30 p. m., Plazoleta CNA, entrada libre, DJ set de sonidos latinoamericanos y africanos."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-17",
+    "revisado": "2026-12-17",
+    "motivo": "Una sola fuente no oficial y género sin precisar. Vence el 18 dic. La Terrorista del Sabor, esa misma noche, ya está publicada."
+  },
+  {
+    "id": "brewpub-rooftop",
+    "clase": "lugar",
+    "nombre": "BrewPub Rooftop",
+    "hipotesis": "Terraza cervecera en Usaquén (Carrera 7 #123-35) con música en vivo ocasional, incluida una noche de son cubano.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://visitbogota.co/es/blog/fiesta-de-san-silvestre-en-bogota-te-contamos-donde-celebrar-y-recibir-el-2027",
+        "plataforma": "otro",
+        "fecha": "2026-12-17",
+        "nota": "Visit Bogotá: Carrera 7 #123-35, fiesta del 31 dic con orquesta en vivo sin nombre y DJ, género no indicado."
+      },
+      {
+        "url": "https://www.vamoseventos.com/bogota/conciertos",
+        "plataforma": "otro",
+        "fecha": "2026-12-17",
+        "nota": "Vamos: Son Cubano el 17 dic y Noche de Música en Vivo el 18 dic, sin hora."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-17",
+    "revisado": "2026-12-17",
+    "motivo": "No consta que la salsa o el son sean programación fija. Buscar noches regulares; descartar el 2026-12-31 si no mejora."
   }
 ]

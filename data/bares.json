@@ -27,6 +27,31 @@
     "verificado": "2026-12-08"
   },
   {
+    "id": "andres-dc",
+    "nombre": "Andrés D.C.",
+    "tipo": "escenario",
+    "generos": [
+      "cumbia"
+    ],
+    "descripcion": "Restaurante y sitio de fiesta que cierra el año con orquestas tropicales en vivo. Para estos géneros conviene ir cuando hay artista anunciado.",
+    "barrio": null,
+    "zona": "Norte",
+    "direccion": "Calle 82 # 12-21",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Andres+DC+Bogota",
+    "fuentes": [
+      "https://www.ticketmaster.co/event/la-ultima-del-ao",
+      "https://visitbogota.co/es/blog/fiesta-de-san-silvestre-en-bogota-te-contamos-donde-celebrar-y-recibir-el-2027",
+      "https://oazis.app/en/profile/50-de-joselito"
+    ],
+    "verificado": "2026-12-17"
+  },
+  {
     "id": "biblioteca-virgilio-barco",
     "nombre": "Biblioteca Pública Virgilio Barco",
     "tipo": "escenario",
@@ -522,6 +547,30 @@
       "https://bogota.gov.co/mi-ciudad/cultura-deporte-y-recreacion/donde-bailar-salsa-en-bogota"
     ],
     "verificado": "2026-12-14"
+  },
+  {
+    "id": "casa-dann-carlton",
+    "nombre": "Hotel Casa Dann Carlton (Salón Britannia)",
+    "tipo": "escenario",
+    "generos": [
+      "salsa"
+    ],
+    "descripcion": "Salón de eventos de hotel que recibe el Año Nuevo con cena y orquesta de salsa en vivo. No es un sitio de rumba habitual: se va por el evento.",
+    "barrio": null,
+    "zona": "Norte",
+    "direccion": "Calle 93B # 19-44, piso 6",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Hotel+Casa+Dann+Carlton+Bogota",
+    "fuentes": [
+      "https://hotelesdann.com/2026/10/16/celebra-san-silvestre/",
+      "https://visitbogota.co/es/blog/fiesta-de-san-silvestre-en-bogota-te-contamos-donde-celebrar-y-recibir-el-2027"
+    ],
+    "verificado": "2026-12-17"
   },
   {
     "id": "la-negra",
@@ -1086,5 +1135,30 @@
       "https://bogota.gov.co/que-hacer/cultura/planes-bogota-sonidos-territorios-de-champeta-teatro-gaitan-julio-8"
     ],
     "verificado": "2026-12-14"
+  },
+  {
+    "id": "titan-plaza",
+    "nombre": "Titán Plaza (Plazoleta de Eventos)",
+    "tipo": "escenario",
+    "generos": [
+      "salsa",
+      "cumbia"
+    ],
+    "descripcion": "Centro comercial que en diciembre programa conciertos cortos dentro de sus novenas. No tiene agenda fija de estos géneros: conviene ir por el evento.",
+    "barrio": null,
+    "zona": "Occidente",
+    "direccion": "Av. Boyacá # 80-94",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Titan+Plaza+Bogota",
+    "fuentes": [
+      "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/llegaron-las-novenas-consulta-la-programacion-en-centros-comerciales",
+      "https://colombia.com/turismo/noticias/novenas-y-conciertos-en-centros-comerciales-de-bogota-2026-con-artistas-musicales-616870"
+    ],
+    "verificado": "2026-12-17"
   }
 ]

@@ -1,28 +1,6 @@
 {
-  "actualizado": "2026-12-16T10:02:56-05:00",
+  "actualizado": "2026-12-17T10:05:16-05:00",
   "eventos": [
-    {
-      "id": "teatro-colon-2026-12-16-pedro-bombo",
-      "bar_id": "teatro-colon",
-      "fecha": "2026-12-16",
-      "hora": "18:00",
-      "titulo": "Pedro Bombo: música andina en la plazoleta del CNA",
-      "artista": "Pedro Bombo",
-      "genero": "andina",
-      "precio": "Entrada libre",
-      "fuente": "https://oazis.app/en/event/diciembre-2026-en-el-centro-nacional-de-las-artes"
-    },
-    {
-      "id": "teatro-colon-2026-12-16-las-mijas",
-      "bar_id": "teatro-colon",
-      "fecha": "2026-12-16",
-      "hora": "19:30",
-      "titulo": "Las Mijas presentan su nuevo EP",
-      "artista": "Las Mijas",
-      "genero": "andina",
-      "precio": null,
-      "fuente": "https://cna.checkout.tuboleta.com/selection/event/date?productId=10230544203374"
-    },
     {
       "id": "galeria-cafe-libro-parque-93-2026-12-17-clan-del-solar",
       "bar_id": "galeria-cafe-libro-parque-93",
@@ -44,6 +22,17 @@
       "genero": "salsa",
       "precio": "Entrada libre",
       "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-navidad-parques-villa-aranjuez-y-alcala-usaquen-bogota"
+    },
+    {
+      "id": "titan-plaza-2026-12-18-clan-del-solar",
+      "bar_id": "titan-plaza",
+      "fecha": "2026-12-18",
+      "hora": "19:00",
+      "titulo": "El Clan del Solar en las novenas de Titán Plaza",
+      "artista": "El Clan del Solar",
+      "genero": "salsa",
+      "precio": null,
+      "fuente": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/llegaron-las-novenas-consulta-la-programacion-en-centros-comerciales"
     },
     {
       "id": "la-terraza-salsera-2026-12-18-viernes-de-acetato",
@@ -110,6 +99,17 @@
       "genero": "salsa",
       "precio": "$228.600 a $297.200",
       "fuente": "https://cafam.checkout.tuboleta.com/selection/event/date?productId=10230581839583"
+    },
+    {
+      "id": "titan-plaza-2026-12-19-los-50-de-joselito",
+      "bar_id": "titan-plaza",
+      "fecha": "2026-12-19",
+      "hora": "19:00",
+      "titulo": "Los 50 de Joselito en las novenas de Titán Plaza",
+      "artista": "Los 50 de Joselito",
+      "genero": "cumbia",
+      "precio": null,
+      "fuente": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/llegaron-las-novenas-consulta-la-programacion-en-centros-comerciales"
     },
     {
       "id": "la-terraza-salsera-2026-12-19-tornamesa-abierta",
@@ -231,6 +231,39 @@
       "genero": "salsa",
       "precio": "Desde $30.000",
       "fuente": "https://dancetomic.com/eventos/bogota/golazo-salsero-mulenze-18504"
+    },
+    {
+      "id": "andres-dc-2026-12-30-los-hispanos",
+      "bar_id": "andres-dc",
+      "fecha": "2026-12-30",
+      "hora": "22:00",
+      "titulo": "La última del año con Los Hispanos (puertas 7 p. m.)",
+      "artista": "Los Hispanos",
+      "genero": "cumbia",
+      "precio": "$40.000 + servicio hasta el 20 dic | $50.000 + servicio desde el 21 dic",
+      "fuente": "https://www.ticketmaster.co/event/la-ultima-del-ao"
+    },
+    {
+      "id": "andres-dc-2026-12-31-los-50-de-joselito",
+      "bar_id": "andres-dc",
+      "fecha": "2026-12-31",
+      "hora": "19:00",
+      "titulo": "Fiesta de San Silvestre con Los 50 de Joselito",
+      "artista": "Los 50 de Joselito",
+      "genero": "cumbia",
+      "precio": null,
+      "fuente": "https://visitbogota.co/es/blog/fiesta-de-san-silvestre-en-bogota-te-contamos-donde-celebrar-y-recibir-el-2027"
+    },
+    {
+      "id": "casa-dann-carlton-2026-12-31-matecana-orquesta",
+      "bar_id": "casa-dann-carlton",
+      "fecha": "2026-12-31",
+      "hora": "20:00",
+      "titulo": "Cena y fiesta de San Silvestre con Matecaña Orquesta",
+      "artista": "Matecaña Orquesta",
+      "genero": "salsa",
+      "precio": "$750.000 adultos (incluye cena)",
+      "fuente": "https://hotelesdann.com/2026/10/16/celebra-san-silvestre/"
     },
     {
       "id": "galeria-cafe-libro-parque-93-2026-12-31-punto-bare",
