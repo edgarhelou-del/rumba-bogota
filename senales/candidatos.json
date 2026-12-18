@@ -3007,10 +3007,10 @@
       "https://special.checkout.tuboleta.com/list/events?lang=es"
     ],
     "confianza": "alta",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-13",
-    "revisado": "2026-12-17",
-    "motivo": "La evidencia es suficiente (fuente oficial más Oazis), pero el encaje de género es dudoso: ESQUEMA admite «vallenato tradicional» dentro de caribe y el Binomio es vallenato comercial clásico. Lo decide el director (precedente: «Una Novena por Bogotá» se retiró por género). Si lo aprueba, pasa a confirmado. Falta el precio. 2026-12-14: Oído en Vivo confirma la fecha, pero da las 8:00 p. m. (Oazis dice 7:30 p. m.). Sigue sin precio. Hay que resolver la hora con Tuboleta antes de publicar. El género sigue pendiente de lo que decida el director. 2026-12-15: Oazis (releído) lo mantiene el jue 17 a las 7:30 p. m. en el Teatro Colón y lo llama concierto de vallenato; Oído en Vivo decía 8:00 p. m. Sigue sin precio. Solo falta la decisión de género del director; vence el 17 dic. 2026-12-16: Tuboleta (boletería oficial) lo lista el jue 17 dic a las 8:00 p. m. en la Sala Teatro Colón, género vallenato; resuelve la hora (Oazis decía 7:30). Sin precio visible. Solo falta la decisión de género del director; vence mañana. 2026-12-17: es hoy a las 8:00 p. m.; Oído en Vivo mantiene la hora y el género vallenato. Sin decisión de género ni precio. Cerrar mañana como pasado."
+    "revisado": "2026-12-18",
+    "motivo": "La evidencia es suficiente (fuente oficial más Oazis), pero el encaje de género es dudoso: ESQUEMA admite «vallenato tradicional» dentro de caribe y el Binomio es vallenato comercial clásico. Lo decide el director (precedente: «Una Novena por Bogotá» se retiró por género). Si lo aprueba, pasa a confirmado. Falta el precio. 2026-12-14: Oído en Vivo confirma la fecha, pero da las 8:00 p. m. (Oazis dice 7:30 p. m.). Sigue sin precio. Hay que resolver la hora con Tuboleta antes de publicar. El género sigue pendiente de lo que decida el director. 2026-12-15: Oazis (releído) lo mantiene el jue 17 a las 7:30 p. m. en el Teatro Colón y lo llama concierto de vallenato; Oído en Vivo decía 8:00 p. m. Sigue sin precio. Solo falta la decisión de género del director; vence el 17 dic. 2026-12-16: Tuboleta (boletería oficial) lo lista el jue 17 dic a las 8:00 p. m. en la Sala Teatro Colón, género vallenato; resuelve la hora (Oazis decía 7:30). Sin precio visible. Solo falta la decisión de género del director; vence mañana. 2026-12-17: es hoy a las 8:00 p. m.; Oído en Vivo mantiene la hora y el género vallenato. Sin decisión de género ni precio. Cerrar mañana como pasado. 2026-12-18: descartado por fecha pasada (17 dic) sin decisión de género."
   },
   {
     "id": "evento-novena-marimba-a-seis-manos-2026-12-18",
@@ -3032,14 +3032,20 @@
         "plataforma": "otro",
         "fecha": "2026-12-16",
         "nota": "Ficha: vie 18 dic 2026, 9:30 p. m., A Seis Manos, Cl. 22 #8-60, COP 30.000; músicos del Pacífico y de Bogotá."
+      },
+      {
+        "url": "https://www.vamoseventos.com/bogota/conciertos",
+        "plataforma": "otro",
+        "fecha": "2026-12-18",
+        "nota": "Releída hoy: sigue listada el vie 18 dic en A Seis Manos, COP 30000."
       }
     ],
     "evidencia": [],
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-13",
-    "revisado": "2026-12-17",
-    "motivo": "Una sola fuente no oficial (agregador). Songkick de A Seis Manos no lista fechas próximas, y la búsqueda del título exacto no dio otra fuente. Falta la cuenta o la boletería del lugar (Instagram o la web de A Seis Manos), con hora y artistas. El lugar ya está en el catálogo (a-seis-manos). 2026-12-14: la búsqueda 'A Seis Manos' de diciembre de 2026 no dio nueva fuente: Songkick y Bandsintown no listan el evento y el Facebook @6manos no se pudo leer. No se pudo releer vamoseventos.com porque el permiso de la URL no se respondió. Sigue con una sola fuente. Si el 17 dic no aparece una fuente oficial, se descarta. 2026-12-15: búsquedas del título y en Instagram sin resultado; el agregador original no se pudo releer (permiso). Sin segunda fuente. Vence el 18 dic. 2026-12-16: la ficha de Vamos se pudo abrir y da la hora (9:30 p. m.), la dirección (Calle 22 #8-60, la del lugar) y músicos del Pacífico y de Bogotá, sin nombres ni boletería. Dos búsquedas más sin segunda fuente. Sigue siendo una sola fuente no oficial: no se confirma. Vence el 18 dic. 2026-12-17: dos búsquedas más sin segunda fuente. El Instagram del lugar (@aseismanos) no permite lectura automática. Vamos la mantiene en su listado (COP 30.000), pero sigue siendo la única fuente. No se confirma; última revisión el 18 dic."
+    "revisado": "2026-12-18",
+    "motivo": "Una sola fuente no oficial (agregador). Songkick de A Seis Manos no lista fechas próximas, y la búsqueda del título exacto no dio otra fuente. Falta la cuenta o la boletería del lugar (Instagram o la web de A Seis Manos), con hora y artistas. El lugar ya está en el catálogo (a-seis-manos). 2026-12-14: la búsqueda 'A Seis Manos' de diciembre de 2026 no dio nueva fuente: Songkick y Bandsintown no listan el evento y el Facebook @6manos no se pudo leer. No se pudo releer vamoseventos.com porque el permiso de la URL no se respondió. Sigue con una sola fuente. Si el 17 dic no aparece una fuente oficial, se descarta. 2026-12-15: búsquedas del título y en Instagram sin resultado; el agregador original no se pudo releer (permiso). Sin segunda fuente. Vence el 18 dic. 2026-12-16: la ficha de Vamos se pudo abrir y da la hora (9:30 p. m.), la dirección (Calle 22 #8-60, la del lugar) y músicos del Pacífico y de Bogotá, sin nombres ni boletería. Dos búsquedas más sin segunda fuente. Sigue siendo una sola fuente no oficial: no se confirma. Vence el 18 dic. 2026-12-17: dos búsquedas más sin segunda fuente. El Instagram del lugar (@aseismanos) no permite lectura automática. Vamos la mantiene en su listado (COP 30.000), pero sigue siendo la única fuente. No se confirma; última revisión el 18 dic. 2026-12-18: la búsqueda del título con 'A Seis Manos' no dio fuente oficial ni segunda fuente; Vamos la mantiene. Es hoy; si no aparece fuente oficial, descartar mañana."
   },
   {
     "id": "evento-niche-vs-guayacan-galeria-cafe-libro-2026-12-17",
@@ -3296,8 +3302,8 @@
     "confianza": "alta",
     "estado": "pendiente",
     "detectado": "2026-12-15",
-    "revisado": "2026-12-17",
-    "motivo": "Eventos ciertos, pero cada cartel mezcla orquestas tropicales con música popular, como «Una Novena por Bogotá», retirada por género. Lo decide el director. Falta la dirección vigente: para El Jazmín, Olímpica dio direcciones distintas en 2024 (Calle 1G con Cra. 41) y 2025 (Av. Cra. 50 #1D-28). 2026-12-16: la del 16 dic es hoy; quedan la del 17 (20 de Julio) y la del 22 (Bachué). No se releyó la página de Olímpica. Sigue pendiente la decisión de género del director. 2026-12-17: Olímpica releída: hoy 20 de Julio; 22 dic Bachué, y también 22 dic en la Casa de la Cultura Arborizadora Baja, Ciudad Bolívar (Los Hermanos Medina, Rafael Santos y un artista sorpresa). La del 19 dic, en la Plazoleta Outlet Factory de Puente Aranda (Banda Parranda, Fer Ariza, Juan Pablo Navarrete y Aniel Velásquez), no tiene orquesta de género claro. Sigue sin direcciones. La del 16 ya pasó. Decide el director."
+    "revisado": "2026-12-18",
+    "motivo": "Eventos ciertos, pero cada cartel mezcla orquestas tropicales con música popular, como «Una Novena por Bogotá», retirada por género. Lo decide el director. Falta la dirección vigente: para El Jazmín, Olímpica dio direcciones distintas en 2024 (Calle 1G con Cra. 41) y 2025 (Av. Cra. 50 #1D-28). 2026-12-16: la del 16 dic es hoy; quedan la del 17 (20 de Julio) y la del 22 (Bachué). No se releyó la página de Olímpica. Sigue pendiente la decisión de género del director. 2026-12-17: Olímpica releída: hoy 20 de Julio; 22 dic Bachué, y también 22 dic en la Casa de la Cultura Arborizadora Baja, Ciudad Bolívar (Los Hermanos Medina, Rafael Santos y un artista sorpresa). La del 19 dic, en la Plazoleta Outlet Factory de Puente Aranda (Banda Parranda, Fer Ariza, Juan Pablo Navarrete y Aniel Velásquez), no tiene orquesta de género claro. Sigue sin direcciones. La del 16 ya pasó. Decide el director. 2026-12-18: la fecha de San Cristóbal (17 dic) ya pasó; quedan las dos del 22 dic (Engativá y Ciudad Bolívar). Siguen sin direcciones exactas."
   },
   {
     "id": "evento-latino-power-salsa-y-punk-2026-12-18",
@@ -3384,6 +3390,12 @@
         "plataforma": "otro",
         "fecha": "2026-12",
         "nota": "Alcaldía: 49 participantes en audiciones (32 grupos musicales)."
+      },
+      {
+        "url": "https://bogota.gov.co/mi-ciudad/gobierno/2026-12/navidad-en-bogota-2026-conoce-la-programacion-hasta-el-11-de-enero",
+        "plataforma": "otro",
+        "fecha": "2026-12-18",
+        "nota": "Alcaldía: 9 a 11 ene 2027, 11:00 a. m.–8:00 p. m., Parroquia Nuestra Señora de Egipto, entrada libre; sin cartel musical."
       }
     ],
     "evidencia": [
@@ -3393,8 +3405,8 @@
     "confianza": "alta",
     "estado": "pendiente",
     "detectado": "2026-12-15",
-    "revisado": "2026-12-16",
-    "motivo": "Fechas oficiales dentro de la ventana, pero aún no hay cartel, horas ni lugar exacto. Buscar la programación después de las audiciones y en la primera semana de enero. 2026-12-16: las audiciones terminan hoy; la búsqueda no encontró cartel ni horarios de 2027 (solo la convocatoria y los 49 inscritos). Volver a buscar en la última semana de diciembre."
+    "revisado": "2026-12-18",
+    "motivo": "Fechas oficiales dentro de la ventana, pero aún no hay cartel, horas ni lugar exacto. Buscar la programación después de las audiciones y en la primera semana de enero. 2026-12-16: las audiciones terminan hoy; la búsqueda no encontró cartel ni horarios de 2027 (solo la convocatoria y los 49 inscritos). Volver a buscar en la última semana de diciembre. 2026-12-18: ya hay horario (11 a. m.–8 p. m.) y punto (Parroquia Nuestra Señora de Egipto, Cra. 2 Este #7-48 según la misma página), pero aún sin cartel. Volver a buscar la primera semana de enero."
   },
   {
     "id": "evento-novenas-titan-plaza-2026-12",
@@ -3631,7 +3643,7 @@
     "id": "evento-don-alirio-cna-2026-12-18",
     "clase": "evento",
     "nombre": "Diciembre CNA: Don Alirio (DJ)",
-    "hipotesis": "DJ set gratuito de sonidos latinoamericanos y africanos el viernes 18 dic 2026 a las 7:30 p. m. en la Plazoleta del CNA, la misma noche que La Terrorista del Sabor.",
+    "hipotesis": "DJ set gratuito de Don Alirio (Carlos Mario Mojica, selector de vinilos de la costa Caribe y picó) el viernes 18 dic 2026 a las 7:30 p. m. en la Plazoleta del CNA (Teatro Colón, Calle 10 #5-32), antes de La Terrorista del Sabor.",
     "generos_probables": [
       "caribe"
     ],
@@ -3641,14 +3653,35 @@
         "plataforma": "otro",
         "fecha": "2026-12-17",
         "nota": "Oazis: vie 18 dic, 7:30 p. m., Plazoleta CNA, entrada libre, DJ set de sonidos latinoamericanos y africanos."
+      },
+      {
+        "url": "https://eneldelia.gov.co/local/teatro-colon/",
+        "plataforma": "otro",
+        "fecha": "2026-12-18",
+        "nota": "Agenda oficial del CNA/Teatro Colón: vie 18 dic, 7:30 p. m., Diciembre CNA – Don Alirio, proyecto de Carlos Mario Mojica, DJ e investigador de sonidos latinoamericanos y africanos."
+      },
+      {
+        "url": "https://eneldelia.gov.co/diciembre-en-el-centro-nacional-de-las-artes-2026/",
+        "plataforma": "otro",
+        "fecha": "2026-12-18",
+        "nota": "Programa oficial de Diciembre CNA: Don Alirio aparece en la sección de entrada libre."
+      },
+      {
+        "url": "https://refugeworldwide.com/artists/don-alirio",
+        "plataforma": "otro",
+        "fecha": "2026-12-18",
+        "nota": "Perfil del artista: selector de vinilo de música de la costa Caribe y picó («Gran zafarrancho costeño»)."
       }
     ],
-    "evidencia": [],
-    "confianza": "media",
-    "estado": "pendiente",
+    "evidencia": [
+      "https://eneldelia.gov.co/local/teatro-colon/",
+      "https://oazis.app/en/event/diciembre-cna-don-alirio"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
     "detectado": "2026-12-17",
-    "revisado": "2026-12-17",
-    "motivo": "Una sola fuente no oficial y género sin precisar. Vence el 18 dic. La Terrorista del Sabor, esa misma noche, ya está publicada."
+    "revisado": "2026-12-18",
+    "motivo": "Una sola fuente no oficial y género sin precisar. Vence el 18 dic. La Terrorista del Sabor, esa misma noche, ya está publicada. 2026-12-18: confirmado. La agenda oficial del CNA (eneldelia.gov.co) lo lista el vie 18 dic a las 7:30 p. m., y Oazis coincide en hora, Plazoleta CNA y entrada libre. Es DJ, no en vivo: anunciarlo como selector. Vence hoy."
   },
   {
     "id": "brewpub-rooftop",
@@ -3670,13 +3703,209 @@
         "plataforma": "otro",
         "fecha": "2026-12-17",
         "nota": "Vamos: Son Cubano el 17 dic y Noche de Música en Vivo el 18 dic, sin hora."
+      },
+      {
+        "url": "https://www.vamoseventos.com/bogota/conciertos",
+        "plataforma": "otro",
+        "fecha": "2026-12-18",
+        "nota": "Vamos: «Rock en Español y Salsa» el vie 18 dic y «Tardeo Salsa En Vivo» el sáb 19 dic, sin precio ni hora."
       }
     ],
     "evidencia": [],
     "confianza": "baja",
     "estado": "pendiente",
     "detectado": "2026-12-17",
-    "revisado": "2026-12-17",
-    "motivo": "No consta que la salsa o el son sean programación fija. Buscar noches regulares; descartar el 2026-12-31 si no mejora."
+    "revisado": "2026-12-18",
+    "motivo": "No consta que la salsa o el son sean programación fija. Buscar noches regulares; descartar el 2026-12-31 si no mejora. 2026-12-18: Vamos suma dos fechas con salsa (18 y 19 dic), pero sigue siendo la misma fuente agregadora; la búsqueda no dio cuenta propia ni programación fija (solo guías de terrazas). Sigue en baja."
+  },
+  {
+    "id": "petronio-cocina-de-autor",
+    "clase": "lugar",
+    "nombre": "Petronio Cocina de Autor (Petronio Bogotá)",
+    "hipotesis": "Restaurante de cocina del Pacífico en la Cra. 22 #84-99, piso 1 (Polo Club / Barrios Unidos), con música tradicional del Pacífico en vivo todos los viernes (cununos, tamboras y marimba). Es del mismo grupo que Selvátiko by Petronio (Cra. 22 #84-77, piso 2), que ya está en el catálogo. Tipo: restaurante, más para cenar con currulao que para bailar.",
+    "generos_probables": [
+      "currulao"
+    ],
+    "senales": [
+      {
+        "url": "https://www.petroniococinadeautor.com/event-details/viernes-de-musica-tradicional-del-pacifico",
+        "plataforma": "otro",
+        "fecha": "2026-12-18",
+        "nota": "Web propia: «Viernes de Música Tradicional del Pacífico», todos los viernes, Cra. 22 #84-99, con cununos, tamboras y marimba; sin hora ni precio."
+      },
+      {
+        "url": "https://www.petroniococinadeautor.com/",
+        "plataforma": "otro",
+        "fecha": "2026-12-18",
+        "nota": "Web propia: Cra. 22 #84-99 piso 1; lun–mié 12–9 p. m., jue–sáb 12–10 p. m., dom 12–5 p. m.; tel. 300 768 8226; Instagram y Facebook @petroniobogota; el pie de página muestra el logo de Selvátiko y de Grupo Nero."
+      }
+    ],
+    "evidencia": [
+      "https://www.petroniococinadeautor.com/event-details/viernes-de-musica-tradicional-del-pacifico",
+      "https://www.petroniococinadeautor.com/"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
+    "detectado": "2026-12-18",
+    "revisado": "2026-12-18",
+    "motivo": "Fuente oficial (web propia) con programación fija de viernes. Ojo para el backend: es vecino y del mismo grupo que Selvátiko by Petronio (ya en el catálogo, Cra. 22 #84-77 piso 2, también con marimba los viernes). Decidir si se publica como lugar aparte o se anota en la ficha de Selvátiko. La página no da la hora del show; cierra a las 10 p. m. los viernes."
+  },
+  {
+    "id": "evento-mokumba-cna-2026-12",
+    "clase": "evento",
+    "nombre": "Diciembre CNA: Mokumba, la voz de la guadua (violines caucanos)",
+    "hipotesis": "Concierto gratuito de Mokumba, música afro del norte del Cauca con violín de guadua (jugas, bundes, torbellinos), en el Centro Nacional de las Artes. Las fuentes no coinciden en la fecha: domingo 20 dic a las 5:00 p. m. en la Plazoleta del CNA, o viernes 18 dic a las 6:00 p. m. en la sala Delia Zapata.",
+    "generos_probables": [
+      "currulao"
+    ],
+    "senales": [
+      {
+        "url": "https://oazis.app/en/event/diciembre-cna-mokumba",
+        "plataforma": "otro",
+        "fecha": "2026-12-17",
+        "nota": "Oazis: dom 20 dic 2026, 5:00 p. m., Plazoleta CNA, entrada libre; violín caucano de guadua, música afro del norte del Cauca."
+      },
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-18",
+        "nota": "Oído en Vivo: «Mokumba», vie 18 dic, 6:00 p. m., lugar «Delia Zapata», género folclor."
+      },
+      {
+        "url": "https://eneldelia.gov.co/diciembre-en-el-centro-nacional-de-las-artes-2026/",
+        "plataforma": "otro",
+        "fecha": "2026-12-18",
+        "nota": "Programa oficial: «Mokumba Violines Caucanos» en la sección de entrada libre, sin fecha ni hora visibles."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-18",
+    "revisado": "2026-12-18",
+    "motivo": "El CNA lo anuncia oficialmente como gratuito, pero su página no da fecha ni hora, y las dos fuentes no oficiales no coinciden (20 dic 5 p. m. contra 18 dic 6 p. m.). La agenda oficial del Teatro Colón del 16 al 19 dic no lo incluye, lo que favorece el 20 dic. Revisar mañana la agenda oficial (eneldelia.gov.co/local/teatro-colon/) para el 20 dic."
+  },
+  {
+    "id": "evento-radio-uno-fin-de-ano-royal-center-2026-12-18",
+    "clase": "evento",
+    "nombre": "Concierto de Fin de Año Radio Uno (Royal Center)",
+    "hipotesis": "Concierto de fin de año de la emisora Radio Uno el vie 18 dic 2026 a las 6:30 p. m. en el Royal Center, con Los Inquietos del Vallenato, Los Chiches del Vallenato, Matecaña Orquesta y Orlando Liñán, entre otros. Cartel de vallenato y tropical popular.",
+    "generos_probables": [
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-18",
+        "nota": "Oído en Vivo: vie 18 dic, 6:30 p. m., Royal Center; géneros vallenato, popular y tropical; enlace a boletas, sin precio."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-18",
+    "revisado": "2026-12-18",
+    "motivo": "Una sola fuente no oficial. La búsqueda no dio nota de la emisora ni boletería. Es hoy; si no aparece fuente oficial, descartar mañana. Además el cartel es mayormente vallenato comercial: el director decide por género."
+  },
+  {
+    "id": "evento-cumbia-embajadora-2026-12-18",
+    "clase": "evento",
+    "nombre": "Cumbia Embajadora (Pala Ancha, Dany Lezcano, Cumbia Delito)",
+    "hipotesis": "Gira de cumbia argentina (santafesina y villera) el vie 18 dic 2026, con dos fechas listadas: 7:00 p. m. en Lak-zona y 9:00 p. m. en Trilogía Centro de Eventos. No es cumbia colombiana.",
+    "generos_probables": [
+      "cumbia"
+    ],
+    "senales": [
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-18",
+        "nota": "Oído en Vivo: dos entradas del 18 dic (Lak-zona 7 p. m. y Trilogía Centro de Eventos 9 p. m.) con Pala Ancha Argentina, Dany Lezcano y Cumbia Delito; sin direcciones ni precio."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-18",
+    "revisado": "2026-12-18",
+    "motivo": "Una sola fuente no oficial, sin direcciones de los lugares, y la búsqueda no dio segunda fuente. Es cumbia argentina, de encaje dudoso en la guía. Es hoy; descartar mañana si no mejora."
+  },
+  {
+    "id": "evento-noches-magicas-santa-fe-2026-12-18",
+    "clase": "evento",
+    "nombre": "Noches Mágicas Santa Fe 2026 (Parque San Bernardo)",
+    "hipotesis": "Tarde navideña gratuita de la localidad de Santa Fe el vie 18 dic 2026 desde las 2:00 p. m. en el Parque San Bernardo, con un cartel mixto que incluye al Grupo Musical Colombia Negra (folclor), Los Copetones y Alejasax.",
+    "generos_probables": [
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-18",
+        "nota": "Oído en Vivo: 18 dic, 2:00 p. m., Parque San Bernardo; Alejasax, Yesid el Perseverante, Los Copetones, Grupo Musical Colombia Negra; géneros reguetón y folclor."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-18",
+    "revisado": "2026-12-18",
+    "motivo": "Una sola fuente no oficial y cartel mixto con reguetón; no se sabe el género de Colombia Negra. Es hoy; descartar mañana si no mejora."
+  },
+  {
+    "id": "evento-show-navidad-hayuelos-2026-12-20",
+    "clase": "evento",
+    "nombre": "Escenarios Móviles: Un Show de Navidad (Parque Hayuelos)",
+    "hipotesis": "Show navideño gratuito de Escenarios Móviles el dom 20 dic 2026 en el Parque Hayuelos (Calle 20 #82-52, detrás del C. C. Hayuelos, Fontibón), con Coro Magic Crismas, Los Hermanos Galácticos y Conuno Sound, que por el nombre podría ser percusión del Pacífico (cununo).",
+    "generos_probables": [
+      "currulao"
+    ],
+    "senales": [
+      {
+        "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-navidad-gratis-bogota-con-los-escenarios-moviles-diciembre-2026",
+        "plataforma": "otro",
+        "fecha": "2026-12-18",
+        "nota": "Alcaldía: dom 20 dic, Parque Hayuelos, Calle 20 #82-52; Coro Magic Crismas, Los Hermanos Galácticos y Conuno Sound; sin hora ni géneros."
+      }
+    ],
+    "evidencia": [
+      "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-navidad-gratis-bogota-con-los-escenarios-moviles-diciembre-2026"
+    ],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-18",
+    "revisado": "2026-12-18",
+    "motivo": "El evento es oficial, pero no tiene hora y es un show familiar con coro; que Conuno/Cununo Sound toque música del Pacífico es solo inferencia por el nombre. Buscar la hora y el perfil del grupo; descartar el 21 dic si no mejora."
+  },
+  {
+    "id": "evento-gilberto-santa-rosa-2027-09-10",
+    "clase": "evento",
+    "nombre": "Gilberto Santa Rosa: gira «La media vuelta» (El Corazón de Bogotá Arena)",
+    "hipotesis": "Concierto de salsa de Gilberto Santa Rosa el vie 10 sep 2027 a las 8:00 p. m. (puertas 5 p. m.) en El Corazón de Bogotá Arena; boletas en Tuboleta desde COP 120.200, venta general desde el 17 dic 2026; mayores de 18.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://www.publimetro.co/entretenimiento/2026/12/15/gilberto-santa-rosa-regresa-a-colombia-con-la-media-vuelta-fechas-y-precios-de-las-boletas-de-sus-conciertos/",
+        "plataforma": "prensa",
+        "fecha": "2026-12-15",
+        "nota": "Publimetro: 10 sep 2027, 8 p. m., El Corazón de Bogotá Arena, Tuboleta, COP 120.200 a 643.200."
+      },
+      {
+        "url": "https://www.noticiasrcn.com/tendencias/gilberto-santa-rosa-regresa-a-colombia-en-2027-fechas-y-precios-de-las-boletas-en-bogota-y-medellin-1091744",
+        "plataforma": "prensa",
+        "fecha": "2026-12-18",
+        "nota": "Noticias RCN también lo anuncia (titular: fechas y precios en Bogotá y Medellín); no se leyó el cuerpo."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-18",
+    "revisado": "2026-12-18",
+    "motivo": "Muy fuera de la ventana de 30 días (sep 2027). Falta leer la ficha de Tuboleta. Retomar en agosto de 2027; no descartar por edad."
   }
 ]

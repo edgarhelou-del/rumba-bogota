@@ -765,6 +765,35 @@
     "verificado": "2026-12-14"
   },
   {
+    "id": "petronio-cocina-de-autor",
+    "nombre": "Petronio Cocina de Autor",
+    "tipo": "bar",
+    "generos": [
+      "currulao"
+    ],
+    "descripcion": "Restaurante de cocina de autor del mismo grupo que Selvátiko, su vecino en la misma cuadra. Los viernes hay música tradicional del Pacífico en vivo con cununos, tamboras y marimba; plan para cenar y escuchar, con reserva.",
+    "barrio": null,
+    "zona": "Norte",
+    "direccion": "Cra 22 # 84-99, piso 1",
+    "horario": "Lun–Mié 12 m.–9 p. m.; Jue–Sáb 12 m.–10 p. m.; Dom 12 m.–5 p. m.",
+    "programacion_fija": [
+      {
+        "dia": "viernes",
+        "descripcion": "Música tradicional del Pacífico en vivo (cununos, tamboras y marimba)"
+      }
+    ],
+    "cover": null,
+    "instagram": "https://www.instagram.com/petroniobogota/",
+    "web": "https://www.petroniococinadeautor.com/",
+    "facebook": "https://www.facebook.com/petroniobogota",
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Petronio+Cocina+de+Autor+Bogota",
+    "fuentes": [
+      "https://www.petroniococinadeautor.com/event-details/viernes-de-musica-tradicional-del-pacifico",
+      "https://www.petroniococinadeautor.com/"
+    ],
+    "verificado": "2026-12-18"
+  },
+  {
     "id": "planetario-de-bogota",
     "nombre": "Planetario de Bogotá",
     "tipo": "escenario",

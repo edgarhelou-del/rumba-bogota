@@ -1,17 +1,6 @@
 {
-  "actualizado": "2026-12-17T10:05:16-05:00",
+  "actualizado": "2026-12-18T10:13:51-05:00",
   "eventos": [
-    {
-      "id": "galeria-cafe-libro-parque-93-2026-12-17-clan-del-solar",
-      "bar_id": "galeria-cafe-libro-parque-93",
-      "fecha": "2026-12-17",
-      "hora": "22:30",
-      "titulo": "El Clan del Solar en vivo",
-      "artista": "El Clan del Solar",
-      "genero": "salsa",
-      "precio": "$25.000",
-      "fuente": "https://www.salsavida.com/event/colombia/bogota/el-clan-del-solar-at-galeria-cafe-libro-parque-93/"
-    },
     {
       "id": "parque-alcala-2026-12-18-tarima-navidena",
       "bar_id": "parque-alcala",
@@ -44,6 +33,17 @@
       "genero": "salsa",
       "precio": "Entrada libre",
       "fuente": "https://www.salsavida.com/event/colombia/bogota/viernes-de-acetato-at-la-terraza-salsera/"
+    },
+    {
+      "id": "teatro-colon-2026-12-18-don-alirio",
+      "bar_id": "teatro-colon",
+      "fecha": "2026-12-18",
+      "hora": "19:30",
+      "titulo": "Don Alirio: selección de picó y vinilos (DJ set)",
+      "artista": "Don Alirio",
+      "genero": "caribe",
+      "precio": null,
+      "fuente": "https://eneldelia.gov.co/local/teatro-colon/"
     },
     {
       "id": "teatro-colon-2026-12-18-la-terrorista-del-sabor",
