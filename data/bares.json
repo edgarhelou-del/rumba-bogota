@@ -52,6 +52,30 @@
     "verificado": "2026-12-17"
   },
   {
+    "id": "biblioteca-el-tintal",
+    "nombre": "Biblioteca Pública El Tintal Manuel Zapata Olivella",
+    "tipo": "escenario",
+    "generos": [
+      "andina"
+    ],
+    "descripcion": "Biblioteca pública de BibloRed en Kennedy que recibe conciertos gratuitos, como los de la Filarmónica de Música Colombiana con bambucos y pasillos. Plan para escuchar en familia, no para bailar.",
+    "barrio": null,
+    "zona": "Occidente",
+    "direccion": "Av. Ciudad de Cali # 6C-09",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": null,
+    "web": "https://biblored.gov.co/bibliotecas/biblioteca-tintal",
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Biblioteca+Publica+El+Tintal+Manuel+Zapata+Olivella+Bogota",
+    "fuentes": [
+      "https://visitbogota.co/en/what-to-do-in-bogota/culture/manuel-zapata-olivella-public-library-el-tintal",
+      "https://bogota.gov.co/que-hacer/cultura/2026-12/conciertos-navidad-filarmonica-de-bogota-16-al-19-de-diciembre-2026"
+    ],
+    "verificado": "2026-12-19"
+  },
+  {
     "id": "biblioteca-virgilio-barco",
     "nombre": "Biblioteca Pública Virgilio Barco",
     "tipo": "escenario",

@@ -1,61 +1,6 @@
 {
-  "actualizado": "2026-12-18T10:13:51-05:00",
+  "actualizado": "2026-12-19T10:09:48-05:00",
   "eventos": [
-    {
-      "id": "parque-alcala-2026-12-18-tarima-navidena",
-      "bar_id": "parque-alcala",
-      "fecha": "2026-12-18",
-      "hora": "14:00",
-      "titulo": "Tarima navideña bailable de Navidad es Cultura",
-      "artista": null,
-      "genero": "salsa",
-      "precio": "Entrada libre",
-      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-navidad-parques-villa-aranjuez-y-alcala-usaquen-bogota"
-    },
-    {
-      "id": "titan-plaza-2026-12-18-clan-del-solar",
-      "bar_id": "titan-plaza",
-      "fecha": "2026-12-18",
-      "hora": "19:00",
-      "titulo": "El Clan del Solar en las novenas de Titán Plaza",
-      "artista": "El Clan del Solar",
-      "genero": "salsa",
-      "precio": null,
-      "fuente": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/llegaron-las-novenas-consulta-la-programacion-en-centros-comerciales"
-    },
-    {
-      "id": "la-terraza-salsera-2026-12-18-viernes-de-acetato",
-      "bar_id": "la-terraza-salsera",
-      "fecha": "2026-12-18",
-      "hora": "19:00",
-      "titulo": "Viernes de Acetato",
-      "artista": null,
-      "genero": "salsa",
-      "precio": "Entrada libre",
-      "fuente": "https://www.salsavida.com/event/colombia/bogota/viernes-de-acetato-at-la-terraza-salsera/"
-    },
-    {
-      "id": "teatro-colon-2026-12-18-don-alirio",
-      "bar_id": "teatro-colon",
-      "fecha": "2026-12-18",
-      "hora": "19:30",
-      "titulo": "Don Alirio: selección de picó y vinilos (DJ set)",
-      "artista": "Don Alirio",
-      "genero": "caribe",
-      "precio": null,
-      "fuente": "https://eneldelia.gov.co/local/teatro-colon/"
-    },
-    {
-      "id": "teatro-colon-2026-12-18-la-terrorista-del-sabor",
-      "bar_id": "teatro-colon",
-      "fecha": "2026-12-18",
-      "hora": "20:00",
-      "titulo": "La Terrorista del Sabor: cumbia fusión en la plazoleta del CNA",
-      "artista": "La Terrorista del Sabor",
-      "genero": "cumbia",
-      "precio": "Entrada libre",
-      "fuente": "https://oazis.app/es/evento/diciembre-cna-la-terrorista-del-sabor"
-    },
     {
       "id": "bulevar-rooftop-2026-12-19-tardeo",
       "bar_id": "bulevar-rooftop",
@@ -73,10 +18,21 @@
       "fecha": "2026-12-19",
       "hora": "14:00",
       "titulo": "Tarima navideña bailable de Navidad es Cultura",
-      "artista": null,
+      "artista": "Los Rolling Ruanas, Ácido Pantera, Afrosound, La-33, Adriana Lucía y otros",
       "genero": "salsa",
       "precio": "Entrada libre",
-      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-navidad-parques-villa-aranjuez-y-alcala-usaquen-bogota"
+      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/navidad-es-cultura-actividades-gratis-en-bogota-el-18-de-diciembre"
+    },
+    {
+      "id": "biblioteca-el-tintal-2026-12-19-nuestra-musica",
+      "bar_id": "biblioteca-el-tintal",
+      "fecha": "2026-12-19",
+      "hora": "16:00",
+      "titulo": "«Nuestra música»: concierto navideño de músicas andinas colombianas",
+      "artista": "Filarmónica de Música Colombiana (dir. Jorge Andrés Arbeláez)",
+      "genero": "andina",
+      "precio": "Entrada libre",
+      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/conciertos-navidad-filarmonica-de-bogota-16-al-19-de-diciembre-2026"
     },
     {
       "id": "bogota-dance-club-2026-12-19-tardeo-solos-y-solas",
