@@ -1,116 +1,6 @@
 {
-  "actualizado": "2026-12-19T10:09:48-05:00",
+  "actualizado": "2026-12-20T10:12:45-05:00",
   "eventos": [
-    {
-      "id": "bulevar-rooftop-2026-12-19-tardeo",
-      "bar_id": "bulevar-rooftop",
-      "fecha": "2026-12-19",
-      "hora": "13:00",
-      "titulo": "Tardeo de salsa en la terraza",
-      "artista": null,
-      "genero": "salsa",
-      "precio": "$32.500",
-      "fuente": "https://www.salsavida.com/event/colombia/bogota/el-tardeo-de-bulevar/"
-    },
-    {
-      "id": "parque-alcala-2026-12-19-tarima-navidena",
-      "bar_id": "parque-alcala",
-      "fecha": "2026-12-19",
-      "hora": "14:00",
-      "titulo": "Tarima navideña bailable de Navidad es Cultura",
-      "artista": "Los Rolling Ruanas, Ácido Pantera, Afrosound, La-33, Adriana Lucía y otros",
-      "genero": "salsa",
-      "precio": "Entrada libre",
-      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/navidad-es-cultura-actividades-gratis-en-bogota-el-18-de-diciembre"
-    },
-    {
-      "id": "biblioteca-el-tintal-2026-12-19-nuestra-musica",
-      "bar_id": "biblioteca-el-tintal",
-      "fecha": "2026-12-19",
-      "hora": "16:00",
-      "titulo": "«Nuestra música»: concierto navideño de músicas andinas colombianas",
-      "artista": "Filarmónica de Música Colombiana (dir. Jorge Andrés Arbeláez)",
-      "genero": "andina",
-      "precio": "Entrada libre",
-      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/conciertos-navidad-filarmonica-de-bogota-16-al-19-de-diciembre-2026"
-    },
-    {
-      "id": "bogota-dance-club-2026-12-19-tardeo-solos-y-solas",
-      "bar_id": "bogota-dance-club",
-      "fecha": "2026-12-19",
-      "hora": "16:00",
-      "titulo": "Tardeo Latino Solos y Solas",
-      "artista": null,
-      "genero": "salsa",
-      "precio": "$20.000",
-      "fuente": "https://www.salsavida.com/event/colombia/bogota/tardeo-latino-solos-y-solas-at-bogota-dance-club/"
-    },
-    {
-      "id": "teatro-cafam-2026-12-19-los-melodicos",
-      "bar_id": "teatro-cafam",
-      "fecha": "2026-12-19",
-      "hora": "17:00",
-      "titulo": "Los Melódicos: concierto navideño (funciones 5 y 8 p. m.)",
-      "artista": "Los Melódicos",
-      "genero": "salsa",
-      "precio": "$228.600 a $297.200",
-      "fuente": "https://cafam.checkout.tuboleta.com/selection/event/date?productId=10230581839583"
-    },
-    {
-      "id": "titan-plaza-2026-12-19-los-50-de-joselito",
-      "bar_id": "titan-plaza",
-      "fecha": "2026-12-19",
-      "hora": "19:00",
-      "titulo": "Los 50 de Joselito en las novenas de Titán Plaza",
-      "artista": "Los 50 de Joselito",
-      "genero": "cumbia",
-      "precio": null,
-      "fuente": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/llegaron-las-novenas-consulta-la-programacion-en-centros-comerciales"
-    },
-    {
-      "id": "la-terraza-salsera-2026-12-19-tornamesa-abierta",
-      "bar_id": "la-terraza-salsera",
-      "fecha": "2026-12-19",
-      "hora": "20:00",
-      "titulo": "Tornamesa abierta pa'l bailador",
-      "artista": "Orquesta invitada y DJ",
-      "genero": "salsa",
-      "precio": null,
-      "fuente": "https://www.salsavida.com/event/colombia/bogota/tornamesa-abierta-pal-bailador-at-la-terraza-salsera/"
-    },
-    {
-      "id": "latino-power-2026-12-19-cumbia-y-salsa",
-      "bar_id": "latino-power",
-      "fecha": "2026-12-19",
-      "hora": "21:00",
-      "titulo": "Cumbia y salsa vol. 1: fiesta prenavideña con DJ",
-      "artista": "Pandemic, Sonico Fatal, Barba Roja, Toro Moratto (DJ sets)",
-      "genero": "cumbia",
-      "precio": "$22.600",
-      "fuente": "https://tickets.latinopower.com.co/evento/cumbia-y-salsa-vol-1/"
-    },
-    {
-      "id": "galeria-cafe-libro-parque-93-2026-12-19-los-melodicos",
-      "bar_id": "galeria-cafe-libro-parque-93",
-      "fecha": "2026-12-19",
-      "hora": "23:30",
-      "titulo": "Los Melódicos en concierto",
-      "artista": "Los Melódicos",
-      "genero": "salsa",
-      "precio": "$150.000 + $9.000 de servicio (consumo mínimo $70.000)",
-      "fuente": "https://www.salsavida.com/event/colombia/bogota/los-melodicos-at-galeria-cafe-libro-parque-93/"
-    },
-    {
-      "id": "mulenze-2026-12-19-golazo-salsero",
-      "bar_id": "mulenze",
-      "fecha": "2026-12-19",
-      "hora": null,
-      "titulo": "Golazo Salsero",
-      "artista": null,
-      "genero": "salsa",
-      "precio": "$40.000 (preventa hasta el 18 dic)",
-      "fuente": "https://dancetomic.com/eventos/bogota/golazo-salsero-mulenze-18504"
-    },
     {
       "id": "parque-alcala-2026-12-20-tarima-navidena",
       "bar_id": "parque-alcala",
@@ -143,6 +33,28 @@
       "genero": "salsa",
       "precio": "$20.000 (incluye una bebida)",
       "fuente": "https://www.salsavida.com/event/colombia/bogota/domingo-superbailable-at-bogota-dance-club/"
+    },
+    {
+      "id": "la-pilona-10-2026-12-20-novenas-aires-del-caribe",
+      "bar_id": "la-pilona-10",
+      "fecha": "2026-12-20",
+      "hora": "16:00",
+      "titulo": "Novenas con música del Caribe colombiano",
+      "artista": "Mokaná, Aires del Caribe",
+      "genero": "caribe",
+      "precio": "Entrada libre",
+      "fuente": "https://oidoenvivo.com/eventos/novenas-aires-del-caribe/2026-12-20-bogota"
+    },
+    {
+      "id": "la-pilona-10-2026-12-22-novenas-raices-tumaquenas",
+      "bar_id": "la-pilona-10",
+      "fecha": "2026-12-22",
+      "hora": "16:00",
+      "titulo": "Novenas con música del Pacífico",
+      "artista": "Raíces Tumaqueñas",
+      "genero": "currulao",
+      "precio": null,
+      "fuente": "https://oidoenvivo.com/ciudad/bogota"
     },
     {
       "id": "cumbia-house-2026-12-23-ultima-fiesta-del-ano",

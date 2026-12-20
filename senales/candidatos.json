@@ -439,8 +439,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-19",
-    "motivo": "Hard Salsa (reciente) + Pulzo (2024, >12 meses). Muy probable; falta una segunda fuente de 2026. 2026-12-09: búsqueda sin fuente nueva de 2026 (solo blog de 2007, Waze y directorios sin fecha). 2026-12-10: búsqueda sin fuente nueva de 2026. 2026-12-11: vota.org (leída) dice que es un local de salsa con ambiente old-school y noches de vinilo, pero sin fecha y con otra dirección (Calle 2 / Cra. 78Q, Fontibón). Sigue sin fuente de 2026 distinta de Hard Salsa. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-13: búsqueda sin fuentes nuevas. 2026-12-15: búsqueda sin fuente nueva de 2026. 2026-12-19: búsqueda sin fuente nueva de 2026."
+    "revisado": "2026-12-20",
+    "motivo": "Hard Salsa (reciente) + Pulzo (2024, >12 meses). Muy probable; falta una segunda fuente de 2026. 2026-12-09: búsqueda sin fuente nueva de 2026 (solo blog de 2007, Waze y directorios sin fecha). 2026-12-10: búsqueda sin fuente nueva de 2026. 2026-12-11: vota.org (leída) dice que es un local de salsa con ambiente old-school y noches de vinilo, pero sin fecha y con otra dirección (Calle 2 / Cra. 78Q, Fontibón). Sigue sin fuente de 2026 distinta de Hard Salsa. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-13: búsqueda sin fuentes nuevas. 2026-12-15: búsqueda sin fuente nueva de 2026. 2026-12-19: búsqueda sin fuente nueva de 2026. 2026-12-20: búsqueda sin fuentes nuevas."
   },
   {
     "id": "habana-93",
@@ -643,8 +643,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-12",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-12: se releyó Visit Bogotá (ya registrada, sin fecha) y no hay fuente nueva. Sigue pendiente."
+    "revisado": "2026-12-20",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-12: se releyó Visit Bogotá (ya registrada, sin fecha) y no hay fuente nueva. Sigue pendiente. 2026-12-20: búsqueda sin fuentes nuevas."
   },
   {
     "id": "siguelo",
@@ -666,8 +666,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-12",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-12: búsqueda sin fuentes nuevas."
+    "revisado": "2026-12-20",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-20: búsqueda sin fuentes nuevas."
   },
   {
     "id": "bulevar-salsa-bar-chapinero",
@@ -824,8 +824,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-19",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-12: La ficha de Eventario (Cra. 72 #64C-97, El Encanto; salsa, jazz y ritmos caribeños) no tiene eventos futuros y su único evento es de abril. Sin segunda fuente. 2026-12-19: búsqueda sin fuentes nuevas."
+    "revisado": "2026-12-20",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-12: La ficha de Eventario (Cra. 72 #64C-97, El Encanto; salsa, jazz y ritmos caribeños) no tiene eventos futuros y su único evento es de abril. Sin segunda fuente. 2026-12-19: búsqueda sin fuentes nuevas. 2026-12-20: búsqueda sin fuentes nuevas."
   },
   {
     "id": "pedro-mandinga-rum-bar",
@@ -876,8 +876,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-19",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-19: búsqueda sin fuentes nuevas."
+    "revisado": "2026-12-20",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-19: búsqueda sin fuentes nuevas. 2026-12-20: búsqueda sin fuentes nuevas."
   },
   {
     "id": "alpamanda",
@@ -1016,8 +1016,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-14",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-14: Oazis muestra que el lugar sigue activo en dic 2026 (Cl. 74 #20-22), pero la fiesta es crossover con DJ: la salsa no es el eje. Se baja el interés y se mantiene pendiente."
+    "revisado": "2026-12-20",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-14: Oazis muestra que el lugar sigue activo en dic 2026 (Cl. 74 #20-22), pero la fiesta es crossover con DJ: la salsa no es el eje. Se baja el interés y se mantiene pendiente. 2026-12-20: búsqueda sin fuentes nuevas."
   },
   {
     "id": "la-piel-roja",
@@ -1543,8 +1543,8 @@
     "confianza": "baja",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-12",
-    "motivo": "Falta el nombre. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-12: El Tiempo (6 abr 2026) da el nombre del cofundador (Cristian Quevedo), pero no el del bar; la búsqueda por su nombre no dio resultado."
+    "revisado": "2026-12-20",
+    "motivo": "Falta el nombre. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-12: El Tiempo (6 abr 2026) da el nombre del cofundador (Cristian Quevedo), pero no el del bar; la búsqueda por su nombre no dio resultado. 2026-12-20: El Tiempo (6 abr 2026) se releyó: sigue sin el nombre del bar. Búsqueda sin fuentes nuevas."
   },
   {
     "id": "evento-champetiza-fest-2026",
@@ -2173,6 +2173,12 @@
         "plataforma": "otro",
         "fecha": "2026-12-08",
         "nota": "Boletería oficial del teatro: LUIS ENRIQUE, viernes 29 ene 2027, 19:30, agotado, edad mínima 3 años; sin precios visibles"
+      },
+      {
+        "url": "https://teatrocolsubsidio.checkout.tuboleta.com/list/events",
+        "plataforma": "otro",
+        "fecha": "2026-12-20",
+        "nota": "Boletería oficial, leída hoy: LUIS ENRIQUE, vie 29 ene 2027, 19:30, agotado."
       }
     ],
     "evidencia": [
@@ -2182,8 +2188,8 @@
     "confianza": "alta",
     "estado": "confirmado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-19",
-    "motivo": "Pendiente de entrar en la ventana de 30 días (entra el 2026-12-30). 2026-12-13: el calendario de Hard Salsa (leído hoy) sigue listando el 29 ene 2027, 7:30–10:30 p. m., en el Teatro Colsubsidio. 2026-12-14: el 29 ene 2027 queda fuera de la ventana de hoy (14 dic 2026 a 13 ene 2027). Entra el 2026-12-30. Sigue confirmado y a la espera; no se integra todavía. No se pudo releer el calendario de Hard Salsa porque el permiso de la URL no se respondió. 2026-12-15: quehacer.enbogota.app lo pone el 27 ene a las 7:00 a. m., pero sus fechas y horas de Tuboleta salen mal en otros eventos; se mantiene el 29 ene. Reconfirmar al entrar en ventana. 2026-12-16: el calendario de Hard Salsa (copia del 15 dic) mantiene el 29 ene 2027, 7:30 p. m. Sigue fuera de la ventana hasta el 2026-12-30. 2026-12-17: Hard Salsa, leído hoy, mantiene el 29 ene 2027, 7:30 p. m. No se integra porque faltan 43 días y la guía solo publica a 30: entra el 2026-12-30. 2026-12-19: la boletería oficial del Teatro Colsubsidio (leída hoy) mantiene a Luis Enrique el viernes 29 ene 2027 a las 19:30, agotado, y Hard Salsa (leído hoy) da 7:30–10:30 p. m. en Av. El Dorado #25-40. Sigue fuera de la ventana hasta el 2026-12-30."
+    "revisado": "2026-12-20",
+    "motivo": "Pendiente de entrar en la ventana de 30 días (entra el 2026-12-30). 2026-12-13: el calendario de Hard Salsa (leído hoy) sigue listando el 29 ene 2027, 7:30–10:30 p. m., en el Teatro Colsubsidio. 2026-12-14: el 29 ene 2027 queda fuera de la ventana de hoy (14 dic 2026 a 13 ene 2027). Entra el 2026-12-30. Sigue confirmado y a la espera; no se integra todavía. No se pudo releer el calendario de Hard Salsa porque el permiso de la URL no se respondió. 2026-12-15: quehacer.enbogota.app lo pone el 27 ene a las 7:00 a. m., pero sus fechas y horas de Tuboleta salen mal en otros eventos; se mantiene el 29 ene. Reconfirmar al entrar en ventana. 2026-12-16: el calendario de Hard Salsa (copia del 15 dic) mantiene el 29 ene 2027, 7:30 p. m. Sigue fuera de la ventana hasta el 2026-12-30. 2026-12-17: Hard Salsa, leído hoy, mantiene el 29 ene 2027, 7:30 p. m. No se integra porque faltan 43 días y la guía solo publica a 30: entra el 2026-12-30. 2026-12-19: la boletería oficial del Teatro Colsubsidio (leída hoy) mantiene a Luis Enrique el viernes 29 ene 2027 a las 19:30, agotado, y Hard Salsa (leído hoy) da 7:30–10:30 p. m. en Av. El Dorado #25-40. Sigue fuera de la ventana hasta el 2026-12-30. 2026-12-20: la boletería oficial del Teatro Colsubsidio (leída hoy) mantiene a Luis Enrique el viernes 29 ene 2027 a las 19:30, agotado; Hard Salsa (copia del 19 dic) igual, 7:30–10:30 p. m., Av. El Dorado #25-40. Sigue confirmado; entra en la ventana el 2026-12-30."
   },
   {
     "id": "surco",
@@ -3469,8 +3475,8 @@
     "confianza": "alta",
     "estado": "pendiente",
     "detectado": "2026-12-16",
-    "revisado": "2026-12-19",
-    "motivo": "Una sola fuente y sin año explícito. Queda un día fuera de la ventana de hoy (hasta el 2027-01-15). Falta la boletería (Fever o Royal Center) y saber si es son cubano o jazz. 2026-12-17: Fever (boletería) lo lista en Royal Center del 16 ene al 4 abr, desde COP 70.000, sin horas ni año visible. El 16 de enero ya entra en la ventana. Solo falta saber si la música es son cubano o jazz: Fever no lo dice. No se confirma por género. 2026-12-19: no se revisó hoy; la agenda de Songkick para Bogotá no lo lista. Sigue sin saberse si es son cubano o jazz."
+    "revisado": "2026-12-20",
+    "motivo": "Una sola fuente y sin año explícito. Queda un día fuera de la ventana de hoy (hasta el 2027-01-15). Falta la boletería (Fever o Royal Center) y saber si es son cubano o jazz. 2026-12-17: Fever (boletería) lo lista en Royal Center del 16 ene al 4 abr, desde COP 70.000, sin horas ni año visible. El 16 de enero ya entra en la ventana. Solo falta saber si la música es son cubano o jazz: Fever no lo dice. No se confirma por género. 2026-12-19: no se revisó hoy; la agenda de Songkick para Bogotá no lo lista. Sigue sin saberse si es son cubano o jazz. 2026-12-20: la página de Fever no se pudo leer (permiso no respondido). Sigue sin saberse si es son cubano o jazz."
   },
   {
     "id": "evento-son-cubano-brewpub-2026-12-17",
@@ -3776,14 +3782,20 @@
         "plataforma": "otro",
         "fecha": "2026-12-18",
         "nota": "Programa oficial: «Mokumba Violines Caucanos» en la sección de entrada libre, sin fecha ni hora visibles."
+      },
+      {
+        "url": "https://oazis.app/en/event/diciembre-2026-en-el-centro-nacional-de-las-artes",
+        "plataforma": "otro",
+        "fecha": "2026-12-19",
+        "nota": "Oazis (copia del 19 dic): «Diciembre CNA – Mokumba», «mañana» a las 5 p. m., Teatro Colón; sin fecha de calendario."
       }
     ],
     "evidencia": [],
     "confianza": "media",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-18",
-    "revisado": "2026-12-19",
-    "motivo": "El CNA lo anuncia oficialmente como gratuito, pero su página no da fecha ni hora, y las dos fuentes no oficiales no coinciden (20 dic 5 p. m. contra 18 dic 6 p. m.). La agenda oficial del Teatro Colón del 16 al 19 dic no lo incluye, lo que favorece el 20 dic. Revisar mañana la agenda oficial (eneldelia.gov.co/local/teatro-colon/) para el 20 dic. 2026-12-19: la página oficial del CNA (eneldelia.gov.co) no se pudo leer porque el permiso de la URL no se respondió; Oazis tampoco. La copia de Oazis del programa general dice «5 p. m.» sin fecha, y la agenda de la Alcaldía del 18 al 31 dic no lo menciona. La búsqueda no dio otra fuente. Sigue en media. Si mañana (20 dic) no hay fuente oficial con fecha, se descarta."
+    "revisado": "2026-12-20",
+    "motivo": "El CNA lo anuncia oficialmente como gratuito, pero su página no da fecha ni hora, y las dos fuentes no oficiales no coinciden (20 dic 5 p. m. contra 18 dic 6 p. m.). La agenda oficial del Teatro Colón del 16 al 19 dic no lo incluye, lo que favorece el 20 dic. Revisar mañana la agenda oficial (eneldelia.gov.co/local/teatro-colon/) para el 20 dic. 2026-12-19: la página oficial del CNA (eneldelia.gov.co) no se pudo leer porque el permiso de la URL no se respondió; Oazis tampoco. La copia de Oazis del programa general dice «5 p. m.» sin fecha, y la agenda de la Alcaldía del 18 al 31 dic no lo menciona. La búsqueda no dio otra fuente. Sigue en media. Si mañana (20 dic) no hay fuente oficial con fecha, se descarta. 2026-12-20: la página oficial del CNA (eneldelia.gov.co) sigue sin poder leerse (permiso no respondido y host bloqueado por la red). Solo Oazis da el 20 dic a las 5 p. m.; Oído en Vivo ya no lo lista y antes daba el 18 dic. Canal Trece (18 dic) y la agenda de la Alcaldía del 18 al 31 dic no lo mencionan. El evento es hoy y no hay fuente oficial con fecha: descartado, como se había previsto."
   },
   {
     "id": "evento-radio-uno-fin-de-ano-royal-center-2026-12-18",
@@ -3874,10 +3886,10 @@
       "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-navidad-gratis-bogota-con-los-escenarios-moviles-diciembre-2026"
     ],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-18",
-    "revisado": "2026-12-19",
-    "motivo": "El evento es oficial, pero no tiene hora y es un show familiar con coro; que Conuno/Cununo Sound toque música del Pacífico es solo inferencia por el nombre. Buscar la hora y el perfil del grupo; descartar el 21 dic si no mejora. 2026-12-19: la búsqueda de «Conuno Sound»/«Cununo Sound» no da ningún perfil del grupo. Sigue la inferencia por el nombre sin respaldo. Se descarta el 21 dic si no mejora."
+    "revisado": "2026-12-20",
+    "motivo": "El evento es oficial, pero no tiene hora y es un show familiar con coro; que Conuno/Cununo Sound toque música del Pacífico es solo inferencia por el nombre. Buscar la hora y el perfil del grupo; descartar el 21 dic si no mejora. 2026-12-19: la búsqueda de «Conuno Sound»/«Cununo Sound» no da ningún perfil del grupo. Sigue la inferencia por el nombre sin respaldo. Se descarta el 21 dic si no mejora. 2026-12-20: el evento es hoy y sigue sin hora. Integración Social nombra a «Conuno Sound» entre los grupos de las novenas de La Pilona 10, pero sin decir su género. No hay perfil del grupo. Descartado: el show es familiar y la música del Pacífico solo se infiere del nombre."
   },
   {
     "id": "evento-gilberto-santa-rosa-2027-09-10",
@@ -3981,14 +3993,14 @@
     "confianza": "alta",
     "estado": "confirmado",
     "detectado": "2026-12-19",
-    "revisado": "2026-12-19",
-    "motivo": "Boletería oficial. Fuera de la ventana de 30 días: entra el 2027-01-20. No integrar antes. Falta el precio."
+    "revisado": "2026-12-20",
+    "motivo": "Boletería oficial. Fuera de la ventana de 30 días: entra el 2027-01-20. No integrar antes. Falta el precio. 2026-12-20: la boletería oficial (leída hoy) mantiene GRUPO GALÉ - 35 AÑOS el vie 19 feb 2027 a las 19:30, a la venta. Sin precio visible. Entra en la ventana el 2027-01-20."
   },
   {
     "id": "evento-guaguanco-sessions-13-colsubsidio-2027-02-02",
     "clase": "evento",
     "nombre": "Guaguancó Sessions #13 (Teatro Colsubsidio)",
-    "hipotesis": "Por el nombre, una serie de conciertos de salsa o rumba cubana. La n.º 13 es el martes 2 feb 2027 a las 7:00 p. m. en el Teatro Colsubsidio.",
+    "hipotesis": "Serie de conciertos de salsa y nueva música latina, con bandas de material propio, set de vinilos y clase de baile. La n.º 13 es el martes 2 feb 2027 a las 7:00 p. m. en el Teatro Colsubsidio (Calle 26 #25-40).",
     "generos_probables": [
       "salsa"
     ],
@@ -3998,16 +4010,22 @@
         "plataforma": "otro",
         "fecha": "2026-12-19",
         "nota": "Boletería oficial: GUAGUANCÓ SESSIONS #13, mar 2 feb 2027, 19:00; sin descripción ni precio."
+      },
+      {
+        "url": "https://teatrocolsubsidio.checkout.tuboleta.com/list/events",
+        "plataforma": "otro",
+        "fecha": "2026-12-20",
+        "nota": "Boletería oficial, leída hoy: GUAGUANCÓ SESSIONS #13, mar 2 feb 2027, 19:00, a la venta. La ficha lo describe como salsa y nueva música latina, con bandas de material propio, set de vinilos y clases de baile."
       }
     ],
     "evidencia": [
       "https://teatrocolsubsidio.checkout.tuboleta.com/list/events"
     ],
-    "confianza": "media",
-    "estado": "pendiente",
+    "confianza": "alta",
+    "estado": "confirmado",
     "detectado": "2026-12-19",
-    "revisado": "2026-12-19",
-    "motivo": "El evento existe (boletería oficial), pero el género se infiere solo del nombre. Falta ver quién toca. Fuera de la ventana: entra el 2027-01-03."
+    "revisado": "2026-12-20",
+    "motivo": "El evento existe (boletería oficial), pero el género se infiere solo del nombre. Falta ver quién toca. Fuera de la ventana: entra el 2027-01-03. 2026-12-20: la boletería oficial del teatro (leída hoy) describe el evento como salsa y nueva música latina, con bandas propias, set de vinilos y clases de baile. El género ya consta en fuente oficial: pasa a confirmado. No integrar antes del 2027-01-03 (ventana de 30 días). Faltan el precio y los nombres de las bandas."
   },
   {
     "id": "evento-beto-villa-carnaval-colsubsidio-2027-01-30",
@@ -4032,7 +4050,163 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-19",
-    "revisado": "2026-12-19",
-    "motivo": "El evento existe (boletería oficial), pero no se sabe si es concierto bailable o un show escénico o de humor; la búsqueda no dio descripción. Fuera de la ventana: entra el 2026-12-31."
+    "revisado": "2026-12-20",
+    "motivo": "El evento existe (boletería oficial), pero no se sabe si es concierto bailable o un show escénico o de humor; la búsqueda no dio descripción. Fuera de la ventana: entra el 2026-12-31. 2026-12-20: la boletería oficial (leída hoy) mantiene «Beto Villa Carnaval de Barranquilla» el sáb 30 ene 2027 a las 19:30, a la venta. El resumen de la página lo asocia con música de carnaval del Caribe, pero no queda claro si es concierto bailable o show escénico; la búsqueda no dio descripción de prensa. Sigue en media. Entra en la ventana el 2026-12-31."
+  },
+  {
+    "id": "evento-novenas-pilona-mokana-2026-12-20",
+    "clase": "evento",
+    "nombre": "Novenas en La Pilona 10: Mokaná, Aires del Caribe",
+    "hipotesis": "Novena navideña gratuita en el Centro Cultural Compartir La Pilona 10 (Ciudad Bolívar, ya en el catálogo como la-pilona-10) con Mokaná, Aires del Caribe, grupo de folclor de la costa Caribe y del Magdalena Medio (cumbia, bullerengue, tambora, puya, fandango, mapalé), el domingo 20 dic 2026 a las 4:00 p. m.",
+    "generos_probables": [
+      "cumbia",
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://bogota.gov.co/mi-ciudad/integracion-social/2026-12/agenda-cultural-de-de-integracion-social-en-diciembre-de-2026",
+        "plataforma": "otro",
+        "fecha": "2026-12-20",
+        "nota": "Secretaría de Integración Social (agenda de diciembre de 2026): en el Centro Cultural Pilona 10, novenas y presentaciones de Conuno Sound, Fiestera K-RIBE, Mokaná Aires del Caribe y Raíces Tumaqueñas. Sin fechas por grupo."
+      },
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-20",
+        "nota": "Oído en Vivo: «Novenas - Aires del Caribe», dom 20 dic, 4:00 p. m., Centro Cultural Compartir en Sumapaz La Pilona 10; Tradicionales/Folclor."
+      },
+      {
+        "url": "https://www.idartes.gov.co/es/agenda/concierto/mokana-aires-del-caribe",
+        "plataforma": "otro",
+        "fecha": "2026-12-20",
+        "nota": "Idartes (ficha de nov. 2025 en La Pilona 10): Mokaná es un grupo de folclor del Caribe y el Magdalena Medio: cumbia, bullerengue, tambora, puya, fandango y mapalé. Entrada libre."
+      }
+    ],
+    "evidencia": [
+      "https://bogota.gov.co/mi-ciudad/integracion-social/2026-12/agenda-cultural-de-de-integracion-social-en-diciembre-de-2026",
+      "https://oidoenvivo.com/ciudad/bogota",
+      "https://www.idartes.gov.co/es/agenda/concierto/mokana-aires-del-caribe"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
+    "detectado": "2026-12-20",
+    "revisado": "2026-12-20",
+    "motivo": "Una fuente oficial (Integración Social) pone a Mokaná en las novenas de La Pilona 10 en diciembre de 2026, e Idartes documenta su género. El día y la hora (20 dic, 4 p. m.) vienen solo de Oído en Vivo, que coincide en lugar y grupo. Es hoy: integrar solo si da tiempo. Integrado el 2026-12-20 en data/eventos.json."
+  },
+  {
+    "id": "evento-novenas-pilona-raices-tumaquenas-2026-12-22",
+    "clase": "evento",
+    "nombre": "Novenas en La Pilona 10: Raíces Tumaqueñas",
+    "hipotesis": "Novena navideña gratuita en el Centro Cultural Compartir La Pilona 10 (Ciudad Bolívar, ya en el catálogo como la-pilona-10) con Raíces Tumaqueñas, grupo afrocolombiano de Ciudad Bolívar con marimba de chonta y músicas del Pacífico sur, el martes 22 dic 2026 a las 4:00 p. m.",
+    "generos_probables": [
+      "currulao"
+    ],
+    "senales": [
+      {
+        "url": "https://bogota.gov.co/mi-ciudad/integracion-social/2026-12/agenda-cultural-de-de-integracion-social-en-diciembre-de-2026",
+        "plataforma": "otro",
+        "fecha": "2026-12-20",
+        "nota": "Integración Social: Raíces Tumaqueñas entre los grupos de las novenas del Centro Cultural Pilona 10 en diciembre de 2026. Sin fecha por grupo."
+      },
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-20",
+        "nota": "Oído en Vivo: «Novenas - Raíces Tumaqueñas», mar 22 dic, 4:00 p. m., La Pilona 10; Tradicionales/Folclor."
+      },
+      {
+        "url": "https://www.idartes.gov.co/es/agenda/concierto/noches-pilona-presenta-raices-tumaquenas",
+        "plataforma": "otro",
+        "fecha": "2026-12-20",
+        "nota": "Idartes (5 sep 2026, Noches Pilona): grupo afrocolombiano formado en 2012 en Ciudad Bolívar; marimba de chonta y memoria del Pacífico sur. Entrada libre."
+      }
+    ],
+    "evidencia": [
+      "https://bogota.gov.co/mi-ciudad/integracion-social/2026-12/agenda-cultural-de-de-integracion-social-en-diciembre-de-2026",
+      "https://oidoenvivo.com/ciudad/bogota",
+      "https://www.idartes.gov.co/es/agenda/concierto/noches-pilona-presenta-raices-tumaquenas"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
+    "detectado": "2026-12-20",
+    "revisado": "2026-12-20",
+    "motivo": "Una fuente oficial (Integración Social) pone al grupo en las novenas de La Pilona 10 en diciembre de 2026, e Idartes documenta su género (marimba del Pacífico). El día y la hora (22 dic, 4 p. m.) vienen solo de Oído en Vivo, que coincide en lugar y grupo. Entrada libre (según la ficha de Idartes del grupo en el mismo lugar). Integrado el 2026-12-20 en data/eventos.json."
+  },
+  {
+    "id": "evento-novenas-pilona-cereza-sound-2026-12-21",
+    "clase": "evento",
+    "nombre": "Novenas en La Pilona 10: Cereza Sound",
+    "hipotesis": "Novena navideña gratuita en La Pilona 10 con Cereza Sound (ritmos tropicales), el lunes 21 dic 2026 a las 4:00 p. m.",
+    "generos_probables": [
+      "cumbia",
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-20",
+        "nota": "Oído en Vivo: «Novenas - Cereza Sound», lun 21 dic, 4:00 p. m., La Pilona 10; Tropical."
+      },
+      {
+        "url": "https://bogota.gov.co/que-hacer/cultura/2026-11/planes-gratis-ciudad-bolivar-bogota-concierto-tropical-diciembre-5",
+        "plataforma": "otro",
+        "fecha": "2026-11",
+        "nota": "Alcaldía: Cereza Sound dio un concierto gratuito de ritmos tropicales en La Pilona 10 el 5 dic 2026 (otra fecha)."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-20",
+    "revisado": "2026-12-20",
+    "motivo": "La agenda oficial de Integración Social no nombra a Cereza Sound entre los grupos de las novenas; la fecha del 21 dic solo está en Oído en Vivo. Falta una segunda fuente; descartar el 22 dic si no aparece."
+  },
+  {
+    "id": "evento-feria-de-cali-teatro-colon-2026-12-20",
+    "clase": "evento",
+    "nombre": "«Feria de Cali» (Teatro Colón)",
+    "hipotesis": "Evento de salsa con el nombre «Feria de Cali» el dom 20 dic 2026 a las 5:00 p. m. en el Teatro Colón; podría ser un lanzamiento de la Feria de Cali en Bogotá o un error de la agenda (Oazis pone a esa misma hora y lugar a Mokumba).",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-20",
+        "nota": "Oído en Vivo: «Feria de Cali», dom 20 dic, 5:00 p. m., Teatro Cristóbal Colón; Salsa."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-20",
+    "revisado": "2026-12-20",
+    "motivo": "Una sola fuente no oficial. La búsqueda no encontró ningún lanzamiento de la Feria de Cali 69 en Bogotá en 2026 (solo los de 2024 y 2025 en cali.gov.co). Es hoy: se descarta mañana si no aparece otra fuente."
+  },
+  {
+    "id": "evento-noches-magicas-candelaria-2026-12-22",
+    "clase": "evento",
+    "nombre": "Noches Mágicas Candelaria 2026 (Parque La Concordia)",
+    "hipotesis": "Tarde navideña gratuita de la localidad de La Candelaria el mar 22 dic 2026 a las 4:00 p. m. en el Parque La Concordia, con folclor y champeta.",
+    "generos_probables": [
+      "champeta",
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-20",
+        "nota": "Oído en Vivo: «Noches Mágicas Candelaria 2026», mar 22 dic, 4:00 p. m., Parque La Concordia; Tradicionales/Folclor, Champeta. Sin artistas visibles."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-20",
+    "revisado": "2026-12-20",
+    "motivo": "Una sola fuente no oficial y sin cartel. Las páginas de la Alcaldía y de Parche x Bogotá solo dicen que Noches Mágicas va del 16 al 22 dic en varias localidades, sin detalle por parada. Falta el cartel; descartar el 23 dic si no mejora."
   }
 ]
