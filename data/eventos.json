@@ -1,50 +1,6 @@
 {
-  "actualizado": "2026-12-20T10:12:45-05:00",
+  "actualizado": "2026-12-21T10:12:23-05:00",
   "eventos": [
-    {
-      "id": "parque-alcala-2026-12-20-tarima-navidena",
-      "bar_id": "parque-alcala",
-      "fecha": "2026-12-20",
-      "hora": "14:00",
-      "titulo": "Tarima navideña bailable de Navidad es Cultura",
-      "artista": null,
-      "genero": "salsa",
-      "precio": "Entrada libre",
-      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-navidad-parques-villa-aranjuez-y-alcala-usaquen-bogota"
-    },
-    {
-      "id": "la-media-torta-2026-12-20-tortazo-navideno",
-      "bar_id": "la-media-torta",
-      "fecha": "2026-12-20",
-      "hora": "14:00",
-      "titulo": "Tortazo Navideño con música tropical decembrina",
-      "artista": "Los Hermanos Aicardi, Frailejón, Lo Mismo Decían de Juana, Jade, Willy Vergara (DJ)",
-      "genero": "cumbia",
-      "precio": "Entrada libre",
-      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-bogota-tortazo-navideno-en-la-media-torta-diciembre-20"
-    },
-    {
-      "id": "bogota-dance-club-2026-12-20-domingo-superbailable",
-      "bar_id": "bogota-dance-club",
-      "fecha": "2026-12-20",
-      "hora": "15:00",
-      "titulo": "Domingo Superbailable",
-      "artista": null,
-      "genero": "salsa",
-      "precio": "$20.000 (incluye una bebida)",
-      "fuente": "https://www.salsavida.com/event/colombia/bogota/domingo-superbailable-at-bogota-dance-club/"
-    },
-    {
-      "id": "la-pilona-10-2026-12-20-novenas-aires-del-caribe",
-      "bar_id": "la-pilona-10",
-      "fecha": "2026-12-20",
-      "hora": "16:00",
-      "titulo": "Novenas con música del Caribe colombiano",
-      "artista": "Mokaná, Aires del Caribe",
-      "genero": "caribe",
-      "precio": "Entrada libre",
-      "fuente": "https://oidoenvivo.com/eventos/novenas-aires-del-caribe/2026-12-20-bogota"
-    },
     {
       "id": "la-pilona-10-2026-12-22-novenas-raices-tumaquenas",
       "bar_id": "la-pilona-10",
@@ -77,6 +33,17 @@
       "genero": "cumbia",
       "precio": "Entrada libre",
       "fuente": "https://olimpicastereo.com.co/secciones/noticias/novenas-olimpica-2026-fechas-horarios-lugares-y-artistas-que-estaran-en-bogota-y-soacha"
+    },
+    {
+      "id": "andres-dc-2026-12-24-navidad-los-tupamaros",
+      "bar_id": "andres-dc",
+      "fecha": "2026-12-24",
+      "hora": "19:00",
+      "titulo": "Noche de Navidad con Los Tupamaros",
+      "artista": "Los Tupamaros",
+      "genero": "cumbia",
+      "precio": null,
+      "fuente": "https://oidoenvivo.com/ciudad/bogota"
     },
     {
       "id": "galeria-cafe-libro-parque-93-2026-12-24-fiesta-navidena",

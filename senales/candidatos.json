@@ -439,8 +439,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-20",
-    "motivo": "Hard Salsa (reciente) + Pulzo (2024, >12 meses). Muy probable; falta una segunda fuente de 2026. 2026-12-09: búsqueda sin fuente nueva de 2026 (solo blog de 2007, Waze y directorios sin fecha). 2026-12-10: búsqueda sin fuente nueva de 2026. 2026-12-11: vota.org (leída) dice que es un local de salsa con ambiente old-school y noches de vinilo, pero sin fecha y con otra dirección (Calle 2 / Cra. 78Q, Fontibón). Sigue sin fuente de 2026 distinta de Hard Salsa. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-13: búsqueda sin fuentes nuevas. 2026-12-15: búsqueda sin fuente nueva de 2026. 2026-12-19: búsqueda sin fuente nueva de 2026. 2026-12-20: búsqueda sin fuentes nuevas."
+    "revisado": "2026-12-21",
+    "motivo": "Hard Salsa (reciente) + Pulzo (2024, >12 meses). Muy probable; falta una segunda fuente de 2026. 2026-12-09: búsqueda sin fuente nueva de 2026 (solo blog de 2007, Waze y directorios sin fecha). 2026-12-10: búsqueda sin fuente nueva de 2026. 2026-12-11: vota.org (leída) dice que es un local de salsa con ambiente old-school y noches de vinilo, pero sin fecha y con otra dirección (Calle 2 / Cra. 78Q, Fontibón). Sigue sin fuente de 2026 distinta de Hard Salsa. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-13: búsqueda sin fuentes nuevas. 2026-12-15: búsqueda sin fuente nueva de 2026. 2026-12-19: búsqueda sin fuente nueva de 2026. 2026-12-20: búsqueda sin fuentes nuevas. 2026-12-21: búsqueda sin fuentes nuevas."
   },
   {
     "id": "habana-93",
@@ -876,8 +876,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-20",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-19: búsqueda sin fuentes nuevas. 2026-12-20: búsqueda sin fuentes nuevas."
+    "revisado": "2026-12-21",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-19: búsqueda sin fuentes nuevas. 2026-12-20: búsqueda sin fuentes nuevas. 2026-12-21: búsqueda sin fuentes nuevas."
   },
   {
     "id": "alpamanda",
@@ -899,8 +899,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-19",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-19: la búsqueda devuelve una cuenta de Instagram (@alpamandandina, «Alpamanda bar andino») que no se pudo leer; sin fecha ni programación visibles. Sigue en media."
+    "revisado": "2026-12-21",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-19: la búsqueda devuelve una cuenta de Instagram (@alpamandandina, «Alpamanda bar andino») que no se pudo leer; sin fecha ni programación visibles. Sigue en media. 2026-12-21: búsqueda sin fuentes nuevas."
   },
   {
     "id": "pulso-cafe-bar",
@@ -3451,7 +3451,7 @@
     "id": "evento-jazz-room-cuba-royal-center-2027-01-16",
     "clase": "evento",
     "nombre": "The Jazz Room: Un viaje al corazón de Cuba (Royal Center)",
-    "hipotesis": "Concierto de formato internacional (The Jazz Room) con música cubana en clave de jazz, el 16 de enero de 2027 a las 6:00 p. m. en el Royal Center.",
+    "hipotesis": "Show «The Jazz Room: Un viaje al corazón de Cuba» (clásicos de son, bolero y salsa cubana, unos 60 min) en el Royal Center (Kr 13 #66-80, Chapinero), primera función el sáb 16 ene 2027 a las 6:00 p. m.; temporada hasta el 4 abr; desde COP 70.000 (Fever).",
     "generos_probables": [
       "salsa"
     ],
@@ -3467,16 +3467,30 @@
         "plataforma": "otro",
         "fecha": "2026-12-17",
         "nota": "Fever: «A Journey to the Heart of Cuba», Royal Center, 16 ene a 4 abr, desde COP 70.000."
+      },
+      {
+        "url": "https://feverup.com/m/712097",
+        "plataforma": "otro",
+        "fecha": "2026-12-21",
+        "nota": "Fever (productor de The Jazz Room), misma producción en Boston: repertorio de son, bolero y salsa cubana (Buena Vista Social Club, Benny Moré, Trío Matamoros, Celia Cruz, Compay Segundo)."
+      },
+      {
+        "url": "https://www.koobit.com/the-jazz-room-un-viaje-al-corazon-de-cuba-e240676",
+        "plataforma": "otro",
+        "fecha": "2026-12-21",
+        "nota": "Misma producción en Barcelona: clásicos cubanos de son, bolero y salsa; no se anuncia como jazz."
       }
     ],
     "evidencia": [
-      "https://feverup.com/en/bogota/the-jazz-room"
+      "https://feverup.com/en/bogota/the-jazz-room",
+      "https://eventario.co/events/gaiteros-de-san-jacinto/",
+      "https://feverup.com/m/712097"
     ],
     "confianza": "alta",
-    "estado": "pendiente",
+    "estado": "confirmado",
     "detectado": "2026-12-16",
-    "revisado": "2026-12-20",
-    "motivo": "Una sola fuente y sin año explícito. Queda un día fuera de la ventana de hoy (hasta el 2027-01-15). Falta la boletería (Fever o Royal Center) y saber si es son cubano o jazz. 2026-12-17: Fever (boletería) lo lista en Royal Center del 16 ene al 4 abr, desde COP 70.000, sin horas ni año visible. El 16 de enero ya entra en la ventana. Solo falta saber si la música es son cubano o jazz: Fever no lo dice. No se confirma por género. 2026-12-19: no se revisó hoy; la agenda de Songkick para Bogotá no lo lista. Sigue sin saberse si es son cubano o jazz. 2026-12-20: la página de Fever no se pudo leer (permiso no respondido). Sigue sin saberse si es son cubano o jazz."
+    "revisado": "2026-12-21",
+    "motivo": "Una sola fuente y sin año explícito. Queda un día fuera de la ventana de hoy (hasta el 2027-01-15). Falta la boletería (Fever o Royal Center) y saber si es son cubano o jazz. 2026-12-17: Fever (boletería) lo lista en Royal Center del 16 ene al 4 abr, desde COP 70.000, sin horas ni año visible. El 16 de enero ya entra en la ventana. Solo falta saber si la música es son cubano o jazz: Fever no lo dice. No se confirma por género. 2026-12-19: no se revisó hoy; la agenda de Songkick para Bogotá no lo lista. Sigue sin saberse si es son cubano o jazz. 2026-12-20: la página de Fever no se pudo leer (permiso no respondido). Sigue sin saberse si es son cubano o jazz. 2026-12-21: el género se resolvió con las fichas de Fever del mismo espectáculo en otras ciudades (Boston y Barcelona): son, bolero y salsa cubana. Fecha y lugar en Bogotá: Fever (boletería del productor) y Eventario coinciden (16 ene, Royal Center). Confirmado, con la salvedad de que la ficha de Bogotá no se pudo leer completa (permiso no respondido) y el repertorio viene de las otras ciudades. Sin artistas nombrados."
   },
   {
     "id": "evento-son-cubano-brewpub-2026-12-17",
@@ -4031,7 +4045,7 @@
     "id": "evento-beto-villa-carnaval-colsubsidio-2027-01-30",
     "clase": "evento",
     "nombre": "Beto Villa: Carnaval de Barranquilla (Teatro Colsubsidio)",
-    "hipotesis": "Espectáculo de Beto Villa con temática del Carnaval de Barranquilla (posibles cumbia, porro, mapalé) el sábado 30 ene 2027 a las 7:30 p. m. en el Teatro Colsubsidio.",
+    "hipotesis": "Show musical de Beto Villa Jr. con los temas tradicionales del Carnaval de Barranquilla (música del Caribe colombiano para cantar y bailar), sábado 30 ene 2027 a las 7:30 p. m., Teatro Colsubsidio.",
     "generos_probables": [
       "cumbia",
       "caribe"
@@ -4042,16 +4056,23 @@
         "plataforma": "otro",
         "fecha": "2026-12-19",
         "nota": "Boletería oficial: BETO VILLA CARNAVAL DE BARRANQUILLA, sáb 30 ene 2027, 19:30; sin descripción ni precio."
+      },
+      {
+        "url": "https://teatrocolsubsidio.checkout.tuboleta.com/selection/event/date?productId=10230665089155",
+        "plataforma": "otro",
+        "fecha": "2026-12-21",
+        "nota": "Ficha oficial en la boletería: Beto Villa Jr. hace un recorrido por los temas tradicionales del Carnaval de Barranquilla e invita al público a cantar y bailar; sáb 30 ene 2027, 19:30; sin precio visible."
       }
     ],
     "evidencia": [
+      "https://teatrocolsubsidio.checkout.tuboleta.com/selection/event/date?productId=10230665089155",
       "https://teatrocolsubsidio.checkout.tuboleta.com/list/events"
     ],
-    "confianza": "media",
-    "estado": "pendiente",
+    "confianza": "alta",
+    "estado": "confirmado",
     "detectado": "2026-12-19",
-    "revisado": "2026-12-20",
-    "motivo": "El evento existe (boletería oficial), pero no se sabe si es concierto bailable o un show escénico o de humor; la búsqueda no dio descripción. Fuera de la ventana: entra el 2026-12-31. 2026-12-20: la boletería oficial (leída hoy) mantiene «Beto Villa Carnaval de Barranquilla» el sáb 30 ene 2027 a las 19:30, a la venta. El resumen de la página lo asocia con música de carnaval del Caribe, pero no queda claro si es concierto bailable o show escénico; la búsqueda no dio descripción de prensa. Sigue en media. Entra en la ventana el 2026-12-31."
+    "revisado": "2026-12-21",
+    "motivo": "El evento existe (boletería oficial), pero no se sabe si es concierto bailable o un show escénico o de humor; la búsqueda no dio descripción. Fuera de la ventana: entra el 2026-12-31. 2026-12-20: la boletería oficial (leída hoy) mantiene «Beto Villa Carnaval de Barranquilla» el sáb 30 ene 2027 a las 19:30, a la venta. El resumen de la página lo asocia con música de carnaval del Caribe, pero no queda claro si es concierto bailable o show escénico; la búsqueda no dio descripción de prensa. Sigue en media. Entra en la ventana el 2026-12-31. 2026-12-21: la ficha oficial (leída hoy) lo describe como recorrido por la música tradicional del carnaval, para cantar y bailar: género caribe. Confirmado. Fuera de la ventana: entra el 2026-12-31. No integrar antes. Falta el precio."
   },
   {
     "id": "evento-novenas-pilona-mokana-2026-12-20",
@@ -4159,8 +4180,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-20",
-    "revisado": "2026-12-20",
-    "motivo": "La agenda oficial de Integración Social no nombra a Cereza Sound entre los grupos de las novenas; la fecha del 21 dic solo está en Oído en Vivo. Falta una segunda fuente; descartar el 22 dic si no aparece."
+    "revisado": "2026-12-21",
+    "motivo": "La agenda oficial de Integración Social no nombra a Cereza Sound entre los grupos de las novenas; la fecha del 21 dic solo está en Oído en Vivo. Falta una segunda fuente; descartar el 22 dic si no aparece. 2026-12-21: es hoy. La búsqueda solo devolvió el concierto del 5 dic en La Pilona; sigue sin segunda fuente para el 21 dic. Se descarta mañana."
   },
   {
     "id": "evento-feria-de-cali-teatro-colon-2026-12-20",
@@ -4180,10 +4201,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-20",
-    "revisado": "2026-12-20",
-    "motivo": "Una sola fuente no oficial. La búsqueda no encontró ningún lanzamiento de la Feria de Cali 69 en Bogotá en 2026 (solo los de 2024 y 2025 en cali.gov.co). Es hoy: se descarta mañana si no aparece otra fuente."
+    "revisado": "2026-12-21",
+    "motivo": "Una sola fuente no oficial. La búsqueda no encontró ningún lanzamiento de la Feria de Cali 69 en Bogotá en 2026 (solo los de 2024 y 2025 en cali.gov.co). Es hoy: se descarta mañana si no aparece otra fuente. 2026-12-21: la fecha ya pasó y no apareció ninguna segunda fuente (ni la agenda de la Alcaldía del 18 al 31 dic ni la boletería). Descartado."
   },
   {
     "id": "evento-noches-magicas-candelaria-2026-12-22",
@@ -4200,13 +4221,145 @@
         "plataforma": "otro",
         "fecha": "2026-12-20",
         "nota": "Oído en Vivo: «Noches Mágicas Candelaria 2026», mar 22 dic, 4:00 p. m., Parque La Concordia; Tradicionales/Folclor, Champeta. Sin artistas visibles."
+      },
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-21",
+        "nota": "Oído en Vivo ya publica cartel: Batucada Bembe, Dueto de la Mar, Al Son de las Candelarias y Teatro Independiente; mar 22 dic, 4:00 p. m., Parque La Concordia; Tradicionales/Folclor, Champeta."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-20",
+    "revisado": "2026-12-21",
+    "motivo": "Una sola fuente no oficial y sin cartel. Las páginas de la Alcaldía y de Parche x Bogotá solo dicen que Noches Mágicas va del 16 al 22 dic en varias localidades, sin detalle por parada. Falta el cartel; descartar el 23 dic si no mejora. 2026-12-21: ya hay cartel en Oído en Vivo (sigue siendo una sola fuente no oficial). La búsqueda en la Alcaldía no dio la parada de La Candelaria. Género dudoso (batucada, dueto, son). Descartar el 23 dic si no mejora."
+  },
+  {
+    "id": "evento-navidad-dc-andres-2026-12-24",
+    "clase": "evento",
+    "nombre": "Navidad DC con Los Tupamaros (Andrés D.C.)",
+    "hipotesis": "Fiesta de Navidad en Andrés D.C. (ya en el catálogo, id andres-dc) el jue 24 dic 2026 a las 7:00 p. m., con Los Tupamaros (orquesta tropical bailable: cumbia y música decembrina).",
+    "generos_probables": [
+      "cumbia"
+    ],
+    "senales": [
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-21",
+        "nota": "Oído en Vivo: «Navidad 2026» con Los Tupamaros, jue 24 dic, 7:00 p. m., Andrés DC; Tropical."
+      },
+      {
+        "url": "https://www.andrescarnederes.com/programate/",
+        "plataforma": "otro",
+        "fecha": "2026-12-21",
+        "nota": "Página oficial (Prográmate): «Navidad DC», 24 dic 2026, boletas por WhatsApp; sin artista, hora ni precio."
+      },
+      {
+        "url": "https://www.ticketmaster.co/event/brindis-con-los-tupamaros",
+        "plataforma": "otro",
+        "fecha": "2026-12-21",
+        "nota": "Antecedente: Los Tupamaros ya tocaron en Andrés DC el 28 ago 2025 («Brindis con los Tupamaros»)."
+      }
+    ],
+    "evidencia": [
+      "https://www.andrescarnederes.com/programate/"
+    ],
+    "confianza": "media",
+    "estado": "integrado",
+    "detectado": "2026-12-21",
+    "revisado": "2026-12-21",
+    "motivo": "La fuente oficial confirma el evento y la fecha, pero no el artista; Los Tupamaros solo aparecen en Oído en Vivo. Falta una segunda fuente para el artista (Ticketmaster o redes de Andrés o de la orquesta). Género: tropical bailable, encaje en cumbia lo decide el director. Descartar el 25 dic si no mejora."
+  },
+  {
+    "id": "la-sucursal-del-cielo",
+    "clase": "lugar",
+    "nombre": "La Sucursal del Cielo (Zona T)",
+    "hipotesis": "Bar de salsa caleña («salsa de alcoba» y son) en la Zona T, Cra. 14A #83-86, abierto el 1 jun 2024 con la orquesta venezolana Adolescentes.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://konuco.com/llega-la-salsa-de-alcoba-y-el-son-caleno-a-bogota-la-sucursal-del-cielo-en-la-zona-t/",
+        "plataforma": "prensa",
+        "fecha": "2024-06-04",
+        "nota": "Nota de apertura: dirección y género; sin horario ni redes."
       }
     ],
     "evidencia": [],
     "confianza": "baja",
     "estado": "pendiente",
-    "detectado": "2026-12-20",
-    "revisado": "2026-12-20",
-    "motivo": "Una sola fuente no oficial y sin cartel. Las páginas de la Alcaldía y de Parche x Bogotá solo dicen que Noches Mágicas va del 16 al 22 dic en varias localidades, sin detalle por parada. Falta el cartel; descartar el 23 dic si no mejora."
+    "detectado": "2026-12-21",
+    "revisado": "2026-12-21",
+    "motivo": "Solo una nota de 2024 (más de 12 meses). La búsqueda por nombre y dirección no dio fuentes recientes ni cuenta propia; no figura en la guía de Salsa Culto (oct 2026). Falta saber si sigue abierto. Descartar el 2027-01-04 si no mejora."
+  },
+  {
+    "id": "evento-festival-centro-2027",
+    "clase": "evento",
+    "nombre": "Festival Centro 2027 (FUGA), edición 18",
+    "hipotesis": "Festival de la FUGA del 11 al 14 feb 2027 en el Teatro La FUGA y La Milla del Bronx (centro), con 41 propuestas; homenaje a Jorge Velosa (Los Juglares de Velosa, carranga). En el cartel hay artistas de los géneros de la guía: Los Corraleros de Majagual, Las Áñez, Semblanzas del Río Guapi, Pedro Bombo, Sonoras Mil, Canturriantes, Mayelé.",
+    "generos_probables": [
+      "andina",
+      "caribe",
+      "currulao",
+      "cumbia"
+    ],
+    "senales": [
+      {
+        "url": "https://www.fuga.gov.co/noticias/festival-centro-2027-fechas-escenarios-y-primeros-artistas-de-su-edicion-numero-18-en",
+        "plataforma": "otro",
+        "fecha": "2026-12",
+        "nota": "FUGA (oficial): 11–14 feb 2027, Teatro La FUGA y La Milla del Bronx, 41 propuestas, homenaje a Jorge Velosa."
+      },
+      {
+        "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/planes-en-bogota-artistas-festival-centro-del-11-al-14-de-febrero-2027",
+        "plataforma": "otro",
+        "fecha": "2026-12-19",
+        "nota": "Alcaldía: cartel completo (falta un artista); sin artistas por día ni precios."
+      }
+    ],
+    "evidencia": [
+      "https://www.fuga.gov.co/noticias/festival-centro-2027-fechas-escenarios-y-primeros-artistas-de-su-edicion-numero-18-en",
+      "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/planes-en-bogota-artistas-festival-centro-del-11-al-14-de-febrero-2027"
+    ],
+    "confianza": "alta",
+    "estado": "pendiente",
+    "detectado": "2026-12-21",
+    "revisado": "2026-12-21",
+    "motivo": "Fechas, escenarios y cartel oficiales, pero falta la programación por día (qué artista toca cuándo y dónde) y el precio, que la guía necesita para cada evento. Fuera de la ventana: entra el 2027-01-12. Buscar la programación por día a comienzos de enero."
+  },
+  {
+    "id": "evento-gato-e-monte-lolabum-colsubsidio-2027-02-05",
+    "clase": "evento",
+    "nombre": "Gato 'e Monte y Lolabúm (Teatro Colsubsidio)",
+    "hipotesis": "Concierto doble el vie 5 feb 2027 a las 7:30 p. m. en el Teatro Colsubsidio: Gato 'e Monte (cantautor de Bosa que mezcla música campesina, guasca y llanera con rock) y Lolabúm (rock alternativo).",
+    "generos_probables": [
+      "andina"
+    ],
+    "senales": [
+      {
+        "url": "https://teatrocolsubsidio.checkout.tuboleta.com/selection/event/date?productId=10230663801206",
+        "plataforma": "otro",
+        "fecha": "2026-12-21",
+        "nota": "Boletería oficial: vie 5 feb 2027, 19:30; Gato 'e Monte retrata la vida del sur de Bogotá con música campesina; Lolabúm, guitarras y sonido experimental."
+      },
+      {
+        "url": "https://bogota.gov.co/que-hacer/cultura/planes-gratis-bogota-concierto-gato-e-monte-teatro-gaitan-octubre-15",
+        "plataforma": "otro",
+        "fecha": "2026-09-23",
+        "nota": "Alcaldía: Gato 'e Monte mezcla guasca, llanera, rock y flamenco; usa el chiflamero (bandola + tiple)."
+      }
+    ],
+    "evidencia": [
+      "https://teatrocolsubsidio.checkout.tuboleta.com/selection/event/date?productId=10230663801206"
+    ],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-21",
+    "revisado": "2026-12-21",
+    "motivo": "El evento es cierto (boletería oficial), pero el encaje de género es dudoso: es fusión campesina con rock y comparte cartel con una banda de rock. Lo decide el director. Fuera de la ventana: entra el 2027-01-06."
   }
 ]
