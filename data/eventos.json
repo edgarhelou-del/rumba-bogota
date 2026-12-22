@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T10:12:23-05:00",
+  "actualizado": "2026-12-22T10:05:05-05:00",
   "eventos": [
     {
       "id": "la-pilona-10-2026-12-22-novenas-raices-tumaquenas",
@@ -11,6 +11,17 @@
       "genero": "currulao",
       "precio": null,
       "fuente": "https://oidoenvivo.com/ciudad/bogota"
+    },
+    {
+      "id": "planetario-de-bogota-2026-12-23-pico-tropico",
+      "bar_id": "planetario-de-bogota",
+      "fecha": "2026-12-23",
+      "hora": "18:00",
+      "titulo": "Picó Trópico: show inmersivo 360° de cumbia y sonidos tropicales (audiovisual)",
+      "artista": null,
+      "genero": "cumbia",
+      "precio": null,
+      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/show-inmersivo-pico-tropico-en-planetario-de-bogota-diciembre-2026"
     },
     {
       "id": "cumbia-house-2026-12-23-ultima-fiesta-del-ano",
@@ -57,6 +68,17 @@
       "fuente": "https://www.salsavida.com/?p=111813"
     },
     {
+      "id": "planetario-de-bogota-2026-12-26-pico-tropico",
+      "bar_id": "planetario-de-bogota",
+      "fecha": "2026-12-26",
+      "hora": "19:00",
+      "titulo": "Picó Trópico: show inmersivo 360° de cumbia y sonidos tropicales (audiovisual)",
+      "artista": null,
+      "genero": "cumbia",
+      "precio": null,
+      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/show-inmersivo-pico-tropico-en-planetario-de-bogota-diciembre-2026"
+    },
+    {
       "id": "mulenze-2026-12-26-golazo-salsero",
       "bar_id": "mulenze",
       "fecha": "2026-12-26",
@@ -66,6 +88,17 @@
       "genero": "salsa",
       "precio": "Desde $30.000",
       "fuente": "https://dancetomic.com/eventos/bogota/golazo-salsero-mulenze-18504"
+    },
+    {
+      "id": "planetario-de-bogota-2026-12-30-pico-tropico",
+      "bar_id": "planetario-de-bogota",
+      "fecha": "2026-12-30",
+      "hora": "18:00",
+      "titulo": "Picó Trópico: show inmersivo 360° de cumbia y sonidos tropicales (audiovisual)",
+      "artista": null,
+      "genero": "cumbia",
+      "precio": null,
+      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/show-inmersivo-pico-tropico-en-planetario-de-bogota-diciembre-2026"
     },
     {
       "id": "andres-dc-2026-12-30-los-hispanos",

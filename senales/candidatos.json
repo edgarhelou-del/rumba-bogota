@@ -439,8 +439,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-21",
-    "motivo": "Hard Salsa (reciente) + Pulzo (2024, >12 meses). Muy probable; falta una segunda fuente de 2026. 2026-12-09: búsqueda sin fuente nueva de 2026 (solo blog de 2007, Waze y directorios sin fecha). 2026-12-10: búsqueda sin fuente nueva de 2026. 2026-12-11: vota.org (leída) dice que es un local de salsa con ambiente old-school y noches de vinilo, pero sin fecha y con otra dirección (Calle 2 / Cra. 78Q, Fontibón). Sigue sin fuente de 2026 distinta de Hard Salsa. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-13: búsqueda sin fuentes nuevas. 2026-12-15: búsqueda sin fuente nueva de 2026. 2026-12-19: búsqueda sin fuente nueva de 2026. 2026-12-20: búsqueda sin fuentes nuevas. 2026-12-21: búsqueda sin fuentes nuevas."
+    "revisado": "2026-12-22",
+    "motivo": "Hard Salsa (reciente) + Pulzo (2024, >12 meses). Muy probable; falta una segunda fuente de 2026. 2026-12-09: búsqueda sin fuente nueva de 2026 (solo blog de 2007, Waze y directorios sin fecha). 2026-12-10: búsqueda sin fuente nueva de 2026. 2026-12-11: vota.org (leída) dice que es un local de salsa con ambiente old-school y noches de vinilo, pero sin fecha y con otra dirección (Calle 2 / Cra. 78Q, Fontibón). Sigue sin fuente de 2026 distinta de Hard Salsa. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-13: búsqueda sin fuentes nuevas. 2026-12-15: búsqueda sin fuente nueva de 2026. 2026-12-19: búsqueda sin fuente nueva de 2026. 2026-12-20: búsqueda sin fuentes nuevas. 2026-12-21: búsqueda sin fuentes nuevas. 2026-12-22: búsqueda sin fuentes nuevas."
   },
   {
     "id": "habana-93",
@@ -643,8 +643,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-20",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-12: se releyó Visit Bogotá (ya registrada, sin fecha) y no hay fuente nueva. Sigue pendiente. 2026-12-20: búsqueda sin fuentes nuevas."
+    "revisado": "2026-12-22",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-12: se releyó Visit Bogotá (ya registrada, sin fecha) y no hay fuente nueva. Sigue pendiente. 2026-12-20: búsqueda sin fuentes nuevas. 2026-12-22: búsqueda sin fuentes nuevas."
   },
   {
     "id": "siguelo",
@@ -666,8 +666,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-20",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-20: búsqueda sin fuentes nuevas."
+    "revisado": "2026-12-22",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-20: búsqueda sin fuentes nuevas. 2026-12-22: búsqueda sin fuentes nuevas."
   },
   {
     "id": "bulevar-salsa-bar-chapinero",
@@ -876,8 +876,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-21",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-19: búsqueda sin fuentes nuevas. 2026-12-20: búsqueda sin fuentes nuevas. 2026-12-21: búsqueda sin fuentes nuevas."
+    "revisado": "2026-12-22",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-19: búsqueda sin fuentes nuevas. 2026-12-20: búsqueda sin fuentes nuevas. 2026-12-21: búsqueda sin fuentes nuevas. 2026-12-22: búsqueda sin fuentes nuevas."
   },
   {
     "id": "alpamanda",
@@ -899,8 +899,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-21",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-19: la búsqueda devuelve una cuenta de Instagram (@alpamandandina, «Alpamanda bar andino») que no se pudo leer; sin fecha ni programación visibles. Sigue en media. 2026-12-21: búsqueda sin fuentes nuevas."
+    "revisado": "2026-12-22",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-19: la búsqueda devuelve una cuenta de Instagram (@alpamandandina, «Alpamanda bar andino») que no se pudo leer; sin fecha ni programación visibles. Sigue en media. 2026-12-21: búsqueda sin fuentes nuevas. 2026-12-22: búsqueda sin fuentes nuevas."
   },
   {
     "id": "pulso-cafe-bar",
@@ -956,10 +956,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-11",
-    "motivo": "Existe (Cra. 13 #48-90), pero su programación de 2026 es casi toda metal/industrial; la noche de salsa y cumbia fue puntual. Encaje dudoso: descartar el 2026-12-22 si no aparece más programación de los géneros de la guía."
+    "revisado": "2026-12-22",
+    "motivo": "Existe (Cra. 13 #48-90), pero su programación de 2026 es casi toda metal/industrial; la noche de salsa y cumbia fue puntual. Encaje dudoso: descartar el 2026-12-22 si no aparece más programación de los géneros de la guía. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "teatro-acto-latino",
@@ -1016,8 +1016,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-20",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-14: Oazis muestra que el lugar sigue activo en dic 2026 (Cl. 74 #20-22), pero la fiesta es crossover con DJ: la salsa no es el eje. Se baja el interés y se mantiene pendiente. 2026-12-20: búsqueda sin fuentes nuevas."
+    "revisado": "2026-12-22",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-14: Oazis muestra que el lugar sigue activo en dic 2026 (Cl. 74 #20-22), pero la fiesta es crossover con DJ: la salsa no es el eje. Se baja el interés y se mantiene pendiente. 2026-12-20: búsqueda sin fuentes nuevas. 2026-12-22: búsqueda sin fuentes nuevas."
   },
   {
     "id": "la-piel-roja",
@@ -1126,10 +1126,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Solo fuentes viejas."
+    "revisado": "2026-12-22",
+    "motivo": "Solo fuentes viejas. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "kbu-beach-bar",
@@ -1149,10 +1149,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Eje reggae/roots; encaje de género dudoso."
+    "revisado": "2026-12-22",
+    "motivo": "Eje reggae/roots; encaje de género dudoso. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "kattharsis-bosa",
@@ -1172,10 +1172,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Encaje dudoso."
+    "revisado": "2026-12-22",
+    "motivo": "Encaje dudoso. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "libelula-dorada",
@@ -1195,10 +1195,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "El eje es blues/jazz."
+    "revisado": "2026-12-22",
+    "motivo": "El eje es blues/jazz. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "casa-manigua-soul-45",
@@ -1216,10 +1216,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Géneros no especificados."
+    "revisado": "2026-12-22",
+    "motivo": "Géneros no especificados. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "diosa-cerveceria",
@@ -1237,10 +1237,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Géneros no especificados."
+    "revisado": "2026-12-22",
+    "motivo": "Géneros no especificados. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "la-enredadera-kultural",
@@ -1258,10 +1258,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Géneros no especificados."
+    "revisado": "2026-12-22",
+    "motivo": "Géneros no especificados. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "teatro-petra",
@@ -1282,10 +1282,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Teatro; música ocasional."
+    "revisado": "2026-12-22",
+    "motivo": "Teatro; música ocasional. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "el-colaboratorio",
@@ -1303,10 +1303,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Géneros no especificados."
+    "revisado": "2026-12-22",
+    "motivo": "Géneros no especificados. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "micelio-de-fuego",
@@ -1324,10 +1324,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Géneros no especificados."
+    "revisado": "2026-12-22",
+    "motivo": "Géneros no especificados. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "espacio-cultural-ruda",
@@ -1345,10 +1345,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Géneros no especificados."
+    "revisado": "2026-12-22",
+    "motivo": "Géneros no especificados. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "meeting-house",
@@ -1368,10 +1368,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "No se sabe qué tocó allí."
+    "revisado": "2026-12-22",
+    "motivo": "No se sabe qué tocó allí. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "curandera-bar-de-viches",
@@ -1391,10 +1391,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Sin evidencia de música en vivo."
+    "revisado": "2026-12-22",
+    "motivo": "Sin evidencia de música en vivo. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "cocodrilo-viche",
@@ -1414,10 +1414,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Coctelería; sin música del Pacífico en vivo documentada."
+    "revisado": "2026-12-22",
+    "motivo": "Coctelería; sin música del Pacífico en vivo documentada. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "cubanita",
@@ -1437,10 +1437,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Parece más restaurante que pista."
+    "revisado": "2026-12-22",
+    "motivo": "Parece más restaurante que pista. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "centro-cultural-del-libro",
@@ -1495,10 +1495,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-11",
-    "motivo": "2026-12-11: la boletería oficial (teatromayor.checkout.tuboleta.com) solo muestra Navidad Filarmónica (17–20 dic) en la parte legible; no hay programación de los géneros de la guía en la ventana."
+    "revisado": "2026-12-22",
+    "motivo": "2026-12-11: la boletería oficial (teatromayor.checkout.tuboleta.com) solo muestra Navidad Filarmónica (17–20 dic) en la parte legible; no hay programación de los géneros de la guía en la ventana. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "casa-de-las-flores",
@@ -1518,10 +1518,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Un solo evento; falta dirección."
+    "revisado": "2026-12-22",
+    "motivo": "Un solo evento; falta dirección. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "bar-salsa-cra4-cll17",
@@ -1541,10 +1541,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-20",
-    "motivo": "Falta el nombre. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-12: El Tiempo (6 abr 2026) da el nombre del cofundador (Cristian Quevedo), pero no el del bar; la búsqueda por su nombre no dio resultado. 2026-12-20: El Tiempo (6 abr 2026) se releyó: sigue sin el nombre del bar. Búsqueda sin fuentes nuevas."
+    "revisado": "2026-12-22",
+    "motivo": "Falta el nombre. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-12: El Tiempo (6 abr 2026) da el nombre del cofundador (Cristian Quevedo), pero no el del bar; la búsqueda por su nombre no dio resultado. 2026-12-20: El Tiempo (6 abr 2026) se releyó: sigue sin el nombre del bar. Búsqueda sin fuentes nuevas. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "evento-champetiza-fest-2026",
@@ -1599,10 +1599,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días."
+    "revisado": "2026-12-22",
+    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "palladium-restrepo",
@@ -1622,10 +1622,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días."
+    "revisado": "2026-12-22",
+    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "rumbon-melon",
@@ -1645,10 +1645,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días."
+    "revisado": "2026-12-22",
+    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "rincon-cubano",
@@ -1668,10 +1668,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días."
+    "revisado": "2026-12-22",
+    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "son-siboney",
@@ -1691,10 +1691,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días."
+    "revisado": "2026-12-22",
+    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "salome-pagana",
@@ -1714,10 +1714,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días."
+    "revisado": "2026-12-22",
+    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "abuelo-pachanguero",
@@ -1737,10 +1737,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días."
+    "revisado": "2026-12-22",
+    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "boricua-podium",
@@ -1760,10 +1760,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días."
+    "revisado": "2026-12-22",
+    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "nabori-salsa-bar",
@@ -1783,10 +1783,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días."
+    "revisado": "2026-12-22",
+    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "el-titico",
@@ -1806,10 +1806,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días."
+    "revisado": "2026-12-22",
+    "motivo": "Solo mención de ~2013; buscar señales recientes o descartar a los 14 días. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "son-salome",
@@ -2188,8 +2188,8 @@
     "confianza": "alta",
     "estado": "confirmado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-20",
-    "motivo": "Pendiente de entrar en la ventana de 30 días (entra el 2026-12-30). 2026-12-13: el calendario de Hard Salsa (leído hoy) sigue listando el 29 ene 2027, 7:30–10:30 p. m., en el Teatro Colsubsidio. 2026-12-14: el 29 ene 2027 queda fuera de la ventana de hoy (14 dic 2026 a 13 ene 2027). Entra el 2026-12-30. Sigue confirmado y a la espera; no se integra todavía. No se pudo releer el calendario de Hard Salsa porque el permiso de la URL no se respondió. 2026-12-15: quehacer.enbogota.app lo pone el 27 ene a las 7:00 a. m., pero sus fechas y horas de Tuboleta salen mal en otros eventos; se mantiene el 29 ene. Reconfirmar al entrar en ventana. 2026-12-16: el calendario de Hard Salsa (copia del 15 dic) mantiene el 29 ene 2027, 7:30 p. m. Sigue fuera de la ventana hasta el 2026-12-30. 2026-12-17: Hard Salsa, leído hoy, mantiene el 29 ene 2027, 7:30 p. m. No se integra porque faltan 43 días y la guía solo publica a 30: entra el 2026-12-30. 2026-12-19: la boletería oficial del Teatro Colsubsidio (leída hoy) mantiene a Luis Enrique el viernes 29 ene 2027 a las 19:30, agotado, y Hard Salsa (leído hoy) da 7:30–10:30 p. m. en Av. El Dorado #25-40. Sigue fuera de la ventana hasta el 2026-12-30. 2026-12-20: la boletería oficial del Teatro Colsubsidio (leída hoy) mantiene a Luis Enrique el viernes 29 ene 2027 a las 19:30, agotado; Hard Salsa (copia del 19 dic) igual, 7:30–10:30 p. m., Av. El Dorado #25-40. Sigue confirmado; entra en la ventana el 2026-12-30."
+    "revisado": "2026-12-22",
+    "motivo": "Pendiente de entrar en la ventana de 30 días (entra el 2026-12-30). 2026-12-13: el calendario de Hard Salsa (leído hoy) sigue listando el 29 ene 2027, 7:30–10:30 p. m., en el Teatro Colsubsidio. 2026-12-14: el 29 ene 2027 queda fuera de la ventana de hoy (14 dic 2026 a 13 ene 2027). Entra el 2026-12-30. Sigue confirmado y a la espera; no se integra todavía. No se pudo releer el calendario de Hard Salsa porque el permiso de la URL no se respondió. 2026-12-15: quehacer.enbogota.app lo pone el 27 ene a las 7:00 a. m., pero sus fechas y horas de Tuboleta salen mal en otros eventos; se mantiene el 29 ene. Reconfirmar al entrar en ventana. 2026-12-16: el calendario de Hard Salsa (copia del 15 dic) mantiene el 29 ene 2027, 7:30 p. m. Sigue fuera de la ventana hasta el 2026-12-30. 2026-12-17: Hard Salsa, leído hoy, mantiene el 29 ene 2027, 7:30 p. m. No se integra porque faltan 43 días y la guía solo publica a 30: entra el 2026-12-30. 2026-12-19: la boletería oficial del Teatro Colsubsidio (leída hoy) mantiene a Luis Enrique el viernes 29 ene 2027 a las 19:30, agotado, y Hard Salsa (leído hoy) da 7:30–10:30 p. m. en Av. El Dorado #25-40. Sigue fuera de la ventana hasta el 2026-12-30. 2026-12-20: la boletería oficial del Teatro Colsubsidio (leída hoy) mantiene a Luis Enrique el viernes 29 ene 2027 a las 19:30, agotado; Hard Salsa (copia del 19 dic) igual, 7:30–10:30 p. m., Av. El Dorado #25-40. Sigue confirmado; entra en la ventana el 2026-12-30. 2026-12-22: el calendario de Hard Salsa (leído hoy) sigue listando a Luis Enrique el 29 ene 2027, 7:30–10:30 p. m., Teatro Colsubsidio. Entra en la ventana el 2026-12-30."
   },
   {
     "id": "surco",
@@ -2211,8 +2211,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-15",
-    "motivo": "Solo hay un evento, en una sola fuente. Falta confirmar la dirección, ver si programa cumbia o folclor con regularidad y encontrar su cuenta propia. 2026-12-09: sin fuentes nuevas. 2026-12-10: solo apareció technoairlines.com, que copia el mismo evento de RA (no es fuente independiente). 2026-12-11: búsqueda por dirección sin fuentes nuevas. 2026-12-15: búsqueda sin eventos nuevos; solo reaparece Cumbia Skalacabra."
+    "revisado": "2026-12-22",
+    "motivo": "Solo hay un evento, en una sola fuente. Falta confirmar la dirección, ver si programa cumbia o folclor con regularidad y encontrar su cuenta propia. 2026-12-09: sin fuentes nuevas. 2026-12-10: solo apareció technoairlines.com, que copia el mismo evento de RA (no es fuente independiente). 2026-12-11: búsqueda por dirección sin fuentes nuevas. 2026-12-15: búsqueda sin eventos nuevos; solo reaparece Cumbia Skalacabra. 2026-12-22: búsqueda sin fuentes nuevas."
   },
   {
     "id": "artifice-arte-y-cafe",
@@ -2232,10 +2232,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Mención única sin año (el 22 de marzo cayó en domingo en 2026). Falta saber si sigue activo y si repite este tipo de programación."
+    "revisado": "2026-12-22",
+    "motivo": "Mención única sin año (el 22 de marzo cayó en domingo en 2026). Falta saber si sigue activo y si repite este tipo de programación. 2026-12-22: 14 días sin mejorar (búsqueda de hoy sin fuentes nuevas); se descarta por la regla de los 14 días. Se reabre si aparece una señal reciente."
   },
   {
     "id": "evento-las-anez-nancy-kotal",
@@ -3402,6 +3402,18 @@
         "plataforma": "otro",
         "fecha": "2026-12-18",
         "nota": "Alcaldía: 9 a 11 ene 2027, 11:00 a. m.–8:00 p. m., Parroquia Nuestra Señora de Egipto, entrada libre; sin cartel musical."
+      },
+      {
+        "url": "https://bogota.gov.co/mi-ciudad/gobierno/2026-12/navidad-en-bogota-2026-conoce-la-programacion-hasta-el-11-de-enero",
+        "plataforma": "otro",
+        "fecha": "2026-12-22",
+        "nota": "Alcaldía: Reyes Magos y Epifanía en el barrio Egipto, sáb 9, dom 10 y lun 11 ene 2027, 11:00 a. m.–8:00 p. m., Parroquia Nuestra Señora de Egipto, entrada libre. Sin artistas ni géneros."
+      },
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-22",
+        "nota": "Oído en Vivo: «Celebración Reyes 2027», Barrio Egipto, 9 ene (11:00 a. m. y 6:45 p. m.), 10 y 11 ene (11:00 a. m.); etiquetas Popular, Vallenato, Salsa. Sin cartel visible."
       }
     ],
     "evidencia": [
@@ -3411,8 +3423,8 @@
     "confianza": "alta",
     "estado": "pendiente",
     "detectado": "2026-12-15",
-    "revisado": "2026-12-19",
-    "motivo": "Fechas oficiales dentro de la ventana, pero aún no hay cartel, horas ni lugar exacto. Buscar la programación después de las audiciones y en la primera semana de enero. 2026-12-16: las audiciones terminan hoy; la búsqueda no encontró cartel ni horarios de 2027 (solo la convocatoria y los 49 inscritos). Volver a buscar en la última semana de diciembre. 2026-12-18: ya hay horario (11 a. m.–8 p. m.) y punto (Parroquia Nuestra Señora de Egipto, Cra. 2 Este #7-48 según la misma página), pero aún sin cartel. Volver a buscar la primera semana de enero. 2026-12-19: la búsqueda no encontró cartel de 2027 (solo audiciones y páginas de años anteriores). Volver a buscar la primera semana de enero."
+    "revisado": "2026-12-22",
+    "motivo": "Fechas oficiales dentro de la ventana, pero aún no hay cartel, horas ni lugar exacto. Buscar la programación después de las audiciones y en la primera semana de enero. 2026-12-16: las audiciones terminan hoy; la búsqueda no encontró cartel ni horarios de 2027 (solo la convocatoria y los 49 inscritos). Volver a buscar en la última semana de diciembre. 2026-12-18: ya hay horario (11 a. m.–8 p. m.) y punto (Parroquia Nuestra Señora de Egipto, Cra. 2 Este #7-48 según la misma página), pero aún sin cartel. Volver a buscar la primera semana de enero. 2026-12-19: la búsqueda no encontró cartel de 2027 (solo audiciones y páginas de años anteriores). Volver a buscar la primera semana de enero. 2026-12-22: la Alcaldía da horario oficial (9–11 ene 2027, 11:00 a. m.–8:00 p. m., Parroquia Nuestra Señora de Egipto, gratis). Sigue sin cartel por día; Oído en Vivo la etiqueta como popular, vallenato y salsa. Falta saber qué orquestas tocan y a qué hora."
   },
   {
     "id": "evento-novenas-titan-plaza-2026-12",
@@ -4178,10 +4190,10 @@
     ],
     "evidencia": [],
     "confianza": "media",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-20",
-    "revisado": "2026-12-21",
-    "motivo": "La agenda oficial de Integración Social no nombra a Cereza Sound entre los grupos de las novenas; la fecha del 21 dic solo está en Oído en Vivo. Falta una segunda fuente; descartar el 22 dic si no aparece. 2026-12-21: es hoy. La búsqueda solo devolvió el concierto del 5 dic en La Pilona; sigue sin segunda fuente para el 21 dic. Se descarta mañana."
+    "revisado": "2026-12-22",
+    "motivo": "La agenda oficial de Integración Social no nombra a Cereza Sound entre los grupos de las novenas; la fecha del 21 dic solo está en Oído en Vivo. Falta una segunda fuente; descartar el 22 dic si no aparece. 2026-12-21: es hoy. La búsqueda solo devolvió el concierto del 5 dic en La Pilona; sigue sin segunda fuente para el 21 dic. Se descarta mañana. 2026-12-22: la fecha pasó sin segunda fuente para el 21 dic; descartado."
   },
   {
     "id": "evento-feria-de-cali-teatro-colon-2026-12-20",
@@ -4227,14 +4239,22 @@
         "plataforma": "otro",
         "fecha": "2026-12-21",
         "nota": "Oído en Vivo ya publica cartel: Batucada Bembe, Dueto de la Mar, Al Son de las Candelarias y Teatro Independiente; mar 22 dic, 4:00 p. m., Parque La Concordia; Tradicionales/Folclor, Champeta."
+      },
+      {
+        "url": "https://bogota.gov.co/mi-ciudad/gobierno/2026-12/navidad-en-bogota-2026-conoce-la-programacion-hasta-el-11-de-enero",
+        "plataforma": "otro",
+        "fecha": "2026-12-22",
+        "nota": "Alcaldía (oficial): «Novena Navideña – Noches Mágicas», La Candelaria, mar 22 dic, 5:00–7:00 p. m., Parque La Concordia, carrera 1 # 12C-02, con inscripción previa. Sin artistas ni géneros."
       }
     ],
-    "evidencia": [],
-    "confianza": "media",
+    "evidencia": [
+      "https://bogota.gov.co/mi-ciudad/gobierno/2026-12/navidad-en-bogota-2026-conoce-la-programacion-hasta-el-11-de-enero"
+    ],
+    "confianza": "alta",
     "estado": "pendiente",
     "detectado": "2026-12-20",
-    "revisado": "2026-12-21",
-    "motivo": "Una sola fuente no oficial y sin cartel. Las páginas de la Alcaldía y de Parche x Bogotá solo dicen que Noches Mágicas va del 16 al 22 dic en varias localidades, sin detalle por parada. Falta el cartel; descartar el 23 dic si no mejora. 2026-12-21: ya hay cartel en Oído en Vivo (sigue siendo una sola fuente no oficial). La búsqueda en la Alcaldía no dio la parada de La Candelaria. Género dudoso (batucada, dueto, son). Descartar el 23 dic si no mejora."
+    "revisado": "2026-12-22",
+    "motivo": "Una sola fuente no oficial y sin cartel. Las páginas de la Alcaldía y de Parche x Bogotá solo dicen que Noches Mágicas va del 16 al 22 dic en varias localidades, sin detalle por parada. Falta el cartel; descartar el 23 dic si no mejora. 2026-12-21: ya hay cartel en Oído en Vivo (sigue siendo una sola fuente no oficial). La búsqueda en la Alcaldía no dio la parada de La Candelaria. Género dudoso (batucada, dueto, son). Descartar el 23 dic si no mejora. 2026-12-22: la Alcaldía confirma fecha, lugar (Parque La Concordia, Cra. 1 # 12C-02) y hora 5:00–7:00 p. m. (Oído en Vivo dice 4:00 p. m.), con inscripción previa; es una novena. El evento es cierto, pero el encaje de género sigue dudoso (cartel de Oído en Vivo: batucada, dueto, son; ninguna fuente oficial habla de champeta). Lo decide el director; descartar el 23 dic."
   },
   {
     "id": "evento-navidad-dc-andres-2026-12-24",
@@ -4361,5 +4381,60 @@
     "detectado": "2026-12-21",
     "revisado": "2026-12-21",
     "motivo": "El evento es cierto (boletería oficial), pero el encaje de género es dudoso: es fusión campesina con rock y comparte cartel con una banda de rock. Lo decide el director. Fuera de la ventana: entra el 2027-01-06."
+  },
+  {
+    "id": "evento-hector-nazza-get-down-club-2026-12-26",
+    "clase": "evento",
+    "nombre": "Héctor Nazza: «Última Bogotá» (Get Down Club)",
+    "hipotesis": "Presentación de Héctor Nazza (champeta urbana) el sáb 26 dic 2026 a las 8:45 p. m. en Get Down Club, Bogotá; boletería en AllTickets.",
+    "generos_probables": [
+      "champeta",
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-22",
+        "nota": "Oído en Vivo: «Héctor Nazza Última Bogotá», sáb 26 dic, 8:45 p. m., Get Down Club; Champeta, Urbanas; boletería allticketscol.com/evento/4331. Sin precio visible."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-22",
+    "revisado": "2026-12-22",
+    "motivo": "Una sola fuente no oficial. No se pudo abrir la ficha de boletería ni la del evento (el permiso de lectura no se respondió a tiempo). La búsqueda no dio la dirección de Get Down Club ni otra fuente. Falta boletería oficial, dirección y precio; también ver si es champeta o urbano. Descartar el 27 dic si no mejora."
+  },
+  {
+    "id": "marimbea-fieston-marimbero",
+    "clase": "evento",
+    "nombre": "Fiestón Marimbero (Marimbea)",
+    "hipotesis": "Marimbea S.A.S. organiza fiestas de música del Pacífico con marimba en vivo, clase de baile, viche y comida (Fiestón Marimbero), y talleres de marimba en Tambora Records (Calle 34 #5-59). Fechas anunciadas para 2027: 13 mar, 22 may, 4 sep y 27 nov, 7:00 p. m.",
+    "generos_probables": [
+      "currulao"
+    ],
+    "senales": [
+      {
+        "url": "https://marimbea.com/eventos",
+        "plataforma": "otro",
+        "fecha": "2026-12-22",
+        "nota": "Web oficial de Marimbea: Fiestón Marimbero 13 mar, 22 may, 4 sep y 27 nov 2027, 7:00 p. m.; no da lugar ni ciudad."
+      },
+      {
+        "url": "https://marimbea.com/talleres",
+        "plataforma": "otro",
+        "fecha": "2026-12-22",
+        "nota": "Web oficial: taller de marimba nov–dic 2026 en Tambora Records, Calle 34 #5-59, Bogotá; fiesta de cierre el 5 dic 2026 en lugar por definir (zona Centro/Chapinero)."
+      }
+    ],
+    "evidencia": [
+      "https://marimbea.com/eventos"
+    ],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-22",
+    "revisado": "2026-12-22",
+    "motivo": "Es un productor, no un lugar. La primera fecha de 2027 (13 mar) está muy fuera de la ventana y sin lugar. Retomar a mediados de febrero de 2027; no descartar por edad. Tambora Records podría ser una sala candidata si programa en público."
   }
 ]
