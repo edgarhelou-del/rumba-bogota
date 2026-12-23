@@ -439,8 +439,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-22",
-    "motivo": "Hard Salsa (reciente) + Pulzo (2024, >12 meses). Muy probable; falta una segunda fuente de 2026. 2026-12-09: búsqueda sin fuente nueva de 2026 (solo blog de 2007, Waze y directorios sin fecha). 2026-12-10: búsqueda sin fuente nueva de 2026. 2026-12-11: vota.org (leída) dice que es un local de salsa con ambiente old-school y noches de vinilo, pero sin fecha y con otra dirección (Calle 2 / Cra. 78Q, Fontibón). Sigue sin fuente de 2026 distinta de Hard Salsa. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-13: búsqueda sin fuentes nuevas. 2026-12-15: búsqueda sin fuente nueva de 2026. 2026-12-19: búsqueda sin fuente nueva de 2026. 2026-12-20: búsqueda sin fuentes nuevas. 2026-12-21: búsqueda sin fuentes nuevas. 2026-12-22: búsqueda sin fuentes nuevas."
+    "revisado": "2026-12-23",
+    "motivo": "Hard Salsa (reciente) + Pulzo (2024, >12 meses). Muy probable; falta una segunda fuente de 2026. 2026-12-09: búsqueda sin fuente nueva de 2026 (solo blog de 2007, Waze y directorios sin fecha). 2026-12-10: búsqueda sin fuente nueva de 2026. 2026-12-11: vota.org (leída) dice que es un local de salsa con ambiente old-school y noches de vinilo, pero sin fecha y con otra dirección (Calle 2 / Cra. 78Q, Fontibón). Sigue sin fuente de 2026 distinta de Hard Salsa. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-13: búsqueda sin fuentes nuevas. 2026-12-15: búsqueda sin fuente nueva de 2026. 2026-12-19: búsqueda sin fuente nueva de 2026. 2026-12-20: búsqueda sin fuentes nuevas. 2026-12-21: búsqueda sin fuentes nuevas. 2026-12-22: búsqueda sin fuentes nuevas. 2026-12-23: búsqueda sin fuentes nuevas."
   },
   {
     "id": "habana-93",
@@ -468,8 +468,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-09",
-    "motivo": "Direcciones no coinciden; segunda fuente de 2024. 2026-12-09: búsqueda sin resultados nuevos."
+    "revisado": "2026-12-23",
+    "motivo": "Direcciones no coinciden; segunda fuente de 2024. 2026-12-09: búsqueda sin resultados nuevos. 2026-12-23: búsqueda sin fuentes nuevas."
   },
   {
     "id": "mulenze",
@@ -771,8 +771,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-09",
-    "motivo": "Segunda fuente antigua y con otra dirección."
+    "revisado": "2026-12-23",
+    "motivo": "Segunda fuente antigua y con otra dirección. 2026-12-23: búsqueda sin fuentes nuevas. Solo apareció Candela Estéreo (24 nov 2023, Calle 73 #14-53), que tiene más de 12 meses."
   },
   {
     "id": "el-candelario",
@@ -981,14 +981,26 @@
         "plataforma": "prensa",
         "fecha": "2026-02",
         "nota": "Acto Latino en 'tradiciones colombianas' (Libélula Dorada)"
+      },
+      {
+        "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/planes-bogota-concierto-herencias-en-teatro-acto-latino-marzo-7-2026",
+        "plataforma": "otro",
+        "fecha": "2026-03-07",
+        "nota": "Alcaldía (título de resultado de búsqueda, sin leer la página): concierto de folclor colombiano «Herencias» en el Teatro Acto Latino, 7 mar 2026."
+      },
+      {
+        "url": "https://app.songkick.com/venues/1234616-teatro-acto-latino",
+        "plataforma": "otro",
+        "fecha": "2026-12-23",
+        "nota": "Songkick: 0 conciertos próximos; los pasados son de rock o indie (may 2026, nov 2025). Dirección Cra. 16 #58A-55."
       }
     ],
     "evidencia": [],
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Existe; falta ver si programa estos géneros con regularidad."
+    "revisado": "2026-12-23",
+    "motivo": "Existe; falta ver si programa estos géneros con regularidad. 2026-12-23: la Alcaldía anunció un concierto de folclor («Herencias», 7 mar 2026), pero Songkick muestra sobre todo rock e indie y nada próximo. El folclor es ocasional, no programación fija. Sigue pendiente; integrar solo si aparece un evento fechado de estos géneros."
   },
   {
     "id": "espacio-kb",
@@ -1040,8 +1052,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-08",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia."
+    "revisado": "2026-12-23",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-23: búsqueda sin fuentes nuevas."
   },
   {
     "id": "evento-navidad-colombiana-monserrate",
@@ -2514,10 +2526,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-09",
-    "revisado": "2026-12-12",
-    "motivo": "Mención sin fecha y sin dirección por local. Separar en candidatos individuales si aparecen fuentes propias. 2026-12-12: Visit Bogotá (sin fecha) nombra Chaney, La Diez, Natural y El Sonero en el Outlet Las Américas (Cra. 60 #12-55). Natural y El Sonero sin otras fuentes."
+    "revisado": "2026-12-23",
+    "motivo": "Mención sin fecha y sin dirección por local. Separar en candidatos individuales si aparecen fuentes propias. 2026-12-12: Visit Bogotá (sin fecha) nombra Chaney, La Diez, Natural y El Sonero en el Outlet Las Américas (Cra. 60 #12-55). Natural y El Sonero sin otras fuentes. 2026-12-23: se cumplen 14 días en confianza baja. La búsqueda de «El Sonero» en el Outlet Las Américas solo devuelve la misma guía de Visit Bogotá (otra URL del mismo texto, sin fecha). Descartado por no mejorar en 14 días."
   },
   {
     "id": "evento-cna-programacion-gratuita-diciembre",
@@ -2730,8 +2742,8 @@
     "confianza": "baja",
     "estado": "pendiente",
     "detectado": "2026-12-10",
-    "revisado": "2026-12-10",
-    "motivo": "Una mención sin dirección; la búsqueda por nombre no dio resultados en Bogotá (puede estar en la Sabana). Falta ubicación, cuenta propia y saber si encaja en los géneros de la guía."
+    "revisado": "2026-12-23",
+    "motivo": "Una mención sin dirección; la búsqueda por nombre no dio resultados en Bogotá (puede estar en la Sabana). Falta ubicación, cuenta propia y saber si encaja en los géneros de la guía. 2026-12-23: la búsqueda por nombre no da resultados en Colombia. Su único evento (11 dic) ya pasó. Descartar mañana (14 días) si no mejora."
   },
   {
     "id": "evento-salsa-con-letras-ccl-2026-12-12",
@@ -3306,10 +3318,10 @@
       "https://olimpicastereo.com.co/secciones/noticias/novenas-olimpica-2026-fechas-horarios-lugares-y-artistas-que-estaran-en-bogota-y-soacha"
     ],
     "confianza": "alta",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-15",
-    "revisado": "2026-12-19",
-    "motivo": "Eventos ciertos, pero cada cartel mezcla orquestas tropicales con música popular, como «Una Novena por Bogotá», retirada por género. Lo decide el director. Falta la dirección vigente: para El Jazmín, Olímpica dio direcciones distintas en 2024 (Calle 1G con Cra. 41) y 2025 (Av. Cra. 50 #1D-28). 2026-12-16: la del 16 dic es hoy; quedan la del 17 (20 de Julio) y la del 22 (Bachué). No se releyó la página de Olímpica. Sigue pendiente la decisión de género del director. 2026-12-17: Olímpica releída: hoy 20 de Julio; 22 dic Bachué, y también 22 dic en la Casa de la Cultura Arborizadora Baja, Ciudad Bolívar (Los Hermanos Medina, Rafael Santos y un artista sorpresa). La del 19 dic, en la Plazoleta Outlet Factory de Puente Aranda (Banda Parranda, Fer Ariza, Juan Pablo Navarrete y Aniel Velásquez), no tiene orquesta de género claro. Sigue sin direcciones. La del 16 ya pasó. Decide el director. 2026-12-18: la fecha de San Cristóbal (17 dic) ya pasó; quedan las dos del 22 dic (Engativá y Ciudad Bolívar). Siguen sin direcciones exactas. 2026-12-19: la del 17 dic (San Cristóbal) ya pasó. Quedan las dos del 22 dic (Bachué, Engativá, y Arborizadora Baja, Ciudad Bolívar). No se releyó Olímpica. Sigue pendiente de la decisión de género del director."
+    "revisado": "2026-12-23",
+    "motivo": "Eventos ciertos, pero cada cartel mezcla orquestas tropicales con música popular, como «Una Novena por Bogotá», retirada por género. Lo decide el director. Falta la dirección vigente: para El Jazmín, Olímpica dio direcciones distintas en 2024 (Calle 1G con Cra. 41) y 2025 (Av. Cra. 50 #1D-28). 2026-12-16: la del 16 dic es hoy; quedan la del 17 (20 de Julio) y la del 22 (Bachué). No se releyó la página de Olímpica. Sigue pendiente la decisión de género del director. 2026-12-17: Olímpica releída: hoy 20 de Julio; 22 dic Bachué, y también 22 dic en la Casa de la Cultura Arborizadora Baja, Ciudad Bolívar (Los Hermanos Medina, Rafael Santos y un artista sorpresa). La del 19 dic, en la Plazoleta Outlet Factory de Puente Aranda (Banda Parranda, Fer Ariza, Juan Pablo Navarrete y Aniel Velásquez), no tiene orquesta de género claro. Sigue sin direcciones. La del 16 ya pasó. Decide el director. 2026-12-18: la fecha de San Cristóbal (17 dic) ya pasó; quedan las dos del 22 dic (Engativá y Ciudad Bolívar). Siguen sin direcciones exactas. 2026-12-19: la del 17 dic (San Cristóbal) ya pasó. Quedan las dos del 22 dic (Bachué, Engativá, y Arborizadora Baja, Ciudad Bolívar). No se releyó Olímpica. Sigue pendiente de la decisión de género del director. 2026-12-23: las últimas fechas de este grupo (22 dic, Bachué y Arborizadora Baja) ya pasaron; la de Fontibón (23 dic) se integró aparte. Descartado por fechas pasadas."
   },
   {
     "id": "evento-latino-power-salsa-y-punk-2026-12-18",
@@ -3937,14 +3949,22 @@
         "plataforma": "prensa",
         "fecha": "2026-12-18",
         "nota": "Noticias RCN también lo anuncia (titular: fechas y precios en Bogotá y Medellín); no se leyó el cuerpo."
+      },
+      {
+        "url": "https://www.publimetro.co/entretenimiento/2026/12/15/gilberto-santa-rosa-regresa-a-colombia-con-la-media-vuelta-fechas-y-precios-de-las-boletas-de-sus-conciertos/",
+        "plataforma": "prensa",
+        "fecha": "2026-12-15",
+        "nota": "Publimetro: vie 10 sep 2027, El Corazón de Bogotá Arena, 8:00 p. m. (puertas 5:00 p. m.), Tuboleta, venta general desde el 17 dic 2026; precios de $120.200 a $643.200 con servicio; 18+."
       }
     ],
-    "evidencia": [],
-    "confianza": "media",
+    "evidencia": [
+      "https://www.publimetro.co/entretenimiento/2026/12/15/gilberto-santa-rosa-regresa-a-colombia-con-la-media-vuelta-fechas-y-precios-de-las-boletas-de-sus-conciertos/"
+    ],
+    "confianza": "alta",
     "estado": "pendiente",
     "detectado": "2026-12-18",
-    "revisado": "2026-12-18",
-    "motivo": "Muy fuera de la ventana de 30 días (sep 2027). Falta leer la ficha de Tuboleta. Retomar en agosto de 2027; no descartar por edad."
+    "revisado": "2026-12-23",
+    "motivo": "Muy fuera de la ventana de 30 días (sep 2027). Falta leer la ficha de Tuboleta. Retomar en agosto de 2027; no descartar por edad. 2026-12-23: Publimetro (15 dic 2026) coincide en fecha, lugar y hora y agrega precios ($120.200–$643.200 con servicio, Tuboleta, 18+). Con dos fuentes independientes recientes sube a confianza alta, pero sigue pendiente porque está muy fuera de la ventana de 30 días. Retomar en agosto de 2027."
   },
   {
     "id": "evento-filarmonica-musica-colombiana-tintal-2026-12-19",
@@ -4251,10 +4271,10 @@
       "https://bogota.gov.co/mi-ciudad/gobierno/2026-12/navidad-en-bogota-2026-conoce-la-programacion-hasta-el-11-de-enero"
     ],
     "confianza": "alta",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-20",
-    "revisado": "2026-12-22",
-    "motivo": "Una sola fuente no oficial y sin cartel. Las páginas de la Alcaldía y de Parche x Bogotá solo dicen que Noches Mágicas va del 16 al 22 dic en varias localidades, sin detalle por parada. Falta el cartel; descartar el 23 dic si no mejora. 2026-12-21: ya hay cartel en Oído en Vivo (sigue siendo una sola fuente no oficial). La búsqueda en la Alcaldía no dio la parada de La Candelaria. Género dudoso (batucada, dueto, son). Descartar el 23 dic si no mejora. 2026-12-22: la Alcaldía confirma fecha, lugar (Parque La Concordia, Cra. 1 # 12C-02) y hora 5:00–7:00 p. m. (Oído en Vivo dice 4:00 p. m.), con inscripción previa; es una novena. El evento es cierto, pero el encaje de género sigue dudoso (cartel de Oído en Vivo: batucada, dueto, son; ninguna fuente oficial habla de champeta). Lo decide el director; descartar el 23 dic."
+    "revisado": "2026-12-23",
+    "motivo": "Una sola fuente no oficial y sin cartel. Las páginas de la Alcaldía y de Parche x Bogotá solo dicen que Noches Mágicas va del 16 al 22 dic en varias localidades, sin detalle por parada. Falta el cartel; descartar el 23 dic si no mejora. 2026-12-21: ya hay cartel en Oído en Vivo (sigue siendo una sola fuente no oficial). La búsqueda en la Alcaldía no dio la parada de La Candelaria. Género dudoso (batucada, dueto, son). Descartar el 23 dic si no mejora. 2026-12-22: la Alcaldía confirma fecha, lugar (Parque La Concordia, Cra. 1 # 12C-02) y hora 5:00–7:00 p. m. (Oído en Vivo dice 4:00 p. m.), con inscripción previa; es una novena. El evento es cierto, pero el encaje de género sigue dudoso (cartel de Oído en Vivo: batucada, dueto, son; ninguna fuente oficial habla de champeta). Lo decide el director; descartar el 23 dic. 2026-12-23: la fecha (22 dic) ya pasó sin que se resolviera el género. Descartado por fecha pasada."
   },
   {
     "id": "evento-navidad-dc-andres-2026-12-24",
@@ -4348,8 +4368,8 @@
     "confianza": "alta",
     "estado": "pendiente",
     "detectado": "2026-12-21",
-    "revisado": "2026-12-21",
-    "motivo": "Fechas, escenarios y cartel oficiales, pero falta la programación por día (qué artista toca cuándo y dónde) y el precio, que la guía necesita para cada evento. Fuera de la ventana: entra el 2027-01-12. Buscar la programación por día a comienzos de enero."
+    "revisado": "2026-12-23",
+    "motivo": "Fechas, escenarios y cartel oficiales, pero falta la programación por día (qué artista toca cuándo y dónde) y el precio, que la guía necesita para cada evento. Fuera de la ventana: entra el 2027-01-12. Buscar la programación por día a comienzos de enero. 2026-12-23: la página de la Alcaldía con el cartel (19 dic 2026) sigue sin programación por día ni precios; falta un artista por anunciar. Sin cambios."
   },
   {
     "id": "evento-gato-e-monte-lolabum-colsubsidio-2027-02-05",
@@ -4386,7 +4406,7 @@
     "id": "evento-hector-nazza-get-down-club-2026-12-26",
     "clase": "evento",
     "nombre": "Héctor Nazza: «Última Bogotá» (Get Down Club)",
-    "hipotesis": "Presentación de Héctor Nazza (champeta urbana) el sáb 26 dic 2026 a las 8:45 p. m. en Get Down Club, Bogotá; boletería en AllTickets.",
+    "hipotesis": "Presentación de Héctor Nazza (cantante caribeño de sonidos afro, champeta urbana y dancehall) el sáb 26 dic 2026 en Get Down Club, Av. Calle 85 #11-53, Zona T; hora 8:45 p. m. según Oído en Vivo.",
     "generos_probables": [
       "champeta",
       "caribe"
@@ -4397,14 +4417,28 @@
         "plataforma": "otro",
         "fecha": "2026-12-22",
         "nota": "Oído en Vivo: «Héctor Nazza Última Bogotá», sáb 26 dic, 8:45 p. m., Get Down Club; Champeta, Urbanas; boletería allticketscol.com/evento/4331. Sin precio visible."
+      },
+      {
+        "url": "https://www.allticketscol.com/evento/4331",
+        "plataforma": "otro",
+        "fecha": "2026-12-23",
+        "nota": "Boletería oficial (All Tickets): «Héctor Nazza en Get Down», 26 dic, Get Down Club, Av. Calle 85 #11-53, Zona T, Bogotá. Sin hora ni precios visibles."
+      },
+      {
+        "url": "https://www.eluniversal.com.co/farandula/2026/12/04/hector-nazza-presenta-aura-su-nuevo-album-musical/",
+        "plataforma": "prensa",
+        "fecha": "2026-12-04",
+        "nota": "El Universal: su álbum «AURA» mezcla afrobeat, dancehall y ritmos urbanos; antes predominaban los sonidos afro. No menciona la fecha de Bogotá."
       }
     ],
-    "evidencia": [],
-    "confianza": "media",
-    "estado": "pendiente",
+    "evidencia": [
+      "https://www.allticketscol.com/evento/4331"
+    ],
+    "confianza": "alta",
+    "estado": "descartado",
     "detectado": "2026-12-22",
-    "revisado": "2026-12-22",
-    "motivo": "Una sola fuente no oficial. No se pudo abrir la ficha de boletería ni la del evento (el permiso de lectura no se respondió a tiempo). La búsqueda no dio la dirección de Get Down Club ni otra fuente. Falta boletería oficial, dirección y precio; también ver si es champeta o urbano. Descartar el 27 dic si no mejora."
+    "revisado": "2026-12-23",
+    "motivo": "Una sola fuente no oficial. No se pudo abrir la ficha de boletería ni la del evento (el permiso de lectura no se respondió a tiempo). La búsqueda no dio la dirección de Get Down Club ni otra fuente. Falta boletería oficial, dirección y precio; también ver si es champeta o urbano. Descartar el 27 dic si no mejora. 2026-12-23: la ficha de boletería oficial (All Tickets) confirma fecha (26 dic), lugar y dirección (Get Down Club, Av. Calle 85 #11-53, Zona T). No publica hora ni precio; la hora 8:45 p. m. viene de Oído en Vivo. Pasa a confirmado por la fuente oficial. Ojo con el género: El Universal (dic 2026) describe su música como afrobeat, dancehall y urbano, y Get Down es un club de la Zona T; solo Oído en Vivo lo etiqueta como champeta. Lo decide el director. 2026-12-23 (director): descartado por género; la fuente de prensa más sólida (El Universal) lo ubica en afrobeat/dancehall/urbano, fuera de los géneros de la guía, y el lugar es un club de la Zona T."
   },
   {
     "id": "marimbea-fieston-marimbero",
