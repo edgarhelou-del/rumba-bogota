@@ -439,8 +439,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-23",
-    "motivo": "Hard Salsa (reciente) + Pulzo (2024, >12 meses). Muy probable; falta una segunda fuente de 2026. 2026-12-09: búsqueda sin fuente nueva de 2026 (solo blog de 2007, Waze y directorios sin fecha). 2026-12-10: búsqueda sin fuente nueva de 2026. 2026-12-11: vota.org (leída) dice que es un local de salsa con ambiente old-school y noches de vinilo, pero sin fecha y con otra dirección (Calle 2 / Cra. 78Q, Fontibón). Sigue sin fuente de 2026 distinta de Hard Salsa. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-13: búsqueda sin fuentes nuevas. 2026-12-15: búsqueda sin fuente nueva de 2026. 2026-12-19: búsqueda sin fuente nueva de 2026. 2026-12-20: búsqueda sin fuentes nuevas. 2026-12-21: búsqueda sin fuentes nuevas. 2026-12-22: búsqueda sin fuentes nuevas. 2026-12-23: búsqueda sin fuentes nuevas."
+    "revisado": "2026-12-24",
+    "motivo": "Hard Salsa (reciente) + Pulzo (2024, >12 meses). Muy probable; falta una segunda fuente de 2026. 2026-12-09: búsqueda sin fuente nueva de 2026 (solo blog de 2007, Waze y directorios sin fecha). 2026-12-10: búsqueda sin fuente nueva de 2026. 2026-12-11: vota.org (leída) dice que es un local de salsa con ambiente old-school y noches de vinilo, pero sin fecha y con otra dirección (Calle 2 / Cra. 78Q, Fontibón). Sigue sin fuente de 2026 distinta de Hard Salsa. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-13: búsqueda sin fuentes nuevas. 2026-12-15: búsqueda sin fuente nueva de 2026. 2026-12-19: búsqueda sin fuente nueva de 2026. 2026-12-20: búsqueda sin fuentes nuevas. 2026-12-21: búsqueda sin fuentes nuevas. 2026-12-22: búsqueda sin fuentes nuevas. 2026-12-23: búsqueda sin fuentes nuevas. 2026-12-24: Búsqueda sin fuentes nuevas de 2026."
   },
   {
     "id": "habana-93",
@@ -999,8 +999,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-23",
-    "motivo": "Existe; falta ver si programa estos géneros con regularidad. 2026-12-23: la Alcaldía anunció un concierto de folclor («Herencias», 7 mar 2026), pero Songkick muestra sobre todo rock e indie y nada próximo. El folclor es ocasional, no programación fija. Sigue pendiente; integrar solo si aparece un evento fechado de estos géneros."
+    "revisado": "2026-12-24",
+    "motivo": "Existe; falta ver si programa estos géneros con regularidad. 2026-12-23: la Alcaldía anunció un concierto de folclor («Herencias», 7 mar 2026), pero Songkick muestra sobre todo rock e indie y nada próximo. El folclor es ocasional, no programación fija. Sigue pendiente; integrar solo si aparece un evento fechado de estos géneros. 2026-12-24: Búsqueda sin programación musical del teatro para dic 2026–ene 2027 (solo teatro: «Ser o no ser», nov 2026)."
   },
   {
     "id": "espacio-kb",
@@ -1046,14 +1046,20 @@
         "plataforma": "otro",
         "fecha": "2026-10",
         "nota": "Sede de la ruta; no se sabe qué artista tocó allí"
+      },
+      {
+        "url": "https://www.candelariatv.com/2026/10/html-b247-bg08090b-panel111419.html",
+        "plataforma": "prensa",
+        "fecha": "2026-12-24",
+        "nota": "Candelaria TV (oct 2026): La Piel Roja aparece como escenario del circuito de cultura urbana de las rutas de música en vivo 24/7 (oct–nov 2026), junto a Meeting House y A Seis Manos. No dice géneros."
       }
     ],
     "evidencia": [],
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-23",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-23: búsqueda sin fuentes nuevas."
+    "revisado": "2026-12-24",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-23: búsqueda sin fuentes nuevas. 2026-12-24: Nueva mención (Candelaria TV, rutas 24/7 oct–nov 2026) que confirma que el lugar programa música en vivo, pero en el circuito de cultura urbana y sin géneros. No sube de nivel."
   },
   {
     "id": "evento-navidad-colombiana-monserrate",
@@ -2200,8 +2206,8 @@
     "confianza": "alta",
     "estado": "confirmado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-22",
-    "motivo": "Pendiente de entrar en la ventana de 30 días (entra el 2026-12-30). 2026-12-13: el calendario de Hard Salsa (leído hoy) sigue listando el 29 ene 2027, 7:30–10:30 p. m., en el Teatro Colsubsidio. 2026-12-14: el 29 ene 2027 queda fuera de la ventana de hoy (14 dic 2026 a 13 ene 2027). Entra el 2026-12-30. Sigue confirmado y a la espera; no se integra todavía. No se pudo releer el calendario de Hard Salsa porque el permiso de la URL no se respondió. 2026-12-15: quehacer.enbogota.app lo pone el 27 ene a las 7:00 a. m., pero sus fechas y horas de Tuboleta salen mal en otros eventos; se mantiene el 29 ene. Reconfirmar al entrar en ventana. 2026-12-16: el calendario de Hard Salsa (copia del 15 dic) mantiene el 29 ene 2027, 7:30 p. m. Sigue fuera de la ventana hasta el 2026-12-30. 2026-12-17: Hard Salsa, leído hoy, mantiene el 29 ene 2027, 7:30 p. m. No se integra porque faltan 43 días y la guía solo publica a 30: entra el 2026-12-30. 2026-12-19: la boletería oficial del Teatro Colsubsidio (leída hoy) mantiene a Luis Enrique el viernes 29 ene 2027 a las 19:30, agotado, y Hard Salsa (leído hoy) da 7:30–10:30 p. m. en Av. El Dorado #25-40. Sigue fuera de la ventana hasta el 2026-12-30. 2026-12-20: la boletería oficial del Teatro Colsubsidio (leída hoy) mantiene a Luis Enrique el viernes 29 ene 2027 a las 19:30, agotado; Hard Salsa (copia del 19 dic) igual, 7:30–10:30 p. m., Av. El Dorado #25-40. Sigue confirmado; entra en la ventana el 2026-12-30. 2026-12-22: el calendario de Hard Salsa (leído hoy) sigue listando a Luis Enrique el 29 ene 2027, 7:30–10:30 p. m., Teatro Colsubsidio. Entra en la ventana el 2026-12-30."
+    "revisado": "2026-12-24",
+    "motivo": "Pendiente de entrar en la ventana de 30 días (entra el 2026-12-30). 2026-12-13: el calendario de Hard Salsa (leído hoy) sigue listando el 29 ene 2027, 7:30–10:30 p. m., en el Teatro Colsubsidio. 2026-12-14: el 29 ene 2027 queda fuera de la ventana de hoy (14 dic 2026 a 13 ene 2027). Entra el 2026-12-30. Sigue confirmado y a la espera; no se integra todavía. No se pudo releer el calendario de Hard Salsa porque el permiso de la URL no se respondió. 2026-12-15: quehacer.enbogota.app lo pone el 27 ene a las 7:00 a. m., pero sus fechas y horas de Tuboleta salen mal en otros eventos; se mantiene el 29 ene. Reconfirmar al entrar en ventana. 2026-12-16: el calendario de Hard Salsa (copia del 15 dic) mantiene el 29 ene 2027, 7:30 p. m. Sigue fuera de la ventana hasta el 2026-12-30. 2026-12-17: Hard Salsa, leído hoy, mantiene el 29 ene 2027, 7:30 p. m. No se integra porque faltan 43 días y la guía solo publica a 30: entra el 2026-12-30. 2026-12-19: la boletería oficial del Teatro Colsubsidio (leída hoy) mantiene a Luis Enrique el viernes 29 ene 2027 a las 19:30, agotado, y Hard Salsa (leído hoy) da 7:30–10:30 p. m. en Av. El Dorado #25-40. Sigue fuera de la ventana hasta el 2026-12-30. 2026-12-20: la boletería oficial del Teatro Colsubsidio (leída hoy) mantiene a Luis Enrique el viernes 29 ene 2027 a las 19:30, agotado; Hard Salsa (copia del 19 dic) igual, 7:30–10:30 p. m., Av. El Dorado #25-40. Sigue confirmado; entra en la ventana el 2026-12-30. 2026-12-22: el calendario de Hard Salsa (leído hoy) sigue listando a Luis Enrique el 29 ene 2027, 7:30–10:30 p. m., Teatro Colsubsidio. Entra en la ventana el 2026-12-30. 2026-12-24: Sigue fuera de la ventana de hoy (hasta el 2027-01-23); entra el 2026-12-30. Sin cambios."
   },
   {
     "id": "surco",
@@ -2740,10 +2746,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-10",
-    "revisado": "2026-12-23",
-    "motivo": "Una mención sin dirección; la búsqueda por nombre no dio resultados en Bogotá (puede estar en la Sabana). Falta ubicación, cuenta propia y saber si encaja en los géneros de la guía. 2026-12-23: la búsqueda por nombre no da resultados en Colombia. Su único evento (11 dic) ya pasó. Descartar mañana (14 días) si no mejora."
+    "revisado": "2026-12-24",
+    "motivo": "Una mención sin dirección; la búsqueda por nombre no dio resultados en Bogotá (puede estar en la Sabana). Falta ubicación, cuenta propia y saber si encaja en los géneros de la guía. 2026-12-23: la búsqueda por nombre no da resultados en Colombia. Su único evento (11 dic) ya pasó. Descartar mañana (14 días) si no mejora. 2026-12-24: Se cumplen 14 días en confianza baja sin fuentes nuevas ni ubicación en Bogotá. Descartado por la regla de los 14 días."
   },
   {
     "id": "evento-salsa-con-letras-ccl-2026-12-12",
@@ -3426,6 +3432,18 @@
         "plataforma": "otro",
         "fecha": "2026-12-22",
         "nota": "Oído en Vivo: «Celebración Reyes 2027», Barrio Egipto, 9 ene (11:00 a. m. y 6:45 p. m.), 10 y 11 ene (11:00 a. m.); etiquetas Popular, Vallenato, Salsa. Sin cartel visible."
+      },
+      {
+        "url": "https://bogota.gov.co/mi-ciudad/gobierno/2026-12/15-artistas-y-agrupaciones-de-la-fiesta-de-reyes-magos-2027-en-bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-24",
+        "nota": "Alcaldía (20 dic 2026): 15 seleccionados, entre ellos Orquesta Son de Ají, Charanga Premiere, Las Perlas del Ritmo y Frankie Rodríguez (tributo a Héctor Lavoe); 9–11 ene 2027, barrio Egipto (Circunvalar con calle 10). Sin horas por artista."
+      },
+      {
+        "url": "https://www.lafm.com.co/entretenimiento/chicha-guarapo-comparsas-fiesta-reyes-magos-candelaria-bogota-420919",
+        "plataforma": "prensa",
+        "fecha": "2026-12-24",
+        "nota": "La FM (21 dic 2026): más de 25 artistas, 11:00 a. m.–8:00 p. m., segunda tarima en la antigua plaza Rumichaca; sin nombres ni programación por día."
       }
     ],
     "evidencia": [
@@ -3435,8 +3453,8 @@
     "confianza": "alta",
     "estado": "pendiente",
     "detectado": "2026-12-15",
-    "revisado": "2026-12-22",
-    "motivo": "Fechas oficiales dentro de la ventana, pero aún no hay cartel, horas ni lugar exacto. Buscar la programación después de las audiciones y en la primera semana de enero. 2026-12-16: las audiciones terminan hoy; la búsqueda no encontró cartel ni horarios de 2027 (solo la convocatoria y los 49 inscritos). Volver a buscar en la última semana de diciembre. 2026-12-18: ya hay horario (11 a. m.–8 p. m.) y punto (Parroquia Nuestra Señora de Egipto, Cra. 2 Este #7-48 según la misma página), pero aún sin cartel. Volver a buscar la primera semana de enero. 2026-12-19: la búsqueda no encontró cartel de 2027 (solo audiciones y páginas de años anteriores). Volver a buscar la primera semana de enero. 2026-12-22: la Alcaldía da horario oficial (9–11 ene 2027, 11:00 a. m.–8:00 p. m., Parroquia Nuestra Señora de Egipto, gratis). Sigue sin cartel por día; Oído en Vivo la etiqueta como popular, vallenato y salsa. Falta saber qué orquestas tocan y a qué hora."
+    "revisado": "2026-12-24",
+    "motivo": "Fechas oficiales dentro de la ventana, pero aún no hay cartel, horas ni lugar exacto. Buscar la programación después de las audiciones y en la primera semana de enero. 2026-12-16: las audiciones terminan hoy; la búsqueda no encontró cartel ni horarios de 2027 (solo la convocatoria y los 49 inscritos). Volver a buscar en la última semana de diciembre. 2026-12-18: ya hay horario (11 a. m.–8 p. m.) y punto (Parroquia Nuestra Señora de Egipto, Cra. 2 Este #7-48 según la misma página), pero aún sin cartel. Volver a buscar la primera semana de enero. 2026-12-19: la búsqueda no encontró cartel de 2027 (solo audiciones y páginas de años anteriores). Volver a buscar la primera semana de enero. 2026-12-22: la Alcaldía da horario oficial (9–11 ene 2027, 11:00 a. m.–8:00 p. m., Parroquia Nuestra Señora de Egipto, gratis). Sigue sin cartel por día; Oído en Vivo la etiqueta como popular, vallenato y salsa. Falta saber qué orquestas tocan y a qué hora. 2026-12-24: Se releyeron la nota de la Alcaldía del 20 dic (15 seleccionados, entre ellos Orquesta Son de Ají, Charanga Premiere, Las Perlas del Ritmo y Frankie Rodríguez con tributo a Héctor Lavoe; sin horas ni tarimas por artista) y La FM (21 dic: más de 25 artistas, 11:00 a. m.–8:00 p. m., segunda tarima en la antigua plaza Rumichaca; sin cartel por día). Oído en Vivo lista nombres de grandes artistas (Gilberto Santa Rosa, Willie Colón, Paola Jara) que ninguna fuente oficial respalda; no se toman en cuenta. Sigue pendiente: falta saber qué artista toca qué día y a qué hora."
   },
   {
     "id": "evento-novenas-titan-plaza-2026-12",
@@ -3513,8 +3531,8 @@
     "confianza": "alta",
     "estado": "confirmado",
     "detectado": "2026-12-16",
-    "revisado": "2026-12-21",
-    "motivo": "Una sola fuente y sin año explícito. Queda un día fuera de la ventana de hoy (hasta el 2027-01-15). Falta la boletería (Fever o Royal Center) y saber si es son cubano o jazz. 2026-12-17: Fever (boletería) lo lista en Royal Center del 16 ene al 4 abr, desde COP 70.000, sin horas ni año visible. El 16 de enero ya entra en la ventana. Solo falta saber si la música es son cubano o jazz: Fever no lo dice. No se confirma por género. 2026-12-19: no se revisó hoy; la agenda de Songkick para Bogotá no lo lista. Sigue sin saberse si es son cubano o jazz. 2026-12-20: la página de Fever no se pudo leer (permiso no respondido). Sigue sin saberse si es son cubano o jazz. 2026-12-21: el género se resolvió con las fichas de Fever del mismo espectáculo en otras ciudades (Boston y Barcelona): son, bolero y salsa cubana. Fecha y lugar en Bogotá: Fever (boletería del productor) y Eventario coinciden (16 ene, Royal Center). Confirmado, con la salvedad de que la ficha de Bogotá no se pudo leer completa (permiso no respondido) y el repertorio viene de las otras ciudades. Sin artistas nombrados."
+    "revisado": "2026-12-24",
+    "motivo": "Una sola fuente y sin año explícito. Queda un día fuera de la ventana de hoy (hasta el 2027-01-15). Falta la boletería (Fever o Royal Center) y saber si es son cubano o jazz. 2026-12-17: Fever (boletería) lo lista en Royal Center del 16 ene al 4 abr, desde COP 70.000, sin horas ni año visible. El 16 de enero ya entra en la ventana. Solo falta saber si la música es son cubano o jazz: Fever no lo dice. No se confirma por género. 2026-12-19: no se revisó hoy; la agenda de Songkick para Bogotá no lo lista. Sigue sin saberse si es son cubano o jazz. 2026-12-20: la página de Fever no se pudo leer (permiso no respondido). Sigue sin saberse si es son cubano o jazz. 2026-12-21: el género se resolvió con las fichas de Fever del mismo espectáculo en otras ciudades (Boston y Barcelona): son, bolero y salsa cubana. Fecha y lugar en Bogotá: Fever (boletería del productor) y Eventario coinciden (16 ene, Royal Center). Confirmado, con la salvedad de que la ficha de Bogotá no se pudo leer completa (permiso no respondido) y el repertorio viene de las otras ciudades. Sin artistas nombrados. 2026-12-24: El 16 ene 2027 ya está dentro de la ventana de hoy (24 dic a 23 ene) y sigue confirmado sin integrar: pasarlo al backend. No se releyó Fever hoy."
   },
   {
     "id": "evento-son-cubano-brewpub-2026-12-17",
@@ -4103,8 +4121,8 @@
     "confianza": "alta",
     "estado": "confirmado",
     "detectado": "2026-12-19",
-    "revisado": "2026-12-21",
-    "motivo": "El evento existe (boletería oficial), pero no se sabe si es concierto bailable o un show escénico o de humor; la búsqueda no dio descripción. Fuera de la ventana: entra el 2026-12-31. 2026-12-20: la boletería oficial (leída hoy) mantiene «Beto Villa Carnaval de Barranquilla» el sáb 30 ene 2027 a las 19:30, a la venta. El resumen de la página lo asocia con música de carnaval del Caribe, pero no queda claro si es concierto bailable o show escénico; la búsqueda no dio descripción de prensa. Sigue en media. Entra en la ventana el 2026-12-31. 2026-12-21: la ficha oficial (leída hoy) lo describe como recorrido por la música tradicional del carnaval, para cantar y bailar: género caribe. Confirmado. Fuera de la ventana: entra el 2026-12-31. No integrar antes. Falta el precio."
+    "revisado": "2026-12-24",
+    "motivo": "El evento existe (boletería oficial), pero no se sabe si es concierto bailable o un show escénico o de humor; la búsqueda no dio descripción. Fuera de la ventana: entra el 2026-12-31. 2026-12-20: la boletería oficial (leída hoy) mantiene «Beto Villa Carnaval de Barranquilla» el sáb 30 ene 2027 a las 19:30, a la venta. El resumen de la página lo asocia con música de carnaval del Caribe, pero no queda claro si es concierto bailable o show escénico; la búsqueda no dio descripción de prensa. Sigue en media. Entra en la ventana el 2026-12-31. 2026-12-21: la ficha oficial (leída hoy) lo describe como recorrido por la música tradicional del carnaval, para cantar y bailar: género caribe. Confirmado. Fuera de la ventana: entra el 2026-12-31. No integrar antes. Falta el precio. 2026-12-24: Sigue fuera de la ventana de hoy (hasta el 2027-01-23); entra el 2026-12-31. Sin cambios."
   },
   {
     "id": "evento-novenas-pilona-mokana-2026-12-20",
@@ -4368,8 +4386,8 @@
     "confianza": "alta",
     "estado": "pendiente",
     "detectado": "2026-12-21",
-    "revisado": "2026-12-23",
-    "motivo": "Fechas, escenarios y cartel oficiales, pero falta la programación por día (qué artista toca cuándo y dónde) y el precio, que la guía necesita para cada evento. Fuera de la ventana: entra el 2027-01-12. Buscar la programación por día a comienzos de enero. 2026-12-23: la página de la Alcaldía con el cartel (19 dic 2026) sigue sin programación por día ni precios; falta un artista por anunciar. Sin cambios."
+    "revisado": "2026-12-24",
+    "motivo": "Fechas, escenarios y cartel oficiales, pero falta la programación por día (qué artista toca cuándo y dónde) y el precio, que la guía necesita para cada evento. Fuera de la ventana: entra el 2027-01-12. Buscar la programación por día a comienzos de enero. 2026-12-23: la página de la Alcaldía con el cartel (19 dic 2026) sigue sin programación por día ni precios; falta un artista por anunciar. Sin cambios. 2026-12-24: Sin novedades; sigue sin programación por día. Entra en la ventana el 2027-01-12."
   },
   {
     "id": "evento-gato-e-monte-lolabum-colsubsidio-2027-02-05",
@@ -4470,5 +4488,145 @@
     "detectado": "2026-12-22",
     "revisado": "2026-12-22",
     "motivo": "Es un productor, no un lugar. La primera fecha de 2027 (13 mar) está muy fuera de la ventana y sin lugar. Retomar a mediados de febrero de 2027; no descartar por edad. Tambora Records podría ser una sala candidata si programa en público."
+  },
+  {
+    "id": "evento-nick-salas-galeria-cafe-libro-2026-12-26",
+    "clase": "evento",
+    "nombre": "Nick Salas Orquesta (Galería Café Libro Parque 93)",
+    "hipotesis": "Nick Salas Orquesta (salsa) toca el sábado 26 dic 2026 a las 10:30 p. m. en Galería Café Libro Parque 93 (Cra 11A # 93-42), lugar ya incluido en la guía.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-24",
+        "nota": "Oído en Vivo: «Nick Salas Orquesta», sáb 26 dic, 10:30 p. m., Galería Café Libro Bar Restaurante; salsa; sin precio."
+      },
+      {
+        "url": "https://www.salsavida.com/es/event/colombia/bogota/nick-salas-orquesta-at-galeria-cafe-libro-parque-93/",
+        "plataforma": "otro",
+        "fecha": "2026-12-24",
+        "nota": "SalsaVida (copia del 19 dic): la misma orquesta en Parque 93 el 10 y 12 dic 2026 a las 10:30 p. m. (cover $20.000–$25.000 + consumo mínimo $70.000). No lista el 26 dic."
+      }
+    ],
+    "evidencia": [
+      "https://oidoenvivo.com/ciudad/bogota"
+    ],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-24",
+    "revisado": "2026-12-24",
+    "motivo": "Una sola fuente no oficial para la fecha del 26 dic. No se pudo leer la web oficial (galeriacafelibro.com.co; permiso no respondido). Falta confirmación en la agenda o redes de Galería Café Libro, la sede exacta y el precio."
+  },
+  {
+    "id": "evento-expresividad-de-cuba-galeria-cafe-libro-2027-01-02",
+    "clase": "evento",
+    "nombre": "«La expresividad de Cuba» (Galería Café Libro)",
+    "hipotesis": "Noche de salsa / son cubano «La expresividad de Cuba» el sábado 2 ene 2027 a las 10:30 p. m. en Galería Café Libro (probablemente Parque 93).",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-24",
+        "nota": "Oído en Vivo: «La expresividad de Cuba», sáb 2 ene 2027, 10:30 p. m., Galería Café Libro Bar Restaurante; salsa; sin artista ni precio."
+      }
+    ],
+    "evidencia": [
+      "https://oidoenvivo.com/ciudad/bogota"
+    ],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-24",
+    "revisado": "2026-12-24",
+    "motivo": "Una sola fuente no oficial, sin artista, sede exacta ni precio. La búsqueda por el título no dio resultados. Buscar en la agenda oficial de Galería Café Libro y en SalsaVida."
+  },
+  {
+    "id": "evento-zafra-orquesta-galeria-cafe-libro-2027-01-09",
+    "clase": "evento",
+    "nombre": "Zafra Orquesta (Galería Café Libro)",
+    "hipotesis": "Zafra Orquesta (salsa) toca el sábado 9 ene 2027 a las 10:30 p. m. en Galería Café Libro (probablemente Parque 93).",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-24",
+        "nota": "Oído en Vivo: «Zafra Orquesta», sáb 9 ene 2027, 10:30 p. m., Galería Café Libro Bar Restaurante; salsa; sin precio."
+      }
+    ],
+    "evidencia": [
+      "https://oidoenvivo.com/ciudad/bogota"
+    ],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-24",
+    "revisado": "2026-12-24",
+    "motivo": "Una sola fuente no oficial; la búsqueda no dio otra. Falta la agenda oficial de Galería Café Libro, la sede y el precio."
+  },
+  {
+    "id": "evento-corraleros-plaza-de-andres-el-retiro-2026-12-31",
+    "clase": "evento",
+    "nombre": "San Silvestre con Los Típicos Corraleros de Majagual (La Plaza de Andrés, C.C. El Retiro)",
+    "hipotesis": "Fiesta de San Silvestre el jueves 31 dic 2026 a las 7:00 p. m. en La Plaza de Andrés (centro comercial El Retiro, zona T) con Los Típicos Corraleros de Majagual (cumbia, porro y música tropical del Caribe). Es un espacio distinto de Andrés D.C., aunque es de la misma casa.",
+    "generos_probables": [
+      "cumbia",
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2026-12-24",
+        "nota": "Oído en Vivo: «San Silvestre en la Plaza de Andrés C.C. El Retiro», jue 31 dic, 7:00 p. m., Los Típicos Corraleros de Majagual; tropical; sin precio."
+      },
+      {
+        "url": "https://colombiamove.com/eventos/fin-de-ano-con-los-corraleros-de-majagual-e5cd5b12",
+        "plataforma": "otro",
+        "fecha": "2026-12-24",
+        "nota": "Colombia Move: «Fin de año con Los Corraleros de Majagual», 26 dic 2026, Teatro Santander, Bucaramanga. Es otra fecha y otra ciudad; solo muestra que la agrupación está de gira de fin de año."
+      }
+    ],
+    "evidencia": [
+      "https://oidoenvivo.com/ciudad/bogota"
+    ],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-24",
+    "revisado": "2026-12-24",
+    "motivo": "Una sola fuente no oficial para Bogotá. Visit Bogotá y Revista DC no la mencionan. Falta una fuente de Andrés Carne de Res (web, redes o boletería), la dirección exacta y el precio."
+  },
+  {
+    "id": "fatima-hostel",
+    "clase": "lugar",
+    "nombre": "Fátima Hostel (La Candelaria)",
+    "hipotesis": "Hostal cultural en La Candelaria con música en vivo; fue escenario del circuito de La Candelaria en las rutas de música en vivo 24/7 (oct–nov 2026). No se sabe si programa salsa, cumbia o folclor.",
+    "generos_probables": [],
+    "senales": [
+      {
+        "url": "https://www.candelariatv.com/2026/10/html-b247-bg08090b-panel111419.html",
+        "plataforma": "prensa",
+        "fecha": "2026-12-24",
+        "nota": "Candelaria TV (oct 2026): Fátima Hostel, escenario del circuito 07 (música en vivo en el centro histórico) de las rutas 24/7."
+      },
+      {
+        "url": "https://www.hostelworld.com/hostels/p/269171/fatima-cultural-hostel-and-live-music/",
+        "plataforma": "otro",
+        "fecha": "2026-12-24",
+        "nota": "Hostelworld (solo el título en el buscador): «Fatima Cultural Hostel and Live Music». No se leyó la ficha."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-24",
+    "revisado": "2026-12-24",
+    "motivo": "Es un hostal con música en vivo ocasional, como Botánico Hostel. No hay géneros ni programación fija. Descartar el 2027-01-07 si no aparece programación de los géneros de la guía."
   }
 ]

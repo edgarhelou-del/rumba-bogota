@@ -1,39 +1,6 @@
 {
-  "actualizado": "2026-12-23T10:04:25-05:00",
+  "actualizado": "2026-12-24T10:06:28-05:00",
   "eventos": [
-    {
-      "id": "planetario-de-bogota-2026-12-23-pico-tropico",
-      "bar_id": "planetario-de-bogota",
-      "fecha": "2026-12-23",
-      "hora": "18:00",
-      "titulo": "Picó Trópico: show inmersivo 360° de cumbia y sonidos tropicales (audiovisual)",
-      "artista": null,
-      "genero": "cumbia",
-      "precio": null,
-      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/show-inmersivo-pico-tropico-en-planetario-de-bogota-diciembre-2026"
-    },
-    {
-      "id": "cumbia-house-2026-12-23-ultima-fiesta-del-ano",
-      "bar_id": "cumbia-house",
-      "fecha": "2026-12-23",
-      "hora": null,
-      "titulo": "La última fiesta del año",
-      "artista": null,
-      "genero": "cumbia",
-      "precio": "$35.000 (cover agotado en la web)",
-      "fuente": "https://cumbiahouse.com/eventos/la-ultima-fiesta-del-ano-2026/"
-    },
-    {
-      "id": "plaza-fundacional-fontibon-2026-12-23-novena-olimpica",
-      "bar_id": "plaza-fundacional-fontibon",
-      "fecha": "2026-12-23",
-      "hora": null,
-      "titulo": "Novena Olímpica: cierre con concierto gratuito",
-      "artista": "Afrosound, Los Alfa 8, Chakal del Sur, Yo Me Llamo Sergio Vargas",
-      "genero": "cumbia",
-      "precio": "Entrada libre",
-      "fuente": "https://olimpicastereo.com.co/secciones/noticias/novenas-olimpica-2026-fechas-horarios-lugares-y-artistas-que-estaran-en-bogota-y-soacha"
-    },
     {
       "id": "andres-dc-2026-12-24-navidad-los-tupamaros",
       "bar_id": "andres-dc",
@@ -57,17 +24,6 @@
       "fuente": "https://www.salsavida.com/?p=111813"
     },
     {
-      "id": "planetario-de-bogota-2026-12-26-pico-tropico",
-      "bar_id": "planetario-de-bogota",
-      "fecha": "2026-12-26",
-      "hora": "19:00",
-      "titulo": "Picó Trópico: show inmersivo 360° de cumbia y sonidos tropicales (audiovisual)",
-      "artista": null,
-      "genero": "cumbia",
-      "precio": null,
-      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/show-inmersivo-pico-tropico-en-planetario-de-bogota-diciembre-2026"
-    },
-    {
       "id": "mulenze-2026-12-26-golazo-salsero",
       "bar_id": "mulenze",
       "fecha": "2026-12-26",
@@ -77,17 +33,6 @@
       "genero": "salsa",
       "precio": "Desde $30.000",
       "fuente": "https://dancetomic.com/eventos/bogota/golazo-salsero-mulenze-18504"
-    },
-    {
-      "id": "planetario-de-bogota-2026-12-30-pico-tropico",
-      "bar_id": "planetario-de-bogota",
-      "fecha": "2026-12-30",
-      "hora": "18:00",
-      "titulo": "Picó Trópico: show inmersivo 360° de cumbia y sonidos tropicales (audiovisual)",
-      "artista": null,
-      "genero": "cumbia",
-      "precio": null,
-      "fuente": "https://bogota.gov.co/que-hacer/cultura/2026-12/show-inmersivo-pico-tropico-en-planetario-de-bogota-diciembre-2026"
     },
     {
       "id": "andres-dc-2026-12-30-los-hispanos",
