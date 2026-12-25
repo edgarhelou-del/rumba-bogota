@@ -1,28 +1,6 @@
 {
-  "actualizado": "2026-12-24T10:06:28-05:00",
+  "actualizado": "2026-12-25T10:06:13-05:00",
   "eventos": [
-    {
-      "id": "andres-dc-2026-12-24-navidad-los-tupamaros",
-      "bar_id": "andres-dc",
-      "fecha": "2026-12-24",
-      "hora": "19:00",
-      "titulo": "Noche de Navidad con Los Tupamaros",
-      "artista": "Los Tupamaros",
-      "genero": "cumbia",
-      "precio": null,
-      "fuente": "https://oidoenvivo.com/ciudad/bogota"
-    },
-    {
-      "id": "galeria-cafe-libro-parque-93-2026-12-24-fiesta-navidena",
-      "bar_id": "galeria-cafe-libro-parque-93",
-      "fecha": "2026-12-24",
-      "hora": "22:30",
-      "titulo": "Fiesta Navideña",
-      "artista": "Punto Baré Orquesta",
-      "genero": "salsa",
-      "precio": "$43.000 solo baile | $260.000 con cena",
-      "fuente": "https://www.salsavida.com/?p=111813"
-    },
     {
       "id": "mulenze-2026-12-26-golazo-salsero",
       "bar_id": "mulenze",

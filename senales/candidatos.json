@@ -2206,8 +2206,8 @@
     "confianza": "alta",
     "estado": "confirmado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-24",
-    "motivo": "Pendiente de entrar en la ventana de 30 días (entra el 2026-12-30). 2026-12-13: el calendario de Hard Salsa (leído hoy) sigue listando el 29 ene 2027, 7:30–10:30 p. m., en el Teatro Colsubsidio. 2026-12-14: el 29 ene 2027 queda fuera de la ventana de hoy (14 dic 2026 a 13 ene 2027). Entra el 2026-12-30. Sigue confirmado y a la espera; no se integra todavía. No se pudo releer el calendario de Hard Salsa porque el permiso de la URL no se respondió. 2026-12-15: quehacer.enbogota.app lo pone el 27 ene a las 7:00 a. m., pero sus fechas y horas de Tuboleta salen mal en otros eventos; se mantiene el 29 ene. Reconfirmar al entrar en ventana. 2026-12-16: el calendario de Hard Salsa (copia del 15 dic) mantiene el 29 ene 2027, 7:30 p. m. Sigue fuera de la ventana hasta el 2026-12-30. 2026-12-17: Hard Salsa, leído hoy, mantiene el 29 ene 2027, 7:30 p. m. No se integra porque faltan 43 días y la guía solo publica a 30: entra el 2026-12-30. 2026-12-19: la boletería oficial del Teatro Colsubsidio (leída hoy) mantiene a Luis Enrique el viernes 29 ene 2027 a las 19:30, agotado, y Hard Salsa (leído hoy) da 7:30–10:30 p. m. en Av. El Dorado #25-40. Sigue fuera de la ventana hasta el 2026-12-30. 2026-12-20: la boletería oficial del Teatro Colsubsidio (leída hoy) mantiene a Luis Enrique el viernes 29 ene 2027 a las 19:30, agotado; Hard Salsa (copia del 19 dic) igual, 7:30–10:30 p. m., Av. El Dorado #25-40. Sigue confirmado; entra en la ventana el 2026-12-30. 2026-12-22: el calendario de Hard Salsa (leído hoy) sigue listando a Luis Enrique el 29 ene 2027, 7:30–10:30 p. m., Teatro Colsubsidio. Entra en la ventana el 2026-12-30. 2026-12-24: Sigue fuera de la ventana de hoy (hasta el 2027-01-23); entra el 2026-12-30. Sin cambios."
+    "revisado": "2026-12-25",
+    "motivo": "Pendiente de entrar en la ventana de 30 días (entra el 2026-12-30). 2026-12-13: el calendario de Hard Salsa (leído hoy) sigue listando el 29 ene 2027, 7:30–10:30 p. m., en el Teatro Colsubsidio. 2026-12-14: el 29 ene 2027 queda fuera de la ventana de hoy (14 dic 2026 a 13 ene 2027). Entra el 2026-12-30. Sigue confirmado y a la espera; no se integra todavía. No se pudo releer el calendario de Hard Salsa porque el permiso de la URL no se respondió. 2026-12-15: quehacer.enbogota.app lo pone el 27 ene a las 7:00 a. m., pero sus fechas y horas de Tuboleta salen mal en otros eventos; se mantiene el 29 ene. Reconfirmar al entrar en ventana. 2026-12-16: el calendario de Hard Salsa (copia del 15 dic) mantiene el 29 ene 2027, 7:30 p. m. Sigue fuera de la ventana hasta el 2026-12-30. 2026-12-17: Hard Salsa, leído hoy, mantiene el 29 ene 2027, 7:30 p. m. No se integra porque faltan 43 días y la guía solo publica a 30: entra el 2026-12-30. 2026-12-19: la boletería oficial del Teatro Colsubsidio (leída hoy) mantiene a Luis Enrique el viernes 29 ene 2027 a las 19:30, agotado, y Hard Salsa (leído hoy) da 7:30–10:30 p. m. en Av. El Dorado #25-40. Sigue fuera de la ventana hasta el 2026-12-30. 2026-12-20: la boletería oficial del Teatro Colsubsidio (leída hoy) mantiene a Luis Enrique el viernes 29 ene 2027 a las 19:30, agotado; Hard Salsa (copia del 19 dic) igual, 7:30–10:30 p. m., Av. El Dorado #25-40. Sigue confirmado; entra en la ventana el 2026-12-30. 2026-12-22: el calendario de Hard Salsa (leído hoy) sigue listando a Luis Enrique el 29 ene 2027, 7:30–10:30 p. m., Teatro Colsubsidio. Entra en la ventana el 2026-12-30. 2026-12-24: Sigue fuera de la ventana de hoy (hasta el 2027-01-23); entra el 2026-12-30. Sin cambios. 2026-12-25: No se pudo releer la boletería del Teatro Colsubsidio (permiso no respondido). El calendario de Hard Salsa (leído hoy) mantiene el 29 ene 2027, 7:30-10:30 p. m., en el Teatro Colsubsidio. Entra en la ventana el 2026-12-30."
   },
   {
     "id": "surco",
@@ -3448,13 +3448,14 @@
     ],
     "evidencia": [
       "https://bogota.gov.co/mi-ciudad/gobierno/2026-11/consulta-ya-los-resultados-de-la-fiesta-de-reyes-2027-en-bogota",
-      "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/audiciones-para-fiesta-de-reyes-magos-y-epifania-2027-en-la-candelaria"
+      "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/audiciones-para-fiesta-de-reyes-magos-y-epifania-2027-en-la-candelaria",
+      "https://bogota.gov.co/mi-ciudad/gobierno/2026-12/fiesta-de-reyes-magos-2027-en-bogota-2026-fechas-y-programacion"
     ],
     "confianza": "alta",
     "estado": "pendiente",
     "detectado": "2026-12-15",
-    "revisado": "2026-12-24",
-    "motivo": "Fechas oficiales dentro de la ventana, pero aún no hay cartel, horas ni lugar exacto. Buscar la programación después de las audiciones y en la primera semana de enero. 2026-12-16: las audiciones terminan hoy; la búsqueda no encontró cartel ni horarios de 2027 (solo la convocatoria y los 49 inscritos). Volver a buscar en la última semana de diciembre. 2026-12-18: ya hay horario (11 a. m.–8 p. m.) y punto (Parroquia Nuestra Señora de Egipto, Cra. 2 Este #7-48 según la misma página), pero aún sin cartel. Volver a buscar la primera semana de enero. 2026-12-19: la búsqueda no encontró cartel de 2027 (solo audiciones y páginas de años anteriores). Volver a buscar la primera semana de enero. 2026-12-22: la Alcaldía da horario oficial (9–11 ene 2027, 11:00 a. m.–8:00 p. m., Parroquia Nuestra Señora de Egipto, gratis). Sigue sin cartel por día; Oído en Vivo la etiqueta como popular, vallenato y salsa. Falta saber qué orquestas tocan y a qué hora. 2026-12-24: Se releyeron la nota de la Alcaldía del 20 dic (15 seleccionados, entre ellos Orquesta Son de Ají, Charanga Premiere, Las Perlas del Ritmo y Frankie Rodríguez con tributo a Héctor Lavoe; sin horas ni tarimas por artista) y La FM (21 dic: más de 25 artistas, 11:00 a. m.–8:00 p. m., segunda tarima en la antigua plaza Rumichaca; sin cartel por día). Oído en Vivo lista nombres de grandes artistas (Gilberto Santa Rosa, Willie Colón, Paola Jara) que ninguna fuente oficial respalda; no se toman en cuenta. Sigue pendiente: falta saber qué artista toca qué día y a qué hora."
+    "revisado": "2026-12-25",
+    "motivo": "Fechas oficiales dentro de la ventana, pero aún no hay cartel, horas ni lugar exacto. Buscar la programación después de las audiciones y en la primera semana de enero. 2026-12-16: las audiciones terminan hoy; la búsqueda no encontró cartel ni horarios de 2027 (solo la convocatoria y los 49 inscritos). Volver a buscar en la última semana de diciembre. 2026-12-18: ya hay horario (11 a. m.–8 p. m.) y punto (Parroquia Nuestra Señora de Egipto, Cra. 2 Este #7-48 según la misma página), pero aún sin cartel. Volver a buscar la primera semana de enero. 2026-12-19: la búsqueda no encontró cartel de 2027 (solo audiciones y páginas de años anteriores). Volver a buscar la primera semana de enero. 2026-12-22: la Alcaldía da horario oficial (9–11 ene 2027, 11:00 a. m.–8:00 p. m., Parroquia Nuestra Señora de Egipto, gratis). Sigue sin cartel por día; Oído en Vivo la etiqueta como popular, vallenato y salsa. Falta saber qué orquestas tocan y a qué hora. 2026-12-24: Se releyeron la nota de la Alcaldía del 20 dic (15 seleccionados, entre ellos Orquesta Son de Ají, Charanga Premiere, Las Perlas del Ritmo y Frankie Rodríguez con tributo a Héctor Lavoe; sin horas ni tarimas por artista) y La FM (21 dic: más de 25 artistas, 11:00 a. m.–8:00 p. m., segunda tarima en la antigua plaza Rumichaca; sin cartel por día). Oído en Vivo lista nombres de grandes artistas (Gilberto Santa Rosa, Willie Colón, Paola Jara) que ninguna fuente oficial respalda; no se toman en cuenta. Sigue pendiente: falta saber qué artista toca qué día y a qué hora. 2026-12-25: Nueva página oficial (https://bogota.gov.co/mi-ciudad/gobierno/2026-12/fiesta-de-reyes-magos-2027-en-bogota-2026-fechas-y-programacion, 23 dic 2026): 9-11 ene 2027, 11 a. m.-8 p. m., Parroquia Nuestra Señora de Egipto y alrededores, más de 25 artistas locales, distritales y nacionales, comparsas y unos 170 puestos de chicha y comida; entrada libre (según la guía de enero de la Alcaldía). No nombra artistas ni géneros. Oído en Vivo publica un «elenco» con Gilberto Santa Rosa y Willie Colón que no aparece en ninguna fuente oficial: no es fiable y no se usa. Sigue pendiente por falta de cartel; buscar del 4 al 8 de enero."
   },
   {
     "id": "evento-novenas-titan-plaza-2026-12",
@@ -4386,8 +4387,8 @@
     "confianza": "alta",
     "estado": "pendiente",
     "detectado": "2026-12-21",
-    "revisado": "2026-12-24",
-    "motivo": "Fechas, escenarios y cartel oficiales, pero falta la programación por día (qué artista toca cuándo y dónde) y el precio, que la guía necesita para cada evento. Fuera de la ventana: entra el 2027-01-12. Buscar la programación por día a comienzos de enero. 2026-12-23: la página de la Alcaldía con el cartel (19 dic 2026) sigue sin programación por día ni precios; falta un artista por anunciar. Sin cambios. 2026-12-24: Sin novedades; sigue sin programación por día. Entra en la ventana el 2027-01-12."
+    "revisado": "2026-12-25",
+    "motivo": "Fechas, escenarios y cartel oficiales, pero falta la programación por día (qué artista toca cuándo y dónde) y el precio, que la guía necesita para cada evento. Fuera de la ventana: entra el 2027-01-12. Buscar la programación por día a comienzos de enero. 2026-12-23: la página de la Alcaldía con el cartel (19 dic 2026) sigue sin programación por día ni precios; falta un artista por anunciar. Sin cambios. 2026-12-24: Sin novedades; sigue sin programación por día. Entra en la ventana el 2027-01-12. 2026-12-25: Sin novedades: SalsaVida lo lista del 11 al 14 feb, sin programación por día. Entra en la ventana el 2027-01-12."
   },
   {
     "id": "evento-gato-e-monte-lolabum-colsubsidio-2027-02-05",
@@ -4509,6 +4510,12 @@
         "plataforma": "otro",
         "fecha": "2026-12-24",
         "nota": "SalsaVida (copia del 19 dic): la misma orquesta en Parque 93 el 10 y 12 dic 2026 a las 10:30 p. m. (cover $20.000–$25.000 + consumo mínimo $70.000). No lista el 26 dic."
+      },
+      {
+        "url": "https://www.salsavida.com/es/event/colombia/bogota/nick-salas-orquesta-at-galeria-cafe-libro-parque-93/",
+        "plataforma": "otro",
+        "fecha": "2026-12-25",
+        "nota": "Temporada de Nick Salas en GCL Parque 93: 3, 10 y 12 dic 2026, 10:30 p. m.; precios 20.000-25.000. No menciona el 26 dic."
       }
     ],
     "evidencia": [
@@ -4517,8 +4524,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-24",
-    "revisado": "2026-12-24",
-    "motivo": "Una sola fuente no oficial para la fecha del 26 dic. No se pudo leer la web oficial (galeriacafelibro.com.co; permiso no respondido). Falta confirmación en la agenda o redes de Galería Café Libro, la sede exacta y el precio."
+    "revisado": "2026-12-25",
+    "motivo": "Una sola fuente no oficial para la fecha del 26 dic. No se pudo leer la web oficial (galeriacafelibro.com.co; permiso no respondido). Falta confirmación en la agenda o redes de Galería Café Libro, la sede exacta y el precio. 2026-12-25: SalsaVida (https://www.salsavida.com/es/event/colombia/bogota/nick-salas-orquesta-at-galeria-cafe-libro-parque-93/) confirma que Nick Salas Orquesta tiene temporada en Galería Café Libro Parque 93 (Cra 11A #93-42, 10:30 p. m.; COP 20.000-25.000 + consumo mínimo), pero solo nombra el 3, 10 y 12 de diciembre, no el 26. La web oficial (galeriacafelibro.com.co) está bloqueada por la red y la ficha PULEP no se pudo abrir (permiso no respondido). Sigue en media. Descartar el 27 dic si no aparece fuente para el 26."
   },
   {
     "id": "evento-expresividad-de-cuba-galeria-cafe-libro-2027-01-02",
@@ -4542,8 +4549,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-24",
-    "revisado": "2026-12-24",
-    "motivo": "Una sola fuente no oficial, sin artista, sede exacta ni precio. La búsqueda por el título no dio resultados. Buscar en la agenda oficial de Galería Café Libro y en SalsaVida."
+    "revisado": "2026-12-25",
+    "motivo": "Una sola fuente no oficial, sin artista, sede exacta ni precio. La búsqueda por el título no dio resultados. Buscar en la agenda oficial de Galería Café Libro y en SalsaVida. 2026-12-25: Oído en Vivo (leído hoy) mantiene la fecha y la hora (10:30 p. m.). SalsaVida no la lista y la búsqueda no dio otra fuente; la web oficial de Galería Café Libro está bloqueada por la red. Sigue en media."
   },
   {
     "id": "evento-zafra-orquesta-galeria-cafe-libro-2027-01-09",
@@ -4567,8 +4574,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-24",
-    "revisado": "2026-12-24",
-    "motivo": "Una sola fuente no oficial; la búsqueda no dio otra. Falta la agenda oficial de Galería Café Libro, la sede y el precio."
+    "revisado": "2026-12-25",
+    "motivo": "Una sola fuente no oficial; la búsqueda no dio otra. Falta la agenda oficial de Galería Café Libro, la sede y el precio. 2026-12-25: Oído en Vivo (leído hoy) mantiene la fecha y la hora (10:30 p. m.). SalsaVida no la lista y la búsqueda no dio otra fuente; la web oficial de Galería Café Libro está bloqueada por la red. Sigue en media."
   },
   {
     "id": "evento-corraleros-plaza-de-andres-el-retiro-2026-12-31",
@@ -4599,8 +4606,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-24",
-    "revisado": "2026-12-24",
-    "motivo": "Una sola fuente no oficial para Bogotá. Visit Bogotá y Revista DC no la mencionan. Falta una fuente de Andrés Carne de Res (web, redes o boletería), la dirección exacta y el precio."
+    "revisado": "2026-12-25",
+    "motivo": "Una sola fuente no oficial para Bogotá. Visit Bogotá y Revista DC no la mencionan. Falta una fuente de Andrés Carne de Res (web, redes o boletería), la dirección exacta y el precio. 2026-12-25: Oído en Vivo (leído hoy) la mantiene: 31 dic, 7:00 p. m., Tropical. La búsqueda no encontró fuente de Andrés Carne de Res ni de prensa. Sigue en media; si no aparece fuente oficial antes del 31, descartar."
   },
   {
     "id": "fatima-hostel",
@@ -4628,5 +4635,36 @@
     "detectado": "2026-12-24",
     "revisado": "2026-12-24",
     "motivo": "Es un hostal con música en vivo ocasional, como Botánico Hostel. No hay géneros ni programación fija. Descartar el 2027-01-07 si no aparece programación de los géneros de la guía."
+  },
+  {
+    "id": "evento-hamilton-movistar-arena-2027-04-03",
+    "clase": "evento",
+    "nombre": "Hamilton en el Movistar Arena",
+    "hipotesis": "Concierto de Hamilton (cartagenero; sonidos afrocaribeños y afrobeats, cercano a la champeta urbana) el sábado 3 abr 2027 a las 8:00 p. m. en el Movistar Arena; boletas en Tuboleta de COP 89.000 a 350.000 sin servicio.",
+    "generos_probables": [
+      "champeta"
+    ],
+    "senales": [
+      {
+        "url": "https://www.parchexbogota.com/planes-gratis-diciembre-2026-bogota/",
+        "plataforma": "prensa",
+        "fecha": "2026-12-25",
+        "nota": "La barra lateral menciona a Hamilton el 3 abr 2027 (dice El Corazón de Bogotá Arena)."
+      },
+      {
+        "url": "https://www.noticiasrcn.com/tendencias/hamilton-anuncia-su-primer-movistar-arena-en-bogota-fecha-y-precios-de-las-boletas-1066734",
+        "plataforma": "prensa",
+        "fecha": "2026-12-25",
+        "nota": "Noticias RCN (30 sep 2026): 3 abr 2027, 8:00 p. m., Movistar Arena, precios en Tuboleta; lo describe como afrobeats y música urbana, sin mencionar champeta."
+      }
+    ],
+    "evidencia": [
+      "https://www.noticiasrcn.com/tendencias/hamilton-anuncia-su-primer-movistar-arena-en-bogota-fecha-y-precios-de-las-boletas-1066734"
+    ],
+    "confianza": "media",
+    "estado": "pendiente",
+    "detectado": "2026-12-25",
+    "revisado": "2026-12-25",
+    "motivo": "Muy fuera de la ventana (abr 2027) y el encaje de género es dudoso: la prensa lo presenta como afrobeats y música urbana, no como champeta. Hay discrepancia de escenario (Parche x Bogotá dice El Corazón de Bogotá Arena; Noticias RCN, Movistar Arena). Lo decide el director; retomar a comienzos de marzo de 2027 con la ficha de Tuboleta."
   }
 ]
