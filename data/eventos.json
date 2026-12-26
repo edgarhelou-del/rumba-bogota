@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T10:06:13-05:00",
+  "actualizado": "2026-12-26T10:11:51-05:00",
   "eventos": [
     {
       "id": "mulenze-2026-12-26-golazo-salsero",
@@ -20,7 +20,7 @@
       "titulo": "La última del año con Los Hispanos (puertas 7 p. m.)",
       "artista": "Los Hispanos",
       "genero": "cumbia",
-      "precio": "$40.000 + servicio hasta el 20 dic | $50.000 + servicio desde el 21 dic",
+      "precio": "$50.000 + servicio",
       "fuente": "https://www.ticketmaster.co/event/la-ultima-del-ao"
     },
     {
@@ -77,6 +77,28 @@
       "genero": "salsa",
       "precio": "Desde $30.000",
       "fuente": "https://dancetomic.com/eventos/bogota/golazo-salsero-mulenze-18504"
+    },
+    {
+      "id": "royal-center-2027-01-16-jazz-room-cuba-1800",
+      "bar_id": "royal-center",
+      "fecha": "2027-01-16",
+      "hora": "18:00",
+      "titulo": "The Jazz Room: viaje musical a Cuba (función 18:00, solo +18)",
+      "artista": null,
+      "genero": "salsa",
+      "precio": null,
+      "fuente": "https://www.eventsoon.com/eventos/the-jazz-room-corazon-de-cuba-bogota-2027"
+    },
+    {
+      "id": "royal-center-2027-01-16-jazz-room-cuba-2100",
+      "bar_id": "royal-center",
+      "fecha": "2027-01-16",
+      "hora": "21:00",
+      "titulo": "The Jazz Room: viaje musical a Cuba (función 21:00, solo +18)",
+      "artista": null,
+      "genero": "salsa",
+      "precio": null,
+      "fuente": "https://www.eventsoon.com/eventos/the-jazz-room-corazon-de-cuba-bogota-2027"
     }
   ]
 }

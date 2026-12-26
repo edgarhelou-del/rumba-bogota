@@ -939,6 +939,30 @@
     "verificado": "2026-12-07"
   },
   {
+    "id": "royal-center",
+    "nombre": "Royal Center",
+    "tipo": "escenario",
+    "generos": [
+      "salsa"
+    ],
+    "descripcion": "Sala de conciertos de formato mediano en Chapinero, sobre la Carrera 13. Programa giras de varios géneros y, de vez en cuando, espectáculos de son y salsa cubana con boletería.",
+    "barrio": "Chapinero",
+    "zona": "Chapinero",
+    "direccion": "Cra 13 # 66-80",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": null,
+    "web": "https://www.royalcenter.com.co/",
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Royal+Center+Bogota",
+    "fuentes": [
+      "https://labs.songkick.com/venues/1262516-royal-center",
+      "https://www.eventsoon.com/eventos/the-jazz-room-corazon-de-cuba-bogota-2027"
+    ],
+    "verificado": "2026-12-26"
+  },
+  {
     "id": "salsa-camara",
     "nombre": "Salsa Camará",
     "tipo": "bar",
