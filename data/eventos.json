@@ -1,17 +1,6 @@
 {
-  "actualizado": "2026-12-26T10:11:51-05:00",
+  "actualizado": "2026-12-27T10:09:38-05:00",
   "eventos": [
-    {
-      "id": "mulenze-2026-12-26-golazo-salsero",
-      "bar_id": "mulenze",
-      "fecha": "2026-12-26",
-      "hora": null,
-      "titulo": "Golazo Salsero",
-      "artista": null,
-      "genero": "salsa",
-      "precio": "Desde $30.000",
-      "fuente": "https://dancetomic.com/eventos/bogota/golazo-salsero-mulenze-18504"
-    },
     {
       "id": "andres-dc-2026-12-30-los-hispanos",
       "bar_id": "andres-dc",
@@ -68,6 +57,28 @@
       "fuente": "https://dancetomic.com/eventos/bogota/golazo-salsero-mulenze-18504"
     },
     {
+      "id": "latino-power-2027-01-08-combo-chimbita",
+      "bar_id": "latino-power",
+      "fecha": "2027-01-08",
+      "hora": "21:00",
+      "titulo": "Combo Chimbita en concierto",
+      "artista": "Combo Chimbita",
+      "genero": "cumbia",
+      "precio": "$67.800",
+      "fuente": "https://tickets.latinopower.com.co/evento/combo-chimbita-en-latino-power-bogota/"
+    },
+    {
+      "id": "parroquia-egipto-2027-01-09-fiesta-de-reyes",
+      "bar_id": "parroquia-egipto",
+      "fecha": "2027-01-09",
+      "hora": "11:00",
+      "titulo": "Fiesta de Reyes en el barrio Egipto (día 1 de 3)",
+      "artista": null,
+      "genero": "salsa",
+      "precio": "Entrada libre",
+      "fuente": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/celebra-dia-de-reyes-en-barrio-egipto-en-bogota-9-al-11-de-enero-2027"
+    },
+    {
       "id": "mulenze-2027-01-09-golazo-salsero",
       "bar_id": "mulenze",
       "fecha": "2027-01-09",
@@ -77,6 +88,28 @@
       "genero": "salsa",
       "precio": "Desde $30.000",
       "fuente": "https://dancetomic.com/eventos/bogota/golazo-salsero-mulenze-18504"
+    },
+    {
+      "id": "parroquia-egipto-2027-01-10-fiesta-de-reyes",
+      "bar_id": "parroquia-egipto",
+      "fecha": "2027-01-10",
+      "hora": "11:00",
+      "titulo": "Fiesta de Reyes en el barrio Egipto (día 2 de 3)",
+      "artista": null,
+      "genero": "salsa",
+      "precio": "Entrada libre",
+      "fuente": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/celebra-dia-de-reyes-en-barrio-egipto-en-bogota-9-al-11-de-enero-2027"
+    },
+    {
+      "id": "parroquia-egipto-2027-01-11-fiesta-de-reyes",
+      "bar_id": "parroquia-egipto",
+      "fecha": "2027-01-11",
+      "hora": "11:00",
+      "titulo": "Fiesta de Reyes en el barrio Egipto (día 3 de 3)",
+      "artista": null,
+      "genero": "salsa",
+      "precio": "Entrada libre",
+      "fuente": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/celebra-dia-de-reyes-en-barrio-egipto-en-bogota-9-al-11-de-enero-2027"
     },
     {
       "id": "royal-center-2027-01-16-jazz-room-cuba-1800",

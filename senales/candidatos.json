@@ -2197,6 +2197,12 @@
         "plataforma": "otro",
         "fecha": "2026-12-20",
         "nota": "Boletería oficial, leída hoy: LUIS ENRIQUE, vie 29 ene 2027, 19:30, agotado."
+      },
+      {
+        "url": "https://www.vamoseventos.com/bogota/conciertos",
+        "plataforma": "otro",
+        "fecha": "2026-12-27",
+        "nota": "Vamos Eventos lo pone el miércoles 27 ene a $89.600. No coincide con el 29 ene de Tuboleta, Hard Salsa, Canal Capital y Focus Noticias; seguramente es un error del agregador."
       }
     ],
     "evidencia": [
@@ -2207,7 +2213,7 @@
     "estado": "confirmado",
     "detectado": "2026-12-08",
     "revisado": "2026-12-25",
-    "motivo": "Pendiente de entrar en la ventana de 30 días (entra el 2026-12-30). 2026-12-13: el calendario de Hard Salsa (leído hoy) sigue listando el 29 ene 2027, 7:30–10:30 p. m., en el Teatro Colsubsidio. 2026-12-14: el 29 ene 2027 queda fuera de la ventana de hoy (14 dic 2026 a 13 ene 2027). Entra el 2026-12-30. Sigue confirmado y a la espera; no se integra todavía. No se pudo releer el calendario de Hard Salsa porque el permiso de la URL no se respondió. 2026-12-15: quehacer.enbogota.app lo pone el 27 ene a las 7:00 a. m., pero sus fechas y horas de Tuboleta salen mal en otros eventos; se mantiene el 29 ene. Reconfirmar al entrar en ventana. 2026-12-16: el calendario de Hard Salsa (copia del 15 dic) mantiene el 29 ene 2027, 7:30 p. m. Sigue fuera de la ventana hasta el 2026-12-30. 2026-12-17: Hard Salsa, leído hoy, mantiene el 29 ene 2027, 7:30 p. m. No se integra porque faltan 43 días y la guía solo publica a 30: entra el 2026-12-30. 2026-12-19: la boletería oficial del Teatro Colsubsidio (leída hoy) mantiene a Luis Enrique el viernes 29 ene 2027 a las 19:30, agotado, y Hard Salsa (leído hoy) da 7:30–10:30 p. m. en Av. El Dorado #25-40. Sigue fuera de la ventana hasta el 2026-12-30. 2026-12-20: la boletería oficial del Teatro Colsubsidio (leída hoy) mantiene a Luis Enrique el viernes 29 ene 2027 a las 19:30, agotado; Hard Salsa (copia del 19 dic) igual, 7:30–10:30 p. m., Av. El Dorado #25-40. Sigue confirmado; entra en la ventana el 2026-12-30. 2026-12-22: el calendario de Hard Salsa (leído hoy) sigue listando a Luis Enrique el 29 ene 2027, 7:30–10:30 p. m., Teatro Colsubsidio. Entra en la ventana el 2026-12-30. 2026-12-24: Sigue fuera de la ventana de hoy (hasta el 2027-01-23); entra el 2026-12-30. Sin cambios. 2026-12-25: No se pudo releer la boletería del Teatro Colsubsidio (permiso no respondido). El calendario de Hard Salsa (leído hoy) mantiene el 29 ene 2027, 7:30-10:30 p. m., en el Teatro Colsubsidio. Entra en la ventana el 2026-12-30."
+    "motivo": "Pendiente de entrar en la ventana de 30 días (entra el 2026-12-30). 2026-12-13: el calendario de Hard Salsa (leído hoy) sigue listando el 29 ene 2027, 7:30–10:30 p. m., en el Teatro Colsubsidio. 2026-12-14: el 29 ene 2027 queda fuera de la ventana de hoy (14 dic 2026 a 13 ene 2027). Entra el 2026-12-30. Sigue confirmado y a la espera; no se integra todavía. No se pudo releer el calendario de Hard Salsa porque el permiso de la URL no se respondió. 2026-12-15: quehacer.enbogota.app lo pone el 27 ene a las 7:00 a. m., pero sus fechas y horas de Tuboleta salen mal en otros eventos; se mantiene el 29 ene. Reconfirmar al entrar en ventana. 2026-12-16: el calendario de Hard Salsa (copia del 15 dic) mantiene el 29 ene 2027, 7:30 p. m. Sigue fuera de la ventana hasta el 2026-12-30. 2026-12-17: Hard Salsa, leído hoy, mantiene el 29 ene 2027, 7:30 p. m. No se integra porque faltan 43 días y la guía solo publica a 30: entra el 2026-12-30. 2026-12-19: la boletería oficial del Teatro Colsubsidio (leída hoy) mantiene a Luis Enrique el viernes 29 ene 2027 a las 19:30, agotado, y Hard Salsa (leído hoy) da 7:30–10:30 p. m. en Av. El Dorado #25-40. Sigue fuera de la ventana hasta el 2026-12-30. 2026-12-20: la boletería oficial del Teatro Colsubsidio (leída hoy) mantiene a Luis Enrique el viernes 29 ene 2027 a las 19:30, agotado; Hard Salsa (copia del 19 dic) igual, 7:30–10:30 p. m., Av. El Dorado #25-40. Sigue confirmado; entra en la ventana el 2026-12-30. 2026-12-22: el calendario de Hard Salsa (leído hoy) sigue listando a Luis Enrique el 29 ene 2027, 7:30–10:30 p. m., Teatro Colsubsidio. Entra en la ventana el 2026-12-30. 2026-12-24: Sigue fuera de la ventana de hoy (hasta el 2027-01-23); entra el 2026-12-30. Sin cambios. 2026-12-25: No se pudo releer la boletería del Teatro Colsubsidio (permiso no respondido). El calendario de Hard Salsa (leído hoy) mantiene el 29 ene 2027, 7:30-10:30 p. m., en el Teatro Colsubsidio. Entra en la ventana el 2026-12-30. 2026-12-27: Vamos Eventos da 27 ene, $89.600; las demás fuentes dicen 29 ene. Vale la fecha de la boletería oficial."
   },
   {
     "id": "surco",
@@ -3444,18 +3450,31 @@
         "plataforma": "prensa",
         "fecha": "2026-12-24",
         "nota": "La FM (21 dic 2026): más de 25 artistas, 11:00 a. m.–8:00 p. m., segunda tarima en la antigua plaza Rumichaca; sin nombres ni programación por día."
+      },
+      {
+        "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/celebra-dia-de-reyes-en-barrio-egipto-en-bogota-9-al-11-de-enero-2027",
+        "plataforma": "otro",
+        "fecha": "2026-12-27",
+        "nota": "Alcaldía (27 dic 2026): 9, 10 y 11 ene 2027, 11:00 a. m.-8:00 p. m., entrada libre, barrio Egipto (La Candelaria), punto principal Parroquia Nuestra Señora de Egipto (Cra. 4 Este #10A-02). Lista los 15 artistas: Orquesta Son de Ají, Charanga Premiere, Las Perlas del Ritmo, Frankie Rodríguez (tributo a Héctor Lavoe), Los Ajisocios, Agrupación Llamarada y otros. No dice qué artista toca qué día."
+      },
+      {
+        "url": "https://www.canalcapital.gov.co/actualidad/fiesta-reyes-magos-epifania-bogota-2027/",
+        "plataforma": "prensa",
+        "fecha": "2026-12-27",
+        "nota": "Canal Capital (24 dic 2026): mismas fechas y horario, entrada libre, Parroquia Nuestra Señora de Egipto y alrededores."
       }
     ],
     "evidencia": [
       "https://bogota.gov.co/mi-ciudad/gobierno/2026-11/consulta-ya-los-resultados-de-la-fiesta-de-reyes-2027-en-bogota",
       "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/audiciones-para-fiesta-de-reyes-magos-y-epifania-2027-en-la-candelaria",
-      "https://bogota.gov.co/mi-ciudad/gobierno/2026-12/fiesta-de-reyes-magos-2027-en-bogota-2026-fechas-y-programacion"
+      "https://bogota.gov.co/mi-ciudad/gobierno/2026-12/fiesta-de-reyes-magos-2027-en-bogota-2026-fechas-y-programacion",
+      "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/celebra-dia-de-reyes-en-barrio-egipto-en-bogota-9-al-11-de-enero-2027"
     ],
     "confianza": "alta",
-    "estado": "pendiente",
+    "estado": "integrado",
     "detectado": "2026-12-15",
-    "revisado": "2026-12-26",
-    "motivo": "Fechas oficiales dentro de la ventana, pero aún no hay cartel, horas ni lugar exacto. Buscar la programación después de las audiciones y en la primera semana de enero. 2026-12-16: las audiciones terminan hoy; la búsqueda no encontró cartel ni horarios de 2027 (solo la convocatoria y los 49 inscritos). Volver a buscar en la última semana de diciembre. 2026-12-18: ya hay horario (11 a. m.–8 p. m.) y punto (Parroquia Nuestra Señora de Egipto, Cra. 2 Este #7-48 según la misma página), pero aún sin cartel. Volver a buscar la primera semana de enero. 2026-12-19: la búsqueda no encontró cartel de 2027 (solo audiciones y páginas de años anteriores). Volver a buscar la primera semana de enero. 2026-12-22: la Alcaldía da horario oficial (9–11 ene 2027, 11:00 a. m.–8:00 p. m., Parroquia Nuestra Señora de Egipto, gratis). Sigue sin cartel por día; Oído en Vivo la etiqueta como popular, vallenato y salsa. Falta saber qué orquestas tocan y a qué hora. 2026-12-24: Se releyeron la nota de la Alcaldía del 20 dic (15 seleccionados, entre ellos Orquesta Son de Ají, Charanga Premiere, Las Perlas del Ritmo y Frankie Rodríguez con tributo a Héctor Lavoe; sin horas ni tarimas por artista) y La FM (21 dic: más de 25 artistas, 11:00 a. m.–8:00 p. m., segunda tarima en la antigua plaza Rumichaca; sin cartel por día). Oído en Vivo lista nombres de grandes artistas (Gilberto Santa Rosa, Willie Colón, Paola Jara) que ninguna fuente oficial respalda; no se toman en cuenta. Sigue pendiente: falta saber qué artista toca qué día y a qué hora. 2026-12-25: Nueva página oficial (https://bogota.gov.co/mi-ciudad/gobierno/2026-12/fiesta-de-reyes-magos-2027-en-bogota-2026-fechas-y-programacion, 23 dic 2026): 9-11 ene 2027, 11 a. m.-8 p. m., Parroquia Nuestra Señora de Egipto y alrededores, más de 25 artistas locales, distritales y nacionales, comparsas y unos 170 puestos de chicha y comida; entrada libre (según la guía de enero de la Alcaldía). No nombra artistas ni géneros. Oído en Vivo publica un «elenco» con Gilberto Santa Rosa y Willie Colón que no aparece en ninguna fuente oficial: no es fiable y no se usa. Sigue pendiente por falta de cartel; buscar del 4 al 8 de enero. 2026-12-26: Sin novedades: Oído en Vivo (leído hoy) sigue con el mismo «elenco» no respaldado. No se buscó cartel oficial hoy; buscar del 4 al 8 de enero."
+    "revisado": "2026-12-27",
+    "motivo": "Fechas oficiales dentro de la ventana, pero aún no hay cartel, horas ni lugar exacto. Buscar la programación después de las audiciones y en la primera semana de enero. 2026-12-16: las audiciones terminan hoy; la búsqueda no encontró cartel ni horarios de 2027 (solo la convocatoria y los 49 inscritos). Volver a buscar en la última semana de diciembre. 2026-12-18: ya hay horario (11 a. m.–8 p. m.) y punto (Parroquia Nuestra Señora de Egipto, Cra. 2 Este #7-48 según la misma página), pero aún sin cartel. Volver a buscar la primera semana de enero. 2026-12-19: la búsqueda no encontró cartel de 2027 (solo audiciones y páginas de años anteriores). Volver a buscar la primera semana de enero. 2026-12-22: la Alcaldía da horario oficial (9–11 ene 2027, 11:00 a. m.–8:00 p. m., Parroquia Nuestra Señora de Egipto, gratis). Sigue sin cartel por día; Oído en Vivo la etiqueta como popular, vallenato y salsa. Falta saber qué orquestas tocan y a qué hora. 2026-12-24: Se releyeron la nota de la Alcaldía del 20 dic (15 seleccionados, entre ellos Orquesta Son de Ají, Charanga Premiere, Las Perlas del Ritmo y Frankie Rodríguez con tributo a Héctor Lavoe; sin horas ni tarimas por artista) y La FM (21 dic: más de 25 artistas, 11:00 a. m.–8:00 p. m., segunda tarima en la antigua plaza Rumichaca; sin cartel por día). Oído en Vivo lista nombres de grandes artistas (Gilberto Santa Rosa, Willie Colón, Paola Jara) que ninguna fuente oficial respalda; no se toman en cuenta. Sigue pendiente: falta saber qué artista toca qué día y a qué hora. 2026-12-25: Nueva página oficial (https://bogota.gov.co/mi-ciudad/gobierno/2026-12/fiesta-de-reyes-magos-2027-en-bogota-2026-fechas-y-programacion, 23 dic 2026): 9-11 ene 2027, 11 a. m.-8 p. m., Parroquia Nuestra Señora de Egipto y alrededores, más de 25 artistas locales, distritales y nacionales, comparsas y unos 170 puestos de chicha y comida; entrada libre (según la guía de enero de la Alcaldía). No nombra artistas ni géneros. Oído en Vivo publica un «elenco» con Gilberto Santa Rosa y Willie Colón que no aparece en ninguna fuente oficial: no es fiable y no se usa. Sigue pendiente por falta de cartel; buscar del 4 al 8 de enero. 2026-12-26: Sin novedades: Oído en Vivo (leído hoy) sigue con el mismo «elenco» no respaldado. No se buscó cartel oficial hoy; buscar del 4 al 8 de enero. 2026-12-27: Pasa a confirmado. La página oficial de la Alcaldía del 27 dic 2026 da fechas (9-11 ene 2027), horario (11:00 a. m.-8:00 p. m.), lugar (Parroquia Nuestra Señora de Egipto, Cra. 4 Este #10A-02, barrio Egipto) y entrada libre, y nombra a cuatro artistas de salsa en el cartel (Orquesta Son de Ají, Charanga Premiere, Las Perlas del Ritmo, Frankie Rodríguez con tributo a Héctor Lavoe). Sigue sin programación por día: publicar como fiesta de tres días, sin atar artistas a un día ni a una hora. Si sale programación por día del 4 al 8 ene, el backend puede afinarla. 2026-12-27 (backend): integrado como tres eventos (9, 10 y 11 ene, 11:00, entrada libre) en el nuevo escenario parroquia-egipto, sin artista por día. Género salsa por el tributo a Héctor Lavoe del cartel oficial y la etiqueta Salsa de Oído en Vivo; la fuente oficial no da géneros."
   },
   {
     "id": "evento-novenas-titan-plaza-2026-12",
@@ -4562,8 +4581,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-24",
-    "revisado": "2026-12-26",
-    "motivo": "Una sola fuente no oficial, sin artista, sede exacta ni precio. La búsqueda por el título no dio resultados. Buscar en la agenda oficial de Galería Café Libro y en SalsaVida. 2026-12-25: Oído en Vivo (leído hoy) mantiene la fecha y la hora (10:30 p. m.). SalsaVida no la lista y la búsqueda no dio otra fuente; la web oficial de Galería Café Libro está bloqueada por la red. Sigue en media. 2026-12-26: Oído en Vivo (leído hoy) mantiene la fecha y las 10:30 p. m. La guía de sociales de SalsaVida (26 dic a 8 ene) no la lista y la búsqueda no dio otra fuente. Sigue en media."
+    "revisado": "2026-12-27",
+    "motivo": "Una sola fuente no oficial, sin artista, sede exacta ni precio. La búsqueda por el título no dio resultados. Buscar en la agenda oficial de Galería Café Libro y en SalsaVida. 2026-12-25: Oído en Vivo (leído hoy) mantiene la fecha y la hora (10:30 p. m.). SalsaVida no la lista y la búsqueda no dio otra fuente; la web oficial de Galería Café Libro está bloqueada por la red. Sigue en media. 2026-12-26: Oído en Vivo (leído hoy) mantiene la fecha y las 10:30 p. m. La guía de sociales de SalsaVida (26 dic a 8 ene) no la lista y la búsqueda no dio otra fuente. Sigue en media. 2026-12-27: Ya se pudo leer la página oficial de eventos de Galería Café Libro (https://galeriacafelibro.com.co/page/eventos). Solo lista la cena y la fiesta de Año Nuevo del 31 dic en Parque 93 y a IndiviDuo el 30 ene 2027 en Parque 93; este evento no aparece. Tampoco está en Roll Vibes (que cubre hasta el 9 ene) ni en SalsaVida. Oído en Vivo no se pudo releer hoy (sin permiso de acceso). Sigue en media, con indicios en contra; si la web oficial no lo publica 3 días antes de la fecha, descartar."
   },
   {
     "id": "evento-zafra-orquesta-galeria-cafe-libro-2027-01-09",
@@ -4587,14 +4606,14 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-24",
-    "revisado": "2026-12-26",
-    "motivo": "Una sola fuente no oficial; la búsqueda no dio otra. Falta la agenda oficial de Galería Café Libro, la sede y el precio. 2026-12-25: Oído en Vivo (leído hoy) mantiene la fecha y la hora (10:30 p. m.). SalsaVida no la lista y la búsqueda no dio otra fuente; la web oficial de Galería Café Libro está bloqueada por la red. Sigue en media. 2026-12-26: Oído en Vivo (leído hoy) mantiene la fecha y las 10:30 p. m. La guía de sociales de SalsaVida (26 dic a 8 ene) no la lista y la búsqueda no dio otra fuente. Sigue en media."
+    "revisado": "2026-12-27",
+    "motivo": "Una sola fuente no oficial; la búsqueda no dio otra. Falta la agenda oficial de Galería Café Libro, la sede y el precio. 2026-12-25: Oído en Vivo (leído hoy) mantiene la fecha y la hora (10:30 p. m.). SalsaVida no la lista y la búsqueda no dio otra fuente; la web oficial de Galería Café Libro está bloqueada por la red. Sigue en media. 2026-12-26: Oído en Vivo (leído hoy) mantiene la fecha y las 10:30 p. m. La guía de sociales de SalsaVida (26 dic a 8 ene) no la lista y la búsqueda no dio otra fuente. Sigue en media. 2026-12-27: Ya se pudo leer la página oficial de eventos de Galería Café Libro (https://galeriacafelibro.com.co/page/eventos). Solo lista la cena y la fiesta de Año Nuevo del 31 dic en Parque 93 y a IndiviDuo el 30 ene 2027 en Parque 93; este evento no aparece. Tampoco está en Roll Vibes (que cubre hasta el 9 ene) ni en SalsaVida. Oído en Vivo no se pudo releer hoy (sin permiso de acceso). Sigue en media, con indicios en contra; si la web oficial no lo publica 3 días antes de la fecha, descartar."
   },
   {
     "id": "evento-corraleros-plaza-de-andres-el-retiro-2026-12-31",
     "clase": "evento",
     "nombre": "San Silvestre con Los Típicos Corraleros de Majagual (La Plaza de Andrés, C.C. El Retiro)",
-    "hipotesis": "Fiesta de San Silvestre el jueves 31 dic 2026 a las 7:00 p. m. en La Plaza de Andrés (centro comercial El Retiro, zona T) con Los Típicos Corraleros de Majagual (cumbia, porro y música tropical del Caribe). Es un espacio distinto de Andrés D.C., aunque es de la misma casa.",
+    "hipotesis": "Fiesta de San Silvestre el jueves 31 dic 2026 a las 7:00 p. m. en La Plaza de Andrés del C.C. El Retiro (Calle 81 #11-94, zona T), boleta de $135.000, con Los Típicos Corraleros de Majagual (cumbia, porro y música tropical del Caribe). Es otro espacio, distinto de Andrés D.C. (Calle 82 #12-21), aunque es de la misma casa. Si se integra, hace falta crear el lugar.",
     "generos_probables": [
       "cumbia",
       "caribe"
@@ -4611,16 +4630,30 @@
         "plataforma": "otro",
         "fecha": "2026-12-24",
         "nota": "Colombia Move: «Fin de año con Los Corraleros de Majagual», 26 dic 2026, Teatro Santander, Bucaramanga. Es otra fecha y otra ciudad; solo muestra que la agrupación está de gira de fin de año."
+      },
+      {
+        "url": "https://roll-vibes.com/en/event/la-plaza-de-andres-c-c-el-retiro--bogota--2026-12-31--san-silvestre-en-la-plaza-",
+        "plataforma": "otro",
+        "fecha": "2026-12-27",
+        "nota": "Roll Vibes: «San Silvestre en la Plaza de Andrés C.C. El Retiro», jue 31 dic 2026, 19:00, $135.000, La Plaza de Andrés C.C. El Retiro, Calle 81 #11-94. Remite al registro PULEP del Ministerio de Cultura (evento 285306), que no se pudo leer. No nombra artistas; el texto «salsa y bachata» parece genérico, porque es el mismo de otras fichas."
+      },
+      {
+        "url": "https://oazis.app/en/venue/la-plaza-de-andres-c-c-el-retiro",
+        "plataforma": "otro",
+        "fecha": "2026-12-27",
+        "nota": "Oazis: el mismo evento, jueves 31, 7 p. m., $135.000, categoría Fiestas; sin artistas."
       }
     ],
     "evidencia": [
-      "https://oidoenvivo.com/ciudad/bogota"
+      "https://oidoenvivo.com/ciudad/bogota",
+      "https://roll-vibes.com/en/event/la-plaza-de-andres-c-c-el-retiro--bogota--2026-12-31--san-silvestre-en-la-plaza-",
+      "https://oazis.app/en/venue/la-plaza-de-andres-c-c-el-retiro"
     ],
-    "confianza": "media",
-    "estado": "pendiente",
+    "confianza": "alta",
+    "estado": "confirmado",
     "detectado": "2026-12-24",
-    "revisado": "2026-12-26",
-    "motivo": "Una sola fuente no oficial para Bogotá. Visit Bogotá y Revista DC no la mencionan. Falta una fuente de Andrés Carne de Res (web, redes o boletería), la dirección exacta y el precio. 2026-12-25: Oído en Vivo (leído hoy) la mantiene: 31 dic, 7:00 p. m., Tropical. La búsqueda no encontró fuente de Andrés Carne de Res ni de prensa. Sigue en media; si no aparece fuente oficial antes del 31, descartar. 2026-12-26: Oído en Vivo (leído hoy) la mantiene (31 dic, 7:00 p. m., Tropical). La búsqueda por «Plaza de Andrés» y El Retiro no dio fuente de Andrés ni de prensa. Sigue en media; descartar el 31 si no aparece fuente oficial."
+    "revisado": "2026-12-27",
+    "motivo": "Una sola fuente no oficial para Bogotá. Visit Bogotá y Revista DC no la mencionan. Falta una fuente de Andrés Carne de Res (web, redes o boletería), la dirección exacta y el precio. 2026-12-25: Oído en Vivo (leído hoy) la mantiene: 31 dic, 7:00 p. m., Tropical. La búsqueda no encontró fuente de Andrés Carne de Res ni de prensa. Sigue en media; si no aparece fuente oficial antes del 31, descartar. 2026-12-26: Oído en Vivo (leído hoy) la mantiene (31 dic, 7:00 p. m., Tropical). La búsqueda por «Plaza de Andrés» y El Retiro no dio fuente de Andrés ni de prensa. Sigue en media; descartar el 31 si no aparece fuente oficial. 2026-12-27: Pasa a confirmado (alta) por dos fuentes recientes e independientes que coinciden en fecha, hora y lugar: Oído en Vivo (con artista) y Roll Vibes/Oazis (con dirección Calle 81 #11-94 y precio $135.000, tomados del registro PULEP). Ojo: el nombre de Los Típicos Corraleros de Majagual solo aparece en Oído en Vivo, y la web de Andrés Carne de Res (/programate/) no lista este evento. Recomendación: publicarlo con el artista «según la agenda Oído en Vivo» o sin artista, y que lo decida el director. 2026-12-27 (backend): no integrado. Solo Oído en Vivo (listado de ciudad, agregador no oficial) vincula a Los Típicos Corraleros con el evento; Roll Vibes y Oazis no nombran artista y lo describen de forma genérica (salsa y bachata / Fiestas). Sin género verificable no entra. Descartar el 31 si no aparece fuente oficial."
   },
   {
     "id": "fatima-hostel",
@@ -4773,5 +4806,69 @@
     "detectado": "2026-12-26",
     "revisado": "2026-12-26",
     "motivo": "Es una inferencia por las ediciones anteriores: no hay anuncio de la edición de 2027. Además el festival es sobre todo sinfónico y coral; solo interesaría algún concierto de música andina o colombiana con fecha, hora y lugar. Buscar el anuncio en la primera semana de enero; descartar el 2027-01-09 si no hay anuncio."
+  },
+  {
+    "id": "evento-combo-chimbita-latino-power-2027-01-08",
+    "clase": "evento",
+    "nombre": "Combo Chimbita en Latino Power",
+    "hipotesis": "Concierto de Combo Chimbita (banda de Nueva York de raíz afrocaribeña colombiana: cumbia psicodélica o «futurismo tropical»; su cantante, Carolina Oliveros, viene del bullerengue) el viernes 8 ene 2027, de 9:00 p. m. a 3:00 a. m., en Latino Power (Calle 58 #13-88, Chapinero; ya en el catálogo, id latino-power). Boleta de unos $68.000 (Roll Vibes dice $67.800).",
+    "generos_probables": [
+      "cumbia",
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://roll-vibes.com/en/event/latino-power--bogota--2027-01-08--directo-latin-music",
+        "plataforma": "otro",
+        "fecha": "2026-12-27",
+        "nota": "Roll Vibes: «Directo Latin Music», vie 8 ene 2027, 21:00, Latino Power, Calle 58 #13-88, $67.800; el enlace lleva a la ficha de Combo Chimbita en la boletería de Latino Power."
+      },
+      {
+        "url": "https://tickets.latinopower.com.co/",
+        "plataforma": "otro",
+        "fecha": "2026-12-27",
+        "nota": "Boletería oficial de Latino Power (portada): «Combo Chimbita en Latino Power Bogotá», 8 ene 2027, 9:00 p. m.-9 ene 3:00 a. m., $68 (en miles de pesos), 289 boletas disponibles."
+      },
+      {
+        "url": "https://laud.udistrital.edu.co/entrevista/combo-chimbita-un-sonido-intenso-que-nacio-en-new-york",
+        "plataforma": "prensa",
+        "fecha": "2026-12-27",
+        "nota": "Entrevista de LAUD (U. Distrital): banda de inmigrantes en Nueva York con raíces afrocaribeñas, tambores y psicodelia; la cantante se formó en el bullerengue."
+      }
+    ],
+    "evidencia": [
+      "https://tickets.latinopower.com.co/",
+      "https://roll-vibes.com/en/event/latino-power--bogota--2027-01-08--directo-latin-music"
+    ],
+    "confianza": "alta",
+    "estado": "integrado",
+    "detectado": "2026-12-27",
+    "revisado": "2026-12-27",
+    "motivo": "Fuente oficial (boletería del propio lugar) con fecha, hora y precio; la segunda fuente da la dirección. La ficha propia del evento (tickets.latinopower.com.co/evento/combo-chimbita-en-latino-power-bogota/) no se pudo abrir, porque no hubo permiso de acceso. El backend debe confirmar ahí si hay teloneros. 2026-12-27 (backend): integrado como latino-power-2027-01-08-combo-chimbita (21:00, $67.800 según la ficha oficial, sin teloneros). Género cumbia: Afropop describe su sonido como cumbia psicodélica («cumbia-not-cumbia»)."
+  },
+  {
+    "id": "evento-festival-medium-latino-power-2027-01-29",
+    "clase": "evento",
+    "nombre": "Festival MEDIUM en Latino Power",
+    "hipotesis": "Festival en Latino Power (Calle 58 #13-88) el viernes 29 ene 2027, de 9:00 p. m. a 3:00 a. m., boleta de unos $113.000. No se sabe el cartel ni el género; por la sala, podría ser nueva música colombiana o tropical, aunque también otra cosa.",
+    "generos_probables": [
+      "cumbia"
+    ],
+    "senales": [
+      {
+        "url": "https://tickets.latinopower.com.co/",
+        "plataforma": "otro",
+        "fecha": "2026-12-27",
+        "nota": "Boletería oficial de Latino Power: «Festival MEDIUM en Latino Power Bogotá», 29 ene 2027, 21:00-03:00, $113 (en miles de pesos); sin cartel en la portada."
+      }
+    ],
+    "evidencia": [
+      "https://tickets.latinopower.com.co/"
+    ],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-27",
+    "revisado": "2026-12-27",
+    "motivo": "El evento es real (boletería oficial), pero falta el cartel y el género. Queda fuera de la ventana de hoy (27 dic a 26 ene). Buscar el cartel en los próximos días."
   }
 ]

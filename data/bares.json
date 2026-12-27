@@ -789,6 +789,30 @@
     "verificado": "2026-12-21"
   },
   {
+    "id": "parroquia-egipto",
+    "nombre": "Parroquia Nuestra Señora de Egipto (barrio Egipto)",
+    "tipo": "escenario",
+    "generos": [
+      "salsa"
+    ],
+    "descripcion": "Iglesia del barrio Egipto, en La Candelaria, que con sus calles vecinas es el centro de la tradicional Fiesta de Reyes de enero, con tarimas gratuitas, comparsas y orquestas. No tiene agenda fija: se va por la fiesta.",
+    "barrio": "Egipto (La Candelaria)",
+    "zona": "Centro",
+    "direccion": "Cra. 4 Este # 10A-02",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": null,
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Parroquia+Nuestra+Senora+de+Egipto+Bogota",
+    "fuentes": [
+      "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/celebra-dia-de-reyes-en-barrio-egipto-en-bogota-9-al-11-de-enero-2027",
+      "https://www.canalcapital.gov.co/actualidad/fiesta-reyes-magos-epifania-bogota-2027/"
+    ],
+    "verificado": "2026-12-27"
+  },
+  {
     "id": "petronio-cocina-de-autor",
     "nombre": "Petronio Cocina de Autor",
     "tipo": "bar",
