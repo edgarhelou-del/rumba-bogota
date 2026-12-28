@@ -94,9 +94,10 @@
     "facebook": null,
     "mapa": "https://www.google.com/maps/search/?api=1&query=Biblioteca+Virgilio+Barco+Bogota",
     "fuentes": [
-      "https://bogota.gov.co/que-hacer/cultura/2026-12/navidad-en-bogota-2026-con-programacion-feria-gratuita-la-vuelta"
+      "https://bogota.gov.co/que-hacer/cultura/2026-12/navidad-en-bogota-2026-con-programacion-feria-gratuita-la-vuelta",
+      "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-en-bogota-ensamble-de-guitarras-en-bibliotecas-publicas"
     ],
-    "verificado": "2026-12-21"
+    "verificado": "2026-12-28"
   },
   {
     "id": "bilongo",
@@ -176,7 +177,7 @@
     "fuentes": [
       "https://www.salsavida.com/event/colombia/bogota/el-tardeo-de-bulevar/"
     ],
-    "verificado": "2026-12-21"
+    "verificado": "2026-12-28"
   },
   {
     "id": "bulevar-salsa-bar-chapinero",
@@ -291,9 +292,10 @@
     "fuentes": [
       "https://bogota.gov.co/que-hacer/cultura/planes-gratis-ciudad-bolivar-bogota-concierto-raices-tumaquenas-2026",
       "https://bogota.gov.co/que-hacer/cultura/2026-10/planes-gratis-ciudad-bolivar-bogota-carranga-y-ritmos-colombianos",
-      "https://bogota.gov.co/que-hacer/cultura/2026-11/planes-gratis-ciudad-bolivar-bogota-concierto-tropical-diciembre-5"
+      "https://bogota.gov.co/que-hacer/cultura/2026-11/planes-gratis-ciudad-bolivar-bogota-concierto-tropical-diciembre-5",
+      "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-pilona10-ciudad-bolivar-obra-la-payanavidad-diciembre-13"
     ],
-    "verificado": "2026-12-21"
+    "verificado": "2026-12-28"
   },
   {
     "id": "centro-cultural-del-libro",
@@ -438,9 +440,10 @@
     "facebook": null,
     "mapa": "https://www.google.com/maps/search/?api=1&query=El+Corazon+de+Bogota+Arena+Diagonal+61C+26-35+Bogota",
     "fuentes": [
-      "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-en-bogota-en-navidad-gran-baile-mayor-en-movistar-arena"
+      "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-en-bogota-en-navidad-gran-baile-mayor-en-movistar-arena",
+      "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-y-eventos-imperdibles-en-bogota-del-11-al-17-de-diciembre-2026"
     ],
-    "verificado": "2026-12-21"
+    "verificado": "2026-12-28"
   },
   {
     "id": "el-goce-pagano",
@@ -568,9 +571,10 @@
     "fuentes": [
       "https://www.galeriacafelibro.com.co/",
       "https://www.salsavida.com/event/colombia/bogota/nick-salas-orquesta-at-galeria-cafe-libro-parque-93/",
-      "https://bogota.gov.co/mi-ciudad/cultura-deporte-y-recreacion/donde-bailar-salsa-en-bogota"
+      "https://bogota.gov.co/mi-ciudad/cultura-deporte-y-recreacion/donde-bailar-salsa-en-bogota",
+      "https://www.salsavida.com/fr/event/colombia/bogota/fiesta-navidena-with-punto-bare-orquesta/"
     ],
-    "verificado": "2026-12-21"
+    "verificado": "2026-12-28"
   },
   {
     "id": "casa-dann-carlton",
@@ -652,7 +656,7 @@
       "https://www.salsavida.com/event/colombia/bogota/viernes-de-acetato-at-la-terraza-salsera/",
       "https://www.salsavida.com/event/colombia/bogota/tornamesa-abierta-pal-bailador-at-la-terraza-salsera/"
     ],
-    "verificado": "2026-12-21"
+    "verificado": "2026-12-28"
   },
   {
     "id": "latino-power",
@@ -677,9 +681,10 @@
       "https://wanderlog.com/es/list/geoCategory/815193/los-mejores-lugares-de-m%C3%BAsica-en-vivo-y-salas-de-conciertos-en-bogota",
       "https://theculturetrip.com/articles/the-best-clubs-for-traditional-music-in-colombia",
       "https://radionica.rocks/analisis/ecos-de-la-noche-lugares-que-han-forjado-la-cultura-bogotana",
-      "https://tickets.latinopower.com.co/evento/cumbia-y-salsa-vol-1/"
+      "https://tickets.latinopower.com.co/evento/cumbia-y-salsa-vol-1/",
+      "https://www.salsavida.com/event/colombia/bogota/cumbia-y-salsa-vol-1/"
     ],
-    "verificado": "2026-12-15"
+    "verificado": "2026-12-28"
   },
   {
     "id": "matik-matik",
@@ -762,7 +767,7 @@
       "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-navidad-parques-villa-aranjuez-y-alcala-usaquen-bogota",
       "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/planes-gratis-en-bogota-de-navidad-es-cultura-2026-diciembre-11-al-23"
     ],
-    "verificado": "2026-12-21"
+    "verificado": "2026-12-28"
   },
   {
     "id": "parque-villa-aranjuez",
@@ -784,9 +789,10 @@
     "mapa": "https://www.google.com/maps/search/?api=1&query=Parque+Villa+Aranjuez+Usaquen+Bogota",
     "fuentes": [
       "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-navidad-parques-villa-aranjuez-y-alcala-usaquen-bogota",
-      "https://www.pulzo.com/nacion/bogota/navidad-es-cultura-2026-en-bogota-fechas-actividades-y-artistas-en-parques-de-usaquen-PP5369130A"
+      "https://www.pulzo.com/nacion/bogota/navidad-es-cultura-2026-en-bogota-fechas-actividades-y-artistas-en-parques-de-usaquen-PP5369130A",
+      "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/planes-gratis-en-bogota-de-navidad-es-cultura-2026-diciembre-11-al-23"
     ],
-    "verificado": "2026-12-21"
+    "verificado": "2026-12-28"
   },
   {
     "id": "parroquia-egipto",
@@ -808,9 +814,10 @@
     "mapa": "https://www.google.com/maps/search/?api=1&query=Parroquia+Nuestra+Senora+de+Egipto+Bogota",
     "fuentes": [
       "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/celebra-dia-de-reyes-en-barrio-egipto-en-bogota-9-al-11-de-enero-2027",
-      "https://www.canalcapital.gov.co/actualidad/fiesta-reyes-magos-epifania-bogota-2027/"
+      "https://www.canalcapital.gov.co/actualidad/fiesta-reyes-magos-epifania-bogota-2027/",
+      "https://bogota.gov.co/mi-ciudad/gobierno/2026-12/fiesta-de-reyes-magos-2027-en-bogota-2026-fechas-y-programacion"
     ],
-    "verificado": "2026-12-27"
+    "verificado": "2026-12-28"
   },
   {
     "id": "petronio-cocina-de-autor",
@@ -862,9 +869,10 @@
     "mapa": "https://www.google.com/maps/search/?api=1&query=Planetario+de+Bogota",
     "fuentes": [
       "https://bogota.gov.co/que-hacer/cultura/2026-11/planes-planetario-de-bogota-concierto-la-pambele-el-12-de-diciembre",
-      "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-10/concierto-electronico-pacifico-en-el-planetario-18-septiembre-2026"
+      "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-10/concierto-electronico-pacifico-en-el-planetario-18-septiembre-2026",
+      "https://bogota.gov.co/mi-ciudad/desarrollo-economico/2026-12/planes-en-bogota-en-el-planetario-de-bogota-en-navidad"
     ],
-    "verificado": "2026-12-21"
+    "verificado": "2026-12-28"
   },
   {
     "id": "plaza-fundacional-fontibon",
@@ -982,9 +990,10 @@
     "mapa": "https://www.google.com/maps/search/?api=1&query=Royal+Center+Bogota",
     "fuentes": [
       "https://labs.songkick.com/venues/1262516-royal-center",
-      "https://www.eventsoon.com/eventos/the-jazz-room-corazon-de-cuba-bogota-2027"
+      "https://www.eventsoon.com/eventos/the-jazz-room-corazon-de-cuba-bogota-2027",
+      "https://www.riotimesonline.com/what-to-do-in-bogota-in-january-2027/"
     ],
-    "verificado": "2026-12-26"
+    "verificado": "2026-12-28"
   },
   {
     "id": "salsa-camara",
@@ -1134,9 +1143,10 @@
     "mapa": "https://www.google.com/maps/search/?api=1&query=Teatro+al+Aire+Libre+La+Media+Torta+Bogota",
     "fuentes": [
       "https://bogota.gov.co/que-hacer/cultura/2026-11/festival-carranguero-de-bogota-llega-gratis-la-media-torta",
-      "https://bogota.gov.co/que-hacer/cultura/conciertos-gratis-en-bogota-tortazo-cumbia-sabado-8-de-noviembre-2025"
+      "https://bogota.gov.co/que-hacer/cultura/conciertos-gratis-en-bogota-tortazo-cumbia-sabado-8-de-noviembre-2025",
+      "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-bogota-tortazo-navideno-en-la-media-torta-diciembre-20"
     ],
-    "verificado": "2026-12-14"
+    "verificado": "2026-12-28"
   },
   {
     "id": "teatro-cafam",
@@ -1159,7 +1169,7 @@
     "fuentes": [
       "https://cafam.checkout.tuboleta.com/list/events"
     ],
-    "verificado": "2026-12-07"
+    "verificado": "2026-12-28"
   },
   {
     "id": "teatro-colon",
@@ -1184,9 +1194,10 @@
     "mapa": "https://www.google.com/maps/search/?api=1&query=Teatro+Colon+Bogota",
     "fuentes": [
       "https://revistadc.com/musica/grupo-bahia-las-mijas-binomio-de-oro-entre-otros-llegan-al-centro-nacional-de-las-artes/",
-      "https://tuboleta.com/es/eventos/grupo-bahia"
+      "https://tuboleta.com/es/eventos/grupo-bahia",
+      "https://www.riotimesonline.com/what-to-do-in-bogota-in-january-2027/"
     ],
-    "verificado": "2026-12-14"
+    "verificado": "2026-12-28"
   },
   {
     "id": "teatro-el-ensueno",
@@ -1208,9 +1219,10 @@
     "facebook": null,
     "mapa": "https://www.google.com/maps/search/?api=1&query=Teatro+El+Ensueno+Bogota",
     "fuentes": [
-      "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/concierto-de-musica-del-caribe-y-el-pacifico-teatro-el-ensueno-bogota"
+      "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/concierto-de-musica-del-caribe-y-el-pacifico-teatro-el-ensueno-bogota",
+      "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/planes-navidad-en-ciudad-bolivar-concierto-coro-nacional-diciembre-13"
     ],
-    "verificado": "2026-12-14"
+    "verificado": "2026-12-28"
   },
   {
     "id": "teatro-jorge-eliecer-gaitan",
@@ -1233,9 +1245,10 @@
     "mapa": "https://www.google.com/maps/search/?api=1&query=Teatro+Jorge+Eliecer+Gaitan+Bogota",
     "fuentes": [
       "https://bogota.gov.co/que-hacer/cultura/2026-11/navidad-con-musica-y-baile-en-el-teatro-jorge-eliecer-gaitan",
-      "https://bogota.gov.co/que-hacer/cultura/planes-bogota-sonidos-territorios-de-champeta-teatro-gaitan-julio-8"
+      "https://bogota.gov.co/que-hacer/cultura/planes-bogota-sonidos-territorios-de-champeta-teatro-gaitan-julio-8",
+      "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-y-eventos-imperdibles-en-bogota-del-11-al-17-de-diciembre-2026"
     ],
-    "verificado": "2026-12-21"
+    "verificado": "2026-12-28"
   },
   {
     "id": "titan-plaza",
