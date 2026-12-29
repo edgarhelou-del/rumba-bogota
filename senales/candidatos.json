@@ -2203,6 +2203,18 @@
         "plataforma": "otro",
         "fecha": "2026-12-27",
         "nota": "Vamos Eventos lo pone el miércoles 27 ene a $89.600. No coincide con el 29 ene de Tuboleta, Hard Salsa, Canal Capital y Focus Noticias; seguramente es un error del agregador."
+      },
+      {
+        "url": "https://www.canalcapital.gov.co/actualidad/conciertos-bogota-2027-agenda-programacion/",
+        "plataforma": "prensa",
+        "fecha": "2026-12-26",
+        "nota": "Canal Capital (agenda de conciertos 2027): 29 ene, Luis Enrique, Teatro Colsubsidio."
+      },
+      {
+        "url": "https://www.parchexbogota.com/musica/conciertos/",
+        "plataforma": "otro",
+        "fecha": "2026-12-29",
+        "nota": "Parche x Bogotá: Luis Enrique, vie 29 ene 2027, Teatro Colsubsidio, 7:30 p. m., salsa romántica; sin precio."
       }
     ],
     "evidencia": [
@@ -2212,8 +2224,8 @@
     "confianza": "alta",
     "estado": "confirmado",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-28",
-    "motivo": "Pendiente de entrar en la ventana de 30 días (entra el 2026-12-30). 2026-12-13: el calendario de Hard Salsa (leído hoy) sigue listando el 29 ene 2027, 7:30–10:30 p. m., en el Teatro Colsubsidio. 2026-12-14: el 29 ene 2027 queda fuera de la ventana de hoy (14 dic 2026 a 13 ene 2027). Entra el 2026-12-30. Sigue confirmado y a la espera; no se integra todavía. No se pudo releer el calendario de Hard Salsa porque el permiso de la URL no se respondió. 2026-12-15: quehacer.enbogota.app lo pone el 27 ene a las 7:00 a. m., pero sus fechas y horas de Tuboleta salen mal en otros eventos; se mantiene el 29 ene. Reconfirmar al entrar en ventana. 2026-12-16: el calendario de Hard Salsa (copia del 15 dic) mantiene el 29 ene 2027, 7:30 p. m. Sigue fuera de la ventana hasta el 2026-12-30. 2026-12-17: Hard Salsa, leído hoy, mantiene el 29 ene 2027, 7:30 p. m. No se integra porque faltan 43 días y la guía solo publica a 30: entra el 2026-12-30. 2026-12-19: la boletería oficial del Teatro Colsubsidio (leída hoy) mantiene a Luis Enrique el viernes 29 ene 2027 a las 19:30, agotado, y Hard Salsa (leído hoy) da 7:30–10:30 p. m. en Av. El Dorado #25-40. Sigue fuera de la ventana hasta el 2026-12-30. 2026-12-20: la boletería oficial del Teatro Colsubsidio (leída hoy) mantiene a Luis Enrique el viernes 29 ene 2027 a las 19:30, agotado; Hard Salsa (copia del 19 dic) igual, 7:30–10:30 p. m., Av. El Dorado #25-40. Sigue confirmado; entra en la ventana el 2026-12-30. 2026-12-22: el calendario de Hard Salsa (leído hoy) sigue listando a Luis Enrique el 29 ene 2027, 7:30–10:30 p. m., Teatro Colsubsidio. Entra en la ventana el 2026-12-30. 2026-12-24: Sigue fuera de la ventana de hoy (hasta el 2027-01-23); entra el 2026-12-30. Sin cambios. 2026-12-25: No se pudo releer la boletería del Teatro Colsubsidio (permiso no respondido). El calendario de Hard Salsa (leído hoy) mantiene el 29 ene 2027, 7:30-10:30 p. m., en el Teatro Colsubsidio. Entra en la ventana el 2026-12-30. 2026-12-27: Vamos Eventos da 27 ene, $89.600; las demás fuentes dicen 29 ene. Vale la fecha de la boletería oficial. 2026-12-28: Boletería oficial (leída hoy, https://teatrocolsubsidio.checkout.tuboleta.com/list/events?lang=en): «Friday, 29 January 2027 19:30», agotado. Hard Salsa (leído hoy) coincide. Sin cambios; entra en la ventana el 2026-12-30."
+    "revisado": "2026-12-29",
+    "motivo": "Pendiente de entrar en la ventana de 30 días (entra el 2026-12-30). 2026-12-13: el calendario de Hard Salsa (leído hoy) sigue listando el 29 ene 2027, 7:30–10:30 p. m., en el Teatro Colsubsidio. 2026-12-14: el 29 ene 2027 queda fuera de la ventana de hoy (14 dic 2026 a 13 ene 2027). Entra el 2026-12-30. Sigue confirmado y a la espera; no se integra todavía. No se pudo releer el calendario de Hard Salsa porque el permiso de la URL no se respondió. 2026-12-15: quehacer.enbogota.app lo pone el 27 ene a las 7:00 a. m., pero sus fechas y horas de Tuboleta salen mal en otros eventos; se mantiene el 29 ene. Reconfirmar al entrar en ventana. 2026-12-16: el calendario de Hard Salsa (copia del 15 dic) mantiene el 29 ene 2027, 7:30 p. m. Sigue fuera de la ventana hasta el 2026-12-30. 2026-12-17: Hard Salsa, leído hoy, mantiene el 29 ene 2027, 7:30 p. m. No se integra porque faltan 43 días y la guía solo publica a 30: entra el 2026-12-30. 2026-12-19: la boletería oficial del Teatro Colsubsidio (leída hoy) mantiene a Luis Enrique el viernes 29 ene 2027 a las 19:30, agotado, y Hard Salsa (leído hoy) da 7:30–10:30 p. m. en Av. El Dorado #25-40. Sigue fuera de la ventana hasta el 2026-12-30. 2026-12-20: la boletería oficial del Teatro Colsubsidio (leída hoy) mantiene a Luis Enrique el viernes 29 ene 2027 a las 19:30, agotado; Hard Salsa (copia del 19 dic) igual, 7:30–10:30 p. m., Av. El Dorado #25-40. Sigue confirmado; entra en la ventana el 2026-12-30. 2026-12-22: el calendario de Hard Salsa (leído hoy) sigue listando a Luis Enrique el 29 ene 2027, 7:30–10:30 p. m., Teatro Colsubsidio. Entra en la ventana el 2026-12-30. 2026-12-24: Sigue fuera de la ventana de hoy (hasta el 2027-01-23); entra el 2026-12-30. Sin cambios. 2026-12-25: No se pudo releer la boletería del Teatro Colsubsidio (permiso no respondido). El calendario de Hard Salsa (leído hoy) mantiene el 29 ene 2027, 7:30-10:30 p. m., en el Teatro Colsubsidio. Entra en la ventana el 2026-12-30. 2026-12-27: Vamos Eventos da 27 ene, $89.600; las demás fuentes dicen 29 ene. Vale la fecha de la boletería oficial. 2026-12-28: Boletería oficial (leída hoy, https://teatrocolsubsidio.checkout.tuboleta.com/list/events?lang=en): «Friday, 29 January 2027 19:30», agotado. Hard Salsa (leído hoy) coincide. Sin cambios; entra en la ventana el 2026-12-30. 2026-12-29: Parche x Bogotá (leído hoy) y Canal Capital (nota del 26 dic 2026, leída hoy) mantienen a Luis Enrique el vie 29 ene 2027 en el Teatro Colsubsidio, 7:30 p. m. La boletería oficial no se pudo releer hoy (permiso no respondido). Hoy la ventana llega al 28 ene: entra mañana, 2026-12-30."
   },
   {
     "id": "surco",
@@ -3234,10 +3246,10 @@
     ],
     "evidencia": [],
     "confianza": "baja",
-    "estado": "pendiente",
+    "estado": "descartado",
     "detectado": "2026-12-14",
-    "revisado": "2026-12-15",
-    "motivo": "Es un hostal con noches ocasionales, no un sitio de salsa con programación regular. Hay una sola mención y es vaga. Falta ver si tiene noches fijas. Si no mejora en 14 días, se descarta. 2026-12-15: sin señales nuevas en las búsquedas del día. Plazo: 2026-12-28."
+    "revisado": "2026-12-29",
+    "motivo": "Es un hostal con noches ocasionales, no un sitio de salsa con programación regular. Hay una sola mención y es vaga. Falta ver si tiene noches fijas. Si no mejora en 14 días, se descarta. 2026-12-15: sin señales nuevas en las búsquedas del día. Plazo: 2026-12-28. 2026-12-29: Plazo vencido (2026-12-28) sin señales nuevas: la búsqueda de hoy no dio programación fija ni cuenta propia. Descartado por la regla de los 14 días en baja."
   },
   {
     "id": "evento-latino-power-cumbia-y-salsa-2026-12-19",
@@ -4428,6 +4440,12 @@
         "plataforma": "otro",
         "fecha": "2026-12-28",
         "nota": "SalsaVida (leído hoy): Festival Centro 2027, 18.ª edición, jue 11 a dom 14 feb 2027, Teatro FUGA y La Milla del Bronx, entrada libre, 41 actos; nombra a Los Juglares de Velosa (homenaje a Jorge Velosa), Los Corraleros de Majagual, Semblanzas del Río Guapi, Briela Ojeda, Pedrina y Black Pantera."
+      },
+      {
+        "url": "https://canaltrece.com.co/noticias/festival-centro-bogota/",
+        "plataforma": "prensa",
+        "fecha": "2026-12-26",
+        "nota": "Fechas, escenarios y cartel; sin programación por día ni precio."
       }
     ],
     "evidencia": [
@@ -4437,8 +4455,8 @@
     "confianza": "alta",
     "estado": "pendiente",
     "detectado": "2026-12-21",
-    "revisado": "2026-12-28",
-    "motivo": "Fechas, escenarios y cartel oficiales, pero falta la programación por día (qué artista toca cuándo y dónde) y el precio, que la guía necesita para cada evento. Fuera de la ventana: entra el 2027-01-12. Buscar la programación por día a comienzos de enero. 2026-12-23: la página de la Alcaldía con el cartel (19 dic 2026) sigue sin programación por día ni precios; falta un artista por anunciar. Sin cambios. 2026-12-24: Sin novedades; sigue sin programación por día. Entra en la ventana el 2027-01-12. 2026-12-25: Sin novedades: SalsaVida lo lista del 11 al 14 feb, sin programación por día. Entra en la ventana el 2027-01-12. 2026-12-28: SalsaVida confirma fechas y nombra artistas de los géneros de la guía (Los Corraleros de Majagual, Semblanzas del Río Guapi, Los Juglares de Velosa). Falta la programación por día y hora. Entra en la ventana el 2027-01-12."
+    "revisado": "2026-12-29",
+    "motivo": "Fechas, escenarios y cartel oficiales, pero falta la programación por día (qué artista toca cuándo y dónde) y el precio, que la guía necesita para cada evento. Fuera de la ventana: entra el 2027-01-12. Buscar la programación por día a comienzos de enero. 2026-12-23: la página de la Alcaldía con el cartel (19 dic 2026) sigue sin programación por día ni precios; falta un artista por anunciar. Sin cambios. 2026-12-24: Sin novedades; sigue sin programación por día. Entra en la ventana el 2027-01-12. 2026-12-25: Sin novedades: SalsaVida lo lista del 11 al 14 feb, sin programación por día. Entra en la ventana el 2027-01-12. 2026-12-28: SalsaVida confirma fechas y nombra artistas de los géneros de la guía (Los Corraleros de Majagual, Semblanzas del Río Guapi, Los Juglares de Velosa). Falta la programación por día y hora. Entra en la ventana el 2027-01-12. 2026-12-29: Canal Trece (19 dic, actualizado 26 dic, leído hoy): 11-14 feb 2027, Teatro FUGA y La Milla del Bronx Distrito Creativo, 41 propuestas; la FUGA todavía no publica horarios por día ni precio (ediciones 2023-2026 fueron gratis). Sin cambios: sigue pendiente de la programación por día."
   },
   {
     "id": "evento-gato-e-monte-lolabum-colsubsidio-2027-02-05",
@@ -4537,8 +4555,8 @@
     "confianza": "baja",
     "estado": "pendiente",
     "detectado": "2026-12-22",
-    "revisado": "2026-12-22",
-    "motivo": "Es un productor, no un lugar. La primera fecha de 2027 (13 mar) está muy fuera de la ventana y sin lugar. Retomar a mediados de febrero de 2027; no descartar por edad. Tambora Records podría ser una sala candidata si programa en público."
+    "revisado": "2026-12-29",
+    "motivo": "Es un productor, no un lugar. La primera fecha de 2027 (13 mar) está muy fuera de la ventana y sin lugar. Retomar a mediados de febrero de 2027; no descartar por edad. Tambora Records podría ser una sala candidata si programa en público. 2026-12-29: marimbea.com/eventos (leído hoy) confirma que la primera fecha de 2027 es el 13 mar, 7 p. m., todavía sin lugar ni precio. Sin cambios; retomar a mediados de febrero."
   },
   {
     "id": "evento-nick-salas-galeria-cafe-libro-2026-12-26",
@@ -4605,8 +4623,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-24",
-    "revisado": "2026-12-28",
-    "motivo": "Una sola fuente no oficial, sin artista, sede exacta ni precio. La búsqueda por el título no dio resultados. Buscar en la agenda oficial de Galería Café Libro y en SalsaVida. 2026-12-25: Oído en Vivo (leído hoy) mantiene la fecha y la hora (10:30 p. m.). SalsaVida no la lista y la búsqueda no dio otra fuente; la web oficial de Galería Café Libro está bloqueada por la red. Sigue en media. 2026-12-26: Oído en Vivo (leído hoy) mantiene la fecha y las 10:30 p. m. La guía de sociales de SalsaVida (26 dic a 8 ene) no la lista y la búsqueda no dio otra fuente. Sigue en media. 2026-12-27: Ya se pudo leer la página oficial de eventos de Galería Café Libro (https://galeriacafelibro.com.co/page/eventos). Solo lista la cena y la fiesta de Año Nuevo del 31 dic en Parque 93 y a IndiviDuo el 30 ene 2027 en Parque 93; este evento no aparece. Tampoco está en Roll Vibes (que cubre hasta el 9 ene) ni en SalsaVida. Oído en Vivo no se pudo releer hoy (sin permiso de acceso). Sigue en media, con indicios en contra; si la web oficial no lo publica 3 días antes de la fecha, descartar. 2026-12-28: Oído en Vivo (releído hoy) lo mantiene, sin artista. La web oficial de Galería Café Libro no se pudo leer hoy (redirección en bucle entre http y https); Songkick lista 0 eventos próximos en Parque 93; SalsaVida (calendario hasta el 10 ene, leído hoy) no lo incluye. Sigue en media. Fecha límite: si el 30 dic no aparece en la web oficial ni en otra fuente, descartar."
+    "revisado": "2026-12-29",
+    "motivo": "Una sola fuente no oficial, sin artista, sede exacta ni precio. La búsqueda por el título no dio resultados. Buscar en la agenda oficial de Galería Café Libro y en SalsaVida. 2026-12-25: Oído en Vivo (leído hoy) mantiene la fecha y la hora (10:30 p. m.). SalsaVida no la lista y la búsqueda no dio otra fuente; la web oficial de Galería Café Libro está bloqueada por la red. Sigue en media. 2026-12-26: Oído en Vivo (leído hoy) mantiene la fecha y las 10:30 p. m. La guía de sociales de SalsaVida (26 dic a 8 ene) no la lista y la búsqueda no dio otra fuente. Sigue en media. 2026-12-27: Ya se pudo leer la página oficial de eventos de Galería Café Libro (https://galeriacafelibro.com.co/page/eventos). Solo lista la cena y la fiesta de Año Nuevo del 31 dic en Parque 93 y a IndiviDuo el 30 ene 2027 en Parque 93; este evento no aparece. Tampoco está en Roll Vibes (que cubre hasta el 9 ene) ni en SalsaVida. Oído en Vivo no se pudo releer hoy (sin permiso de acceso). Sigue en media, con indicios en contra; si la web oficial no lo publica 3 días antes de la fecha, descartar. 2026-12-28: Oído en Vivo (releído hoy) lo mantiene, sin artista. La web oficial de Galería Café Libro no se pudo leer hoy (redirección en bucle entre http y https); Songkick lista 0 eventos próximos en Parque 93; SalsaVida (calendario hasta el 10 ene, leído hoy) no lo incluye. Sigue en media. Fecha límite: si el 30 dic no aparece en la web oficial ni en otra fuente, descartar. 2026-12-29: Ni Oído en Vivo ni la web oficial de Galería Café Libro se pudieron leer hoy (permiso no respondido). La búsqueda no dio otra fuente y la guía de SalsaVida (leída hoy, 29 dic a 10 ene) no lo lista: solo la fiesta de Año Nuevo con Punto Baré. Sigue en media; se mantiene el plazo de descarte anotado."
   },
   {
     "id": "evento-zafra-orquesta-galeria-cafe-libro-2027-01-09",
@@ -4636,8 +4654,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-24",
-    "revisado": "2026-12-28",
-    "motivo": "Una sola fuente no oficial; la búsqueda no dio otra. Falta la agenda oficial de Galería Café Libro, la sede y el precio. 2026-12-25: Oído en Vivo (leído hoy) mantiene la fecha y la hora (10:30 p. m.). SalsaVida no la lista y la búsqueda no dio otra fuente; la web oficial de Galería Café Libro está bloqueada por la red. Sigue en media. 2026-12-26: Oído en Vivo (leído hoy) mantiene la fecha y las 10:30 p. m. La guía de sociales de SalsaVida (26 dic a 8 ene) no la lista y la búsqueda no dio otra fuente. Sigue en media. 2026-12-27: Ya se pudo leer la página oficial de eventos de Galería Café Libro (https://galeriacafelibro.com.co/page/eventos). Solo lista la cena y la fiesta de Año Nuevo del 31 dic en Parque 93 y a IndiviDuo el 30 ene 2027 en Parque 93; este evento no aparece. Tampoco está en Roll Vibes (que cubre hasta el 9 ene) ni en SalsaVida. Oído en Vivo no se pudo releer hoy (sin permiso de acceso). Sigue en media, con indicios en contra; si la web oficial no lo publica 3 días antes de la fecha, descartar. 2026-12-28: Oído en Vivo (releído hoy) lo mantiene. La búsqueda de «Zafra Orquesta» no dio otra fuente; la web oficial de Galería Café Libro no se pudo leer (redirección en bucle); SalsaVida (hasta el 10 ene) no lo lista. Sigue en media; descartar el 6 ene si no aparece en la web oficial."
+    "revisado": "2026-12-29",
+    "motivo": "Una sola fuente no oficial; la búsqueda no dio otra. Falta la agenda oficial de Galería Café Libro, la sede y el precio. 2026-12-25: Oído en Vivo (leído hoy) mantiene la fecha y la hora (10:30 p. m.). SalsaVida no la lista y la búsqueda no dio otra fuente; la web oficial de Galería Café Libro está bloqueada por la red. Sigue en media. 2026-12-26: Oído en Vivo (leído hoy) mantiene la fecha y las 10:30 p. m. La guía de sociales de SalsaVida (26 dic a 8 ene) no la lista y la búsqueda no dio otra fuente. Sigue en media. 2026-12-27: Ya se pudo leer la página oficial de eventos de Galería Café Libro (https://galeriacafelibro.com.co/page/eventos). Solo lista la cena y la fiesta de Año Nuevo del 31 dic en Parque 93 y a IndiviDuo el 30 ene 2027 en Parque 93; este evento no aparece. Tampoco está en Roll Vibes (que cubre hasta el 9 ene) ni en SalsaVida. Oído en Vivo no se pudo releer hoy (sin permiso de acceso). Sigue en media, con indicios en contra; si la web oficial no lo publica 3 días antes de la fecha, descartar. 2026-12-28: Oído en Vivo (releído hoy) lo mantiene. La búsqueda de «Zafra Orquesta» no dio otra fuente; la web oficial de Galería Café Libro no se pudo leer (redirección en bucle); SalsaVida (hasta el 10 ene) no lo lista. Sigue en media; descartar el 6 ene si no aparece en la web oficial. 2026-12-29: Ni Oído en Vivo ni la web oficial de Galería Café Libro se pudieron leer hoy (permiso no respondido). La búsqueda no dio otra fuente y la guía de SalsaVida (leída hoy, 29 dic a 10 ene) no lo lista: solo la fiesta de Año Nuevo con Punto Baré. Sigue en media; se mantiene el plazo de descarte anotado."
   },
   {
     "id": "evento-corraleros-plaza-de-andres-el-retiro-2026-12-31",
@@ -4700,8 +4718,8 @@
     "confianza": "alta",
     "estado": "confirmado",
     "detectado": "2026-12-24",
-    "revisado": "2026-12-28",
-    "motivo": "Una sola fuente no oficial para Bogotá. Visit Bogotá y Revista DC no la mencionan. Falta una fuente de Andrés Carne de Res (web, redes o boletería), la dirección exacta y el precio. 2026-12-25: Oído en Vivo (leído hoy) la mantiene: 31 dic, 7:00 p. m., Tropical. La búsqueda no encontró fuente de Andrés Carne de Res ni de prensa. Sigue en media; si no aparece fuente oficial antes del 31, descartar. 2026-12-26: Oído en Vivo (leído hoy) la mantiene (31 dic, 7:00 p. m., Tropical). La búsqueda por «Plaza de Andrés» y El Retiro no dio fuente de Andrés ni de prensa. Sigue en media; descartar el 31 si no aparece fuente oficial. 2026-12-27: Pasa a confirmado (alta) por dos fuentes recientes e independientes que coinciden en fecha, hora y lugar: Oído en Vivo (con artista) y Roll Vibes/Oazis (con dirección Calle 81 #11-94 y precio $135.000, tomados del registro PULEP). Ojo: el nombre de Los Típicos Corraleros de Majagual solo aparece en Oído en Vivo, y la web de Andrés Carne de Res (/programate/) no lista este evento. Recomendación: publicarlo con el artista «según la agenda Oído en Vivo» o sin artista, y que lo decida el director. 2026-12-27 (backend): no integrado. Solo Oído en Vivo (listado de ciudad, agregador no oficial) vincula a Los Típicos Corraleros con el evento; Roll Vibes y Oazis no nombran artista y lo describen de forma genérica (salsa y bachata / Fiestas). Sin género verificable no entra. Descartar el 31 si no aparece fuente oficial. 2026-12-28: Sin fuente oficial nueva. La web de Andrés Carne de Res no carga (error del sitio), Roll Vibes y la ficha de evento de Oazis no se pudieron leer (sin permiso), y la búsqueda no dio prensa ni boletería con el artista. Oído en Vivo (releído hoy) mantiene a Los Típicos Corraleros de Majagual; Oazis (releído hoy) mantiene fecha, hora, dirección y precio. Indicio a favor, no prueba: la agrupación está en Bogotá en esas fechas para el cartel del Festival Centro (11-14 feb 2027, SalsaVida) y de gira de fin de año (Bucaramanga, 26 dic). FICHA PARA EL BACKEND (si el director acepta el artista con una sola fuente): lugar nuevo «La Plaza de Andrés (C.C. El Retiro)», Calle 81 #11-94, Zona T/El Retiro, Chapinero; evento jue 2026-12-31, 19:00; precio $135.000; artista Los Típicos Corraleros de Majagual (según la agenda Oído en Vivo); género cumbia/caribe (tropical: porro y cumbia); fuente principal https://oazis.app/en/venue/la-plaza-de-andres-c-c-el-retiro (fecha, hora, dirección, precio) y fuente del artista https://oidoenvivo.com/ciudad/bogota. Alternativa: publicarlo sin artista no sirve, porque sin artista no hay género verificable. Si el director no acepta la fuente única del artista, descartar el 31. 2026-12-28 (director): no se integra. El artista solo lo da un agregador no oficial (Oído en Vivo) y Roll Vibes lo describe como salsa y bachata, así que el género no es verificable; ante la duda, no se publica. Descartar el 31 si no aparece fuente oficial."
+    "revisado": "2026-12-29",
+    "motivo": "Una sola fuente no oficial para Bogotá. Visit Bogotá y Revista DC no la mencionan. Falta una fuente de Andrés Carne de Res (web, redes o boletería), la dirección exacta y el precio. 2026-12-25: Oído en Vivo (leído hoy) la mantiene: 31 dic, 7:00 p. m., Tropical. La búsqueda no encontró fuente de Andrés Carne de Res ni de prensa. Sigue en media; si no aparece fuente oficial antes del 31, descartar. 2026-12-26: Oído en Vivo (leído hoy) la mantiene (31 dic, 7:00 p. m., Tropical). La búsqueda por «Plaza de Andrés» y El Retiro no dio fuente de Andrés ni de prensa. Sigue en media; descartar el 31 si no aparece fuente oficial. 2026-12-27: Pasa a confirmado (alta) por dos fuentes recientes e independientes que coinciden en fecha, hora y lugar: Oído en Vivo (con artista) y Roll Vibes/Oazis (con dirección Calle 81 #11-94 y precio $135.000, tomados del registro PULEP). Ojo: el nombre de Los Típicos Corraleros de Majagual solo aparece en Oído en Vivo, y la web de Andrés Carne de Res (/programate/) no lista este evento. Recomendación: publicarlo con el artista «según la agenda Oído en Vivo» o sin artista, y que lo decida el director. 2026-12-27 (backend): no integrado. Solo Oído en Vivo (listado de ciudad, agregador no oficial) vincula a Los Típicos Corraleros con el evento; Roll Vibes y Oazis no nombran artista y lo describen de forma genérica (salsa y bachata / Fiestas). Sin género verificable no entra. Descartar el 31 si no aparece fuente oficial. 2026-12-28: Sin fuente oficial nueva. La web de Andrés Carne de Res no carga (error del sitio), Roll Vibes y la ficha de evento de Oazis no se pudieron leer (sin permiso), y la búsqueda no dio prensa ni boletería con el artista. Oído en Vivo (releído hoy) mantiene a Los Típicos Corraleros de Majagual; Oazis (releído hoy) mantiene fecha, hora, dirección y precio. Indicio a favor, no prueba: la agrupación está en Bogotá en esas fechas para el cartel del Festival Centro (11-14 feb 2027, SalsaVida) y de gira de fin de año (Bucaramanga, 26 dic). FICHA PARA EL BACKEND (si el director acepta el artista con una sola fuente): lugar nuevo «La Plaza de Andrés (C.C. El Retiro)», Calle 81 #11-94, Zona T/El Retiro, Chapinero; evento jue 2026-12-31, 19:00; precio $135.000; artista Los Típicos Corraleros de Majagual (según la agenda Oído en Vivo); género cumbia/caribe (tropical: porro y cumbia); fuente principal https://oazis.app/en/venue/la-plaza-de-andres-c-c-el-retiro (fecha, hora, dirección, precio) y fuente del artista https://oidoenvivo.com/ciudad/bogota. Alternativa: publicarlo sin artista no sirve, porque sin artista no hay género verificable. Si el director no acepta la fuente única del artista, descartar el 31. 2026-12-28 (director): no se integra. El artista solo lo da un agregador no oficial (Oído en Vivo) y Roll Vibes lo describe como salsa y bachata, así que el género no es verificable; ante la duda, no se publica. Descartar el 31 si no aparece fuente oficial. 2026-12-29: Sin fuente oficial nueva: la búsqueda no dio boletería ni prensa con el artista, y Oído en Vivo no se pudo releer hoy. Sigue sin integrar por decisión del director (28 dic); descartar el 31 dic si no aparece fuente oficial."
   },
   {
     "id": "fatima-hostel",
@@ -4916,8 +4934,8 @@
     "confianza": "baja",
     "estado": "pendiente",
     "detectado": "2026-12-27",
-    "revisado": "2026-12-28",
-    "motivo": "El evento es real (boletería oficial), pero falta el cartel y el género. Queda fuera de la ventana de hoy (27 dic a 26 ene). Buscar el cartel en los próximos días. 2026-12-28: La boletería de Latino Power no se pudo releer (sin permiso) y la búsqueda de «Festival MEDIUM» no dio resultados. Sin cartel ni género. Entra en la ventana el 2026-12-30. Sigue en baja; descartar el 10 ene si no aparece el cartel."
+    "revisado": "2026-12-29",
+    "motivo": "El evento es real (boletería oficial), pero falta el cartel y el género. Queda fuera de la ventana de hoy (27 dic a 26 ene). Buscar el cartel en los próximos días. 2026-12-28: La boletería de Latino Power no se pudo releer (sin permiso) y la búsqueda de «Festival MEDIUM» no dio resultados. Sin cartel ni género. Entra en la ventana el 2026-12-30. Sigue en baja; descartar el 10 ene si no aparece el cartel. 2026-12-29: La boletería de Latino Power no se pudo leer hoy (permiso no respondido) y la búsqueda de «Festival MEDIUM» solo devuelve el MFEST de Santiago de Chile, que no tiene relación. Sin cartel ni género. Sigue en baja; descartar el 10 ene si no aparece el cartel."
   },
   {
     "id": "evento-sonora-extrema-galeria-cafe-libro-2027-01-16",
@@ -4947,8 +4965,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-28",
-    "revisado": "2026-12-28",
-    "motivo": "Una sola fuente reciente no oficial (Oído en Vivo). La web oficial de Galería Café Libro no se pudo leer hoy (redirección en bucle) y SalsaVida no cubre esa fecha todavía. Falta la sede y el precio. Buscar en la web oficial y en Hard Salsa; descartar el 13 ene si no aparece."
+    "revisado": "2026-12-29",
+    "motivo": "Una sola fuente reciente no oficial (Oído en Vivo). La web oficial de Galería Café Libro no se pudo leer hoy (redirección en bucle) y SalsaVida no cubre esa fecha todavía. Falta la sede y el precio. Buscar en la web oficial y en Hard Salsa; descartar el 13 ene si no aparece. 2026-12-29: Ni Oído en Vivo ni la web oficial de Galería Café Libro se pudieron leer hoy (permiso no respondido). La búsqueda no dio otra fuente y la guía de SalsaVida (leída hoy, 29 dic a 10 ene) no lo lista: solo la fiesta de Año Nuevo con Punto Baré. Sigue en media; se mantiene el plazo de descarte anotado."
   },
   {
     "id": "evento-noches-magicas-usaquen-altablanca-2026-12-30",
@@ -4964,6 +4982,12 @@
         "plataforma": "otro",
         "fecha": "2026-12-28",
         "nota": "Oído en Vivo: «Noches Mágicas Usaquén», mié 30 dic 2026, 10:00 a. m., Parque Altablanca; Quinteto Potosí, Cuarteto BCO, Mariachi Mayoral, Trío Ópalo, Luna Llena Salsa Band, Bogotá Pachanga Band, Guajeo, Son Pimienta, Boca de Serpiente, Mariachi de San Pedro y otros."
+      },
+      {
+        "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-y-eventos-imperdibles-en-bogota-del-18-al-31-de-diciembre-2026",
+        "plataforma": "otro",
+        "fecha": "2026-12-29",
+        "nota": "Agenda oficial 18-31 dic: nada el 30 ni el 31 dic; no menciona Altablanca."
       }
     ],
     "evidencia": [
@@ -4972,8 +4996,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-28",
-    "revisado": "2026-12-28",
-    "motivo": "Una sola fuente no oficial y la hora (10:00 a. m.) parece la de inicio del listado, no la de la salsa. Las fuentes oficiales leídas hoy no lo respaldan: bogota.gov.co (novenas en Usaquén) solo da Noches Mágicas del 16 al 23 dic; Suba Alternativa (15 dic) da dos jornadas, 16 dic (Plazoleta La Mariposa) y 17 dic (Cancha Chaparral); Visit Bogotá da 17-22 dic en Parque Alcalá; las agendas de Navidad es Cultura (18-31 dic) no mencionan Altablanca. Descartar el 30 dic si no aparece fuente oficial."
+    "revisado": "2026-12-29",
+    "motivo": "Una sola fuente no oficial y la hora (10:00 a. m.) parece la de inicio del listado, no la de la salsa. Las fuentes oficiales leídas hoy no lo respaldan: bogota.gov.co (novenas en Usaquén) solo da Noches Mágicas del 16 al 23 dic; Suba Alternativa (15 dic) da dos jornadas, 16 dic (Plazoleta La Mariposa) y 17 dic (Cancha Chaparral); Visit Bogotá da 17-22 dic en Parque Alcalá; las agendas de Navidad es Cultura (18-31 dic) no mencionan Altablanca. Descartar el 30 dic si no aparece fuente oficial. 2026-12-29: Sin fuente oficial nueva. La agenda oficial de la Alcaldía del 18 al 31 dic (leída hoy) no tiene eventos el 30 ni el 31 dic, y la búsqueda por «Altablanca» solo devuelve las Noches Mágicas del 16 al 23 dic y notas de 2025. Oído en Vivo no se pudo releer hoy. Indicios en contra; descartar mañana (30 dic) si no aparece fuente oficial."
   },
   {
     "id": "evento-herencia-de-timbiqui-colsubsidio-2027-03-19",
@@ -5024,5 +5048,52 @@
     "detectado": "2026-12-28",
     "revisado": "2026-12-28",
     "motivo": "El evento es seguro (fuente oficial), pero el encaje de género es dudoso: es pop experimental con raíces caribeñas y afrocolombianas. Lo decide el director, como con Gato 'e Monte. Falta el precio. Fuera de la ventana: entra el 2027-02-04."
+  },
+  {
+    "id": "el-gato-gris",
+    "clase": "lugar",
+    "nombre": "El Gato Gris (La Candelaria)",
+    "hipotesis": "Restaurante-bar en La Candelaria (Carrera 1a #12B-12) con música latina en vivo; falta saber si programa salsa, son o músicas colombianas con regularidad y si hay baile.",
+    "generos_probables": [
+      "salsa"
+    ],
+    "senales": [
+      {
+        "url": "https://wanderlog.com/es/list/geoCategory/818791/los-mejores-bares-con-m%C3%BAsica-en-vivo-en-bogota",
+        "plataforma": "maps",
+        "fecha": "2026-11-28",
+        "nota": "Wanderlog (copia del 28 nov 2026): El Gato Gris, Carrera 1a #12B-12, La Candelaria, música latina en vivo. Sin fecha propia de las reseñas."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-29",
+    "revisado": "2026-12-29",
+    "motivo": "Una sola mención en un agregador, sin fecha ni género concreto. La búsqueda de hoy no dio programación de 2026 ni cuenta propia. Falta cuenta o web propia con agenda y saber si la música es de los géneros de la guía o solo ambiente para turistas. Descartar el 2027-01-12 si no mejora."
+  },
+  {
+    "id": "punto-g-galerias",
+    "clase": "lugar",
+    "nombre": "Punto G (Galerías)",
+    "hipotesis": "Bar en Galerías (Calle 53B #25-21, local 6) con música en vivo de reggae, rock en español, salsa y ritmos tradicionales colombianos.",
+    "generos_probables": [
+      "salsa",
+      "cumbia"
+    ],
+    "senales": [
+      {
+        "url": "https://wanderlog.com/es/list/geoCategory/818791/los-mejores-bares-con-m%C3%BAsica-en-vivo-en-bogota",
+        "plataforma": "maps",
+        "fecha": "2026-11-28",
+        "nota": "Wanderlog (copia del 28 nov 2026): Punto G, Cl. 53b #25-21 Loc 6; reggae, rock en español, salsa y ritmos tradicionales colombianos."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "baja",
+    "estado": "pendiente",
+    "detectado": "2026-12-29",
+    "revisado": "2026-12-29",
+    "motivo": "Una sola mención en un agregador, sin fecha. La búsqueda de hoy no lo encontró (el nombre se confunde con otros resultados). Mezcla de géneros: la salsa y lo colombiano serían parte, no el eje. Falta cuenta propia, agenda y confirmar que sigue abierto. Descartar el 2027-01-12 si no mejora."
   }
 ]
