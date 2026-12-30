@@ -1200,6 +1200,32 @@
     "verificado": "2026-12-28"
   },
   {
+    "id": "teatro-colsubsidio",
+    "nombre": "Teatro Colsubsidio",
+    "tipo": "escenario",
+    "generos": [
+      "salsa",
+      "currulao"
+    ],
+    "descripcion": "Teatro de gran formato sobre la Calle 26. Su temporada con boletería incluye cada tanto conciertos de salsa y de músicas del Pacífico, ideales para escuchar sentado.",
+    "barrio": null,
+    "zona": "Teusaquillo",
+    "direccion": "Av. El Dorado (Calle 26) # 25-40",
+    "horario": null,
+    "programacion_fija": [],
+    "cover": "Según el evento",
+    "instagram": null,
+    "web": null,
+    "facebook": null,
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Teatro+Colsubsidio+Bogota",
+    "fuentes": [
+      "https://teatrocolsubsidio.checkout.tuboleta.com/list/events",
+      "https://wanderlog.com/place/details/9111812",
+      "https://www.expedia.com/Roberto-Arias-Perez-Colsubsidio-Theater-Teusaquillo.d553248621592457077.Vacation-Attraction"
+    ],
+    "verificado": "2026-12-30"
+  },
+  {
     "id": "teatro-el-ensueno",
     "nombre": "Teatro El Ensueño",
     "tipo": "escenario",

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T10:04:56-05:00",
+  "actualizado": "2026-12-30T10:04:04-05:00",
   "eventos": [
     {
       "id": "planetario-de-bogota-2026-12-30-pico-tropico",
@@ -143,6 +143,17 @@
       "genero": "salsa",
       "precio": null,
       "fuente": "https://www.eventsoon.com/eventos/the-jazz-room-corazon-de-cuba-bogota-2027"
+    },
+    {
+      "id": "teatro-colsubsidio-2027-01-29-luis-enrique",
+      "bar_id": "teatro-colsubsidio",
+      "fecha": "2027-01-29",
+      "hora": "19:30",
+      "titulo": "Luis Enrique en concierto (boletería agotada)",
+      "artista": "Luis Enrique",
+      "genero": "salsa",
+      "precio": null,
+      "fuente": "https://teatrocolsubsidio.checkout.tuboleta.com/list/events"
     }
   ]
 }
