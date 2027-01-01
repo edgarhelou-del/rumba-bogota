@@ -439,8 +439,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-24",
-    "motivo": "Hard Salsa (reciente) + Pulzo (2024, >12 meses). Muy probable; falta una segunda fuente de 2026. 2026-12-09: búsqueda sin fuente nueva de 2026 (solo blog de 2007, Waze y directorios sin fecha). 2026-12-10: búsqueda sin fuente nueva de 2026. 2026-12-11: vota.org (leída) dice que es un local de salsa con ambiente old-school y noches de vinilo, pero sin fecha y con otra dirección (Calle 2 / Cra. 78Q, Fontibón). Sigue sin fuente de 2026 distinta de Hard Salsa. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-13: búsqueda sin fuentes nuevas. 2026-12-15: búsqueda sin fuente nueva de 2026. 2026-12-19: búsqueda sin fuente nueva de 2026. 2026-12-20: búsqueda sin fuentes nuevas. 2026-12-21: búsqueda sin fuentes nuevas. 2026-12-22: búsqueda sin fuentes nuevas. 2026-12-23: búsqueda sin fuentes nuevas. 2026-12-24: Búsqueda sin fuentes nuevas de 2026."
+    "revisado": "2027-01-01",
+    "motivo": "Hard Salsa (reciente) + Pulzo (2024, >12 meses). Muy probable; falta una segunda fuente de 2026. 2026-12-09: búsqueda sin fuente nueva de 2026 (solo blog de 2007, Waze y directorios sin fecha). 2026-12-10: búsqueda sin fuente nueva de 2026. 2026-12-11: vota.org (leída) dice que es un local de salsa con ambiente old-school y noches de vinilo, pero sin fecha y con otra dirección (Calle 2 / Cra. 78Q, Fontibón). Sigue sin fuente de 2026 distinta de Hard Salsa. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-13: búsqueda sin fuentes nuevas. 2026-12-15: búsqueda sin fuente nueva de 2026. 2026-12-19: búsqueda sin fuente nueva de 2026. 2026-12-20: búsqueda sin fuentes nuevas. 2026-12-21: búsqueda sin fuentes nuevas. 2026-12-22: búsqueda sin fuentes nuevas. 2026-12-23: búsqueda sin fuentes nuevas. 2026-12-24: Búsqueda sin fuentes nuevas de 2026. 2027-01-01: búsqueda sin fuentes nuevas (solo guías viejas y Las2orillas sin fecha)."
   },
   {
     "id": "habana-93",
@@ -876,8 +876,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-22",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-19: búsqueda sin fuentes nuevas. 2026-12-20: búsqueda sin fuentes nuevas. 2026-12-21: búsqueda sin fuentes nuevas. 2026-12-22: búsqueda sin fuentes nuevas."
+    "revisado": "2027-01-01",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-19: búsqueda sin fuentes nuevas. 2026-12-20: búsqueda sin fuentes nuevas. 2026-12-21: búsqueda sin fuentes nuevas. 2026-12-22: búsqueda sin fuentes nuevas. 2027-01-01: búsqueda sin fuentes nuevas."
   },
   {
     "id": "alpamanda",
@@ -899,8 +899,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-22",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-19: la búsqueda devuelve una cuenta de Instagram (@alpamandandina, «Alpamanda bar andino») que no se pudo leer; sin fecha ni programación visibles. Sigue en media. 2026-12-21: búsqueda sin fuentes nuevas. 2026-12-22: búsqueda sin fuentes nuevas."
+    "revisado": "2027-01-01",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-12: búsqueda sin fuentes nuevas. 2026-12-19: la búsqueda devuelve una cuenta de Instagram (@alpamandandina, «Alpamanda bar andino») que no se pudo leer; sin fecha ni programación visibles. Sigue en media. 2026-12-21: búsqueda sin fuentes nuevas. 2026-12-22: búsqueda sin fuentes nuevas. 2027-01-01: búsqueda sin fuentes nuevas."
   },
   {
     "id": "pulso-cafe-bar",
@@ -1058,8 +1058,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-08",
-    "revisado": "2026-12-24",
-    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-23: búsqueda sin fuentes nuevas. 2026-12-24: Nueva mención (Candelaria TV, rutas 24/7 oct–nov 2026) que confirma que el lugar programa música en vivo, pero en el circuito de cultura urbana y sin géneros. No sube de nivel."
+    "revisado": "2027-01-01",
+    "motivo": "Una sola fuente no oficial reciente; buscar segunda fuente o cuenta propia. 2026-12-23: búsqueda sin fuentes nuevas. 2026-12-24: Nueva mención (Candelaria TV, rutas 24/7 oct–nov 2026) que confirma que el lugar programa música en vivo, pero en el circuito de cultura urbana y sin géneros. No sube de nivel. 2027-01-01: búsqueda sin fuentes nuevas."
   },
   {
     "id": "evento-navidad-colombiana-monserrate",
@@ -4120,8 +4120,8 @@
     "confianza": "alta",
     "estado": "confirmado",
     "detectado": "2026-12-19",
-    "revisado": "2026-12-31",
-    "motivo": "Boletería oficial. Fuera de la ventana de 30 días: entra el 2027-01-20. No integrar antes. Falta el precio. 2026-12-20: la boletería oficial (leída hoy) mantiene GRUPO GALÉ - 35 AÑOS el vie 19 feb 2027 a las 19:30, a la venta. Sin precio visible. Entra en la ventana el 2027-01-20. 2026-12-28: Boletería oficial (leída hoy): «Friday, 19 February 2027 19:30». Sin cambios. 2026-12-30: La boletería oficial del Teatro Colsubsidio (leída hoy) mantiene GRUPO GALÉ - 35 AÑOS el viernes 19 feb 2027 a las 19:30, a la venta. Sin precio. Entra en la ventana el 2027-01-20. 2026-12-31: La boletería oficial (leída hoy) lo mantiene: vie 19 feb 2027, 19:30. Sin precio. Entra en la ventana el 2027-01-20."
+    "revisado": "2027-01-01",
+    "motivo": "Boletería oficial. Fuera de la ventana de 30 días: entra el 2027-01-20. No integrar antes. Falta el precio. 2026-12-20: la boletería oficial (leída hoy) mantiene GRUPO GALÉ - 35 AÑOS el vie 19 feb 2027 a las 19:30, a la venta. Sin precio visible. Entra en la ventana el 2027-01-20. 2026-12-28: Boletería oficial (leída hoy): «Friday, 19 February 2027 19:30». Sin cambios. 2026-12-30: La boletería oficial del Teatro Colsubsidio (leída hoy) mantiene GRUPO GALÉ - 35 AÑOS el viernes 19 feb 2027 a las 19:30, a la venta. Sin precio. Entra en la ventana el 2027-01-20. 2026-12-31: La boletería oficial (leída hoy) lo mantiene: vie 19 feb 2027, 19:30. Sin precio. Entra en la ventana el 2027-01-20. 2027-01-01: La boletería oficial (leída hoy) mantiene Grupo Galé - 35 años el vie 19 feb 2027, 19:30 (dirigido por Diego Galé). Sin precio en la lista. Entra en la ventana el 2027-01-20."
   },
   {
     "id": "evento-guaguanco-sessions-13-colsubsidio-2027-02-02",
@@ -4155,6 +4155,12 @@
         "plataforma": "otro",
         "fecha": "2026-12-31",
         "nota": "Boletería oficial, leída hoy: «Guaguancó Sessions #13», miércoles 3 feb 2027, 19:00; salsa y nueva música latina, bandas en vivo, vinilos y clases de baile."
+      },
+      {
+        "url": "https://teatrocolsubsidio.checkout.tuboleta.com/list/events",
+        "plataforma": "otro",
+        "fecha": "2027-01-01",
+        "nota": "Boletería oficial, leída hoy: Guaguancó Sessions #13, mié 3 feb 2027, 19:00."
       }
     ],
     "evidencia": [
@@ -4163,8 +4169,8 @@
     "confianza": "alta",
     "estado": "confirmado",
     "detectado": "2026-12-19",
-    "revisado": "2026-12-31",
-    "motivo": "El evento existe (boletería oficial), pero el género se infiere solo del nombre. Falta ver quién toca. Fuera de la ventana: entra el 2027-01-03. 2026-12-20: la boletería oficial del teatro (leída hoy) describe el evento como salsa y nueva música latina, con bandas propias, set de vinilos y clases de baile. El género ya consta en fuente oficial: pasa a confirmado. No integrar antes del 2027-01-03 (ventana de 30 días). Faltan el precio y los nombres de las bandas. 2026-12-28: CAMBIO DE FECHA. La boletería oficial (leída hoy, en español y en inglés) da miércoles 3 feb 2027, 19:00 (antes se anotó martes 2 feb). Al integrar, usar 2027-02-03 19:00; el id del candidato conserva la fecha vieja. Entra en la ventana el 2027-01-04. 2026-12-30: La boletería oficial del Teatro Colsubsidio (leída hoy) mantiene GUAGUANCÓ SESSIONS #13 el miércoles 3 feb 2027 a las 19:00, a la venta. Sin cambios; entra en la ventana el 2027-01-04. 2026-12-31: Sin cambios: miércoles 3 feb 2027, 19:00 (boletería oficial, leída hoy). Fuera de la ventana de hoy (hasta el 30 ene); entra el 2027-01-04."
+    "revisado": "2027-01-01",
+    "motivo": "El evento existe (boletería oficial), pero el género se infiere solo del nombre. Falta ver quién toca. Fuera de la ventana: entra el 2027-01-03. 2026-12-20: la boletería oficial del teatro (leída hoy) describe el evento como salsa y nueva música latina, con bandas propias, set de vinilos y clases de baile. El género ya consta en fuente oficial: pasa a confirmado. No integrar antes del 2027-01-03 (ventana de 30 días). Faltan el precio y los nombres de las bandas. 2026-12-28: CAMBIO DE FECHA. La boletería oficial (leída hoy, en español y en inglés) da miércoles 3 feb 2027, 19:00 (antes se anotó martes 2 feb). Al integrar, usar 2027-02-03 19:00; el id del candidato conserva la fecha vieja. Entra en la ventana el 2027-01-04. 2026-12-30: La boletería oficial del Teatro Colsubsidio (leída hoy) mantiene GUAGUANCÓ SESSIONS #13 el miércoles 3 feb 2027 a las 19:00, a la venta. Sin cambios; entra en la ventana el 2027-01-04. 2026-12-31: Sin cambios: miércoles 3 feb 2027, 19:00 (boletería oficial, leída hoy). Fuera de la ventana de hoy (hasta el 30 ene); entra el 2027-01-04. 2027-01-01: La boletería oficial (leída hoy) mantiene Guaguancó Sessions #13 el miércoles 3 feb 2027, 19:00 (salsa y nueva música latina, bandas propias, vinilos y clases de baile). Sin precio en la lista. Entra en la ventana el 2027-01-04; integrar con fecha 2027-02-03."
   },
   {
     "id": "evento-beto-villa-carnaval-colsubsidio-2027-01-30",
@@ -4438,8 +4444,8 @@
     "confianza": "baja",
     "estado": "pendiente",
     "detectado": "2026-12-21",
-    "revisado": "2026-12-21",
-    "motivo": "Solo una nota de 2024 (más de 12 meses). La búsqueda por nombre y dirección no dio fuentes recientes ni cuenta propia; no figura en la guía de Salsa Culto (oct 2026). Falta saber si sigue abierto. Descartar el 2027-01-04 si no mejora."
+    "revisado": "2027-01-01",
+    "motivo": "Solo una nota de 2024 (más de 12 meses). La búsqueda por nombre y dirección no dio fuentes recientes ni cuenta propia; no figura en la guía de Salsa Culto (oct 2026). Falta saber si sigue abierto. Descartar el 2027-01-04 si no mejora. 2027-01-01: búsqueda por nombre sin fuentes recientes ni cuenta propia. Se mantiene el plazo: descartar el 2027-01-04 si no mejora."
   },
   {
     "id": "evento-festival-centro-2027",
@@ -4476,6 +4482,12 @@
         "plataforma": "prensa",
         "fecha": "2026-12-26",
         "nota": "Fechas, escenarios y cartel; sin programación por día ni precio."
+      },
+      {
+        "url": "https://www.salsavida.com/es/event/colombia/bogota/festival-centro/",
+        "plataforma": "otro",
+        "fecha": "2027-01-01",
+        "nota": "SalsaVida, leído hoy: 11-14 feb 2027, Teatro FUGA y La Milla del Bronx Distrito Creativo, Gratis; sin programación por día."
       }
     ],
     "evidencia": [
@@ -4485,8 +4497,8 @@
     "confianza": "alta",
     "estado": "pendiente",
     "detectado": "2026-12-21",
-    "revisado": "2026-12-29",
-    "motivo": "Fechas, escenarios y cartel oficiales, pero falta la programación por día (qué artista toca cuándo y dónde) y el precio, que la guía necesita para cada evento. Fuera de la ventana: entra el 2027-01-12. Buscar la programación por día a comienzos de enero. 2026-12-23: la página de la Alcaldía con el cartel (19 dic 2026) sigue sin programación por día ni precios; falta un artista por anunciar. Sin cambios. 2026-12-24: Sin novedades; sigue sin programación por día. Entra en la ventana el 2027-01-12. 2026-12-25: Sin novedades: SalsaVida lo lista del 11 al 14 feb, sin programación por día. Entra en la ventana el 2027-01-12. 2026-12-28: SalsaVida confirma fechas y nombra artistas de los géneros de la guía (Los Corraleros de Majagual, Semblanzas del Río Guapi, Los Juglares de Velosa). Falta la programación por día y hora. Entra en la ventana el 2027-01-12. 2026-12-29: Canal Trece (19 dic, actualizado 26 dic, leído hoy): 11-14 feb 2027, Teatro FUGA y La Milla del Bronx Distrito Creativo, 41 propuestas; la FUGA todavía no publica horarios por día ni precio (ediciones 2023-2026 fueron gratis). Sin cambios: sigue pendiente de la programación por día."
+    "revisado": "2027-01-01",
+    "motivo": "Fechas, escenarios y cartel oficiales, pero falta la programación por día (qué artista toca cuándo y dónde) y el precio, que la guía necesita para cada evento. Fuera de la ventana: entra el 2027-01-12. Buscar la programación por día a comienzos de enero. 2026-12-23: la página de la Alcaldía con el cartel (19 dic 2026) sigue sin programación por día ni precios; falta un artista por anunciar. Sin cambios. 2026-12-24: Sin novedades; sigue sin programación por día. Entra en la ventana el 2027-01-12. 2026-12-25: Sin novedades: SalsaVida lo lista del 11 al 14 feb, sin programación por día. Entra en la ventana el 2027-01-12. 2026-12-28: SalsaVida confirma fechas y nombra artistas de los géneros de la guía (Los Corraleros de Majagual, Semblanzas del Río Guapi, Los Juglares de Velosa). Falta la programación por día y hora. Entra en la ventana el 2027-01-12. 2026-12-29: Canal Trece (19 dic, actualizado 26 dic, leído hoy): 11-14 feb 2027, Teatro FUGA y La Milla del Bronx Distrito Creativo, 41 propuestas; la FUGA todavía no publica horarios por día ni precio (ediciones 2023-2026 fueron gratis). Sin cambios: sigue pendiente de la programación por día. 2027-01-01: SalsaVida (leído hoy) sigue sin programación por día; confirma entrada libre (Gratis), 11-14 feb 2027, 41 actos. Infobae (31 dic 2026) lo incluye en el calendario de 2027 sin horarios. Sin cambios; entra en la ventana el 2027-01-12."
   },
   {
     "id": "evento-gato-e-monte-lolabum-colsubsidio-2027-02-05",
@@ -4516,8 +4528,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-21",
-    "revisado": "2026-12-30",
-    "motivo": "El evento es cierto (boletería oficial), pero el encaje de género es dudoso: es fusión campesina con rock y comparte cartel con una banda de rock. Lo decide el director. Fuera de la ventana: entra el 2027-01-06. 2026-12-28: Boletería oficial (leída hoy): vie 5 feb 2027, 19:30. Sin cambios; sigue esperando la decisión de género del director. 2026-12-30: La boletería oficial del Teatro Colsubsidio (leída hoy) mantiene GATO 'E MONTE - LOLABÚM el viernes 5 feb 2027 a las 19:30, a la venta. Sigue pendiente de la decisión de género del director."
+    "revisado": "2027-01-01",
+    "motivo": "El evento es cierto (boletería oficial), pero el encaje de género es dudoso: es fusión campesina con rock y comparte cartel con una banda de rock. Lo decide el director. Fuera de la ventana: entra el 2027-01-06. 2026-12-28: Boletería oficial (leída hoy): vie 5 feb 2027, 19:30. Sin cambios; sigue esperando la decisión de género del director. 2026-12-30: La boletería oficial del Teatro Colsubsidio (leída hoy) mantiene GATO 'E MONTE - LOLABÚM el viernes 5 feb 2027 a las 19:30, a la venta. Sigue pendiente de la decisión de género del director. 2027-01-01: La boletería oficial (leída hoy) mantiene el vie 5 feb 2027, 19:30 (doble cartel: Gato 'e Monte, música campesina urbana del sur de Bogotá; Lolabúm, guitarras alternativas). Sigue pendiente de la decisión de género del director."
   },
   {
     "id": "evento-hector-nazza-get-down-club-2026-12-26",
@@ -4653,8 +4665,8 @@
     "confianza": "baja",
     "estado": "descartado",
     "detectado": "2026-12-24",
-    "revisado": "2026-12-31",
-    "motivo": "Una sola fuente no oficial, sin artista, sede exacta ni precio. La búsqueda por el título no dio resultados. Buscar en la agenda oficial de Galería Café Libro y en SalsaVida. 2026-12-25: Oído en Vivo (leído hoy) mantiene la fecha y la hora (10:30 p. m.). SalsaVida no la lista y la búsqueda no dio otra fuente; la web oficial de Galería Café Libro está bloqueada por la red. Sigue en media. 2026-12-26: Oído en Vivo (leído hoy) mantiene la fecha y las 10:30 p. m. La guía de sociales de SalsaVida (26 dic a 8 ene) no la lista y la búsqueda no dio otra fuente. Sigue en media. 2026-12-27: Ya se pudo leer la página oficial de eventos de Galería Café Libro (https://galeriacafelibro.com.co/page/eventos). Solo lista la cena y la fiesta de Año Nuevo del 31 dic en Parque 93 y a IndiviDuo el 30 ene 2027 en Parque 93; este evento no aparece. Tampoco está en Roll Vibes (que cubre hasta el 9 ene) ni en SalsaVida. Oído en Vivo no se pudo releer hoy (sin permiso de acceso). Sigue en media, con indicios en contra; si la web oficial no lo publica 3 días antes de la fecha, descartar. 2026-12-28: Oído en Vivo (releído hoy) lo mantiene, sin artista. La web oficial de Galería Café Libro no se pudo leer hoy (redirección en bucle entre http y https); Songkick lista 0 eventos próximos en Parque 93; SalsaVida (calendario hasta el 10 ene, leído hoy) no lo incluye. Sigue en media. Fecha límite: si el 30 dic no aparece en la web oficial ni en otra fuente, descartar. 2026-12-29: Ni Oído en Vivo ni la web oficial de Galería Café Libro se pudieron leer hoy (permiso no respondido). La búsqueda no dio otra fuente y la guía de SalsaVida (leída hoy, 29 dic a 10 ene) no lo lista: solo la fiesta de Año Nuevo con Punto Baré. Sigue en media; se mantiene el plazo de descarte anotado. 2026-12-30: Descartado por el plazo anotado (30 dic). La búsqueda por el título solo devuelve resultados ajenos; la portada oficial de Galería Café Libro (leída hoy) solo muestra la fiesta de Año Nuevo, y la página /page/eventos no se pudo leer (permiso no respondido); la guía de SalsaVida (leída hoy, 30 dic a 12 ene) no lo lista. Sigue con una sola fuente agregadora, sin artista, y la página oficial del 27 dic no lo incluía. Si reaparece con artista en la agenda oficial, se puede reabrir. 2026-12-31: Oído en Vivo (releído hoy) todavía lo lista (sáb 2 ene 2027, 10:30 p. m., «La Expresividad de Cuba», Salsa), pero sigue siendo la única fuente y la web oficial no se pudo leer. Se mantiene descartado."
+    "revisado": "2027-01-01",
+    "motivo": "Una sola fuente no oficial, sin artista, sede exacta ni precio. La búsqueda por el título no dio resultados. Buscar en la agenda oficial de Galería Café Libro y en SalsaVida. 2026-12-25: Oído en Vivo (leído hoy) mantiene la fecha y la hora (10:30 p. m.). SalsaVida no la lista y la búsqueda no dio otra fuente; la web oficial de Galería Café Libro está bloqueada por la red. Sigue en media. 2026-12-26: Oído en Vivo (leído hoy) mantiene la fecha y las 10:30 p. m. La guía de sociales de SalsaVida (26 dic a 8 ene) no la lista y la búsqueda no dio otra fuente. Sigue en media. 2026-12-27: Ya se pudo leer la página oficial de eventos de Galería Café Libro (https://galeriacafelibro.com.co/page/eventos). Solo lista la cena y la fiesta de Año Nuevo del 31 dic en Parque 93 y a IndiviDuo el 30 ene 2027 en Parque 93; este evento no aparece. Tampoco está en Roll Vibes (que cubre hasta el 9 ene) ni en SalsaVida. Oído en Vivo no se pudo releer hoy (sin permiso de acceso). Sigue en media, con indicios en contra; si la web oficial no lo publica 3 días antes de la fecha, descartar. 2026-12-28: Oído en Vivo (releído hoy) lo mantiene, sin artista. La web oficial de Galería Café Libro no se pudo leer hoy (redirección en bucle entre http y https); Songkick lista 0 eventos próximos en Parque 93; SalsaVida (calendario hasta el 10 ene, leído hoy) no lo incluye. Sigue en media. Fecha límite: si el 30 dic no aparece en la web oficial ni en otra fuente, descartar. 2026-12-29: Ni Oído en Vivo ni la web oficial de Galería Café Libro se pudieron leer hoy (permiso no respondido). La búsqueda no dio otra fuente y la guía de SalsaVida (leída hoy, 29 dic a 10 ene) no lo lista: solo la fiesta de Año Nuevo con Punto Baré. Sigue en media; se mantiene el plazo de descarte anotado. 2026-12-30: Descartado por el plazo anotado (30 dic). La búsqueda por el título solo devuelve resultados ajenos; la portada oficial de Galería Café Libro (leída hoy) solo muestra la fiesta de Año Nuevo, y la página /page/eventos no se pudo leer (permiso no respondido); la guía de SalsaVida (leída hoy, 30 dic a 12 ene) no lo lista. Sigue con una sola fuente agregadora, sin artista, y la página oficial del 27 dic no lo incluía. Si reaparece con artista en la agenda oficial, se puede reabrir. 2026-12-31: Oído en Vivo (releído hoy) todavía lo lista (sáb 2 ene 2027, 10:30 p. m., «La Expresividad de Cuba», Salsa), pero sigue siendo la única fuente y la web oficial no se pudo leer. Se mantiene descartado. 2027-01-01: Oído en Vivo (leído hoy) todavía lo lista (sáb 2 ene 2027, 10:30 p. m., Salsa), pero la guía de SalsaVida (1 a 14 ene, leída hoy) no lo incluye y no hay otra fuente. Se mantiene descartado."
   },
   {
     "id": "evento-zafra-orquesta-galeria-cafe-libro-2027-01-09",
@@ -4682,6 +4694,12 @@
         "plataforma": "otro",
         "fecha": "2026-12-31",
         "nota": "Oído en Vivo, releído hoy: Zafra Orquesta, sáb 9 ene 2027, 10:30 p. m., Galería Café Libro Bar Restaurante, Salsa; sin precio."
+      },
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2027-01-01",
+        "nota": "Oído en Vivo, releído hoy: Zafra Orquesta, sáb 9 ene 2027, 10:30 p. m., Galería Café Libro Bar Restaurante, Salsa; sin precio."
       }
     ],
     "evidencia": [
@@ -4690,8 +4708,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-24",
-    "revisado": "2026-12-31",
-    "motivo": "Una sola fuente no oficial; la búsqueda no dio otra. Falta la agenda oficial de Galería Café Libro, la sede y el precio. 2026-12-25: Oído en Vivo (leído hoy) mantiene la fecha y la hora (10:30 p. m.). SalsaVida no la lista y la búsqueda no dio otra fuente; la web oficial de Galería Café Libro está bloqueada por la red. Sigue en media. 2026-12-26: Oído en Vivo (leído hoy) mantiene la fecha y las 10:30 p. m. La guía de sociales de SalsaVida (26 dic a 8 ene) no la lista y la búsqueda no dio otra fuente. Sigue en media. 2026-12-27: Ya se pudo leer la página oficial de eventos de Galería Café Libro (https://galeriacafelibro.com.co/page/eventos). Solo lista la cena y la fiesta de Año Nuevo del 31 dic en Parque 93 y a IndiviDuo el 30 ene 2027 en Parque 93; este evento no aparece. Tampoco está en Roll Vibes (que cubre hasta el 9 ene) ni en SalsaVida. Oído en Vivo no se pudo releer hoy (sin permiso de acceso). Sigue en media, con indicios en contra; si la web oficial no lo publica 3 días antes de la fecha, descartar. 2026-12-28: Oído en Vivo (releído hoy) lo mantiene. La búsqueda de «Zafra Orquesta» no dio otra fuente; la web oficial de Galería Café Libro no se pudo leer (redirección en bucle); SalsaVida (hasta el 10 ene) no lo lista. Sigue en media; descartar el 6 ene si no aparece en la web oficial. 2026-12-29: Ni Oído en Vivo ni la web oficial de Galería Café Libro se pudieron leer hoy (permiso no respondido). La búsqueda no dio otra fuente y la guía de SalsaVida (leída hoy, 29 dic a 10 ene) no lo lista: solo la fiesta de Año Nuevo con Punto Baré. Sigue en media; se mantiene el plazo de descarte anotado. 2026-12-30: Sin fuente nueva: la portada oficial de Galería Café Libro (leída hoy) no lo muestra, /page/eventos y Oído en Vivo no se pudieron leer (permiso no respondido) y la guía de SalsaVida (30 dic a 12 ene, leída hoy) no lo lista. Sigue en media; descartar el 2027-01-06 si no aparece en la agenda oficial u otra fuente. 2026-12-31: Oído en Vivo (releído hoy) lo mantiene. La web oficial de Galería Café Libro (/page/eventos) no se pudo leer (permiso no respondido), SalsaVida (31 dic a 13 ene, leída hoy) no lo lista y la búsqueda no dio otra fuente. Sigue en media; descartar el 2027-01-06 si no aparece otra fuente."
+    "revisado": "2027-01-01",
+    "motivo": "Una sola fuente no oficial; la búsqueda no dio otra. Falta la agenda oficial de Galería Café Libro, la sede y el precio. 2026-12-25: Oído en Vivo (leído hoy) mantiene la fecha y la hora (10:30 p. m.). SalsaVida no la lista y la búsqueda no dio otra fuente; la web oficial de Galería Café Libro está bloqueada por la red. Sigue en media. 2026-12-26: Oído en Vivo (leído hoy) mantiene la fecha y las 10:30 p. m. La guía de sociales de SalsaVida (26 dic a 8 ene) no la lista y la búsqueda no dio otra fuente. Sigue en media. 2026-12-27: Ya se pudo leer la página oficial de eventos de Galería Café Libro (https://galeriacafelibro.com.co/page/eventos). Solo lista la cena y la fiesta de Año Nuevo del 31 dic en Parque 93 y a IndiviDuo el 30 ene 2027 en Parque 93; este evento no aparece. Tampoco está en Roll Vibes (que cubre hasta el 9 ene) ni en SalsaVida. Oído en Vivo no se pudo releer hoy (sin permiso de acceso). Sigue en media, con indicios en contra; si la web oficial no lo publica 3 días antes de la fecha, descartar. 2026-12-28: Oído en Vivo (releído hoy) lo mantiene. La búsqueda de «Zafra Orquesta» no dio otra fuente; la web oficial de Galería Café Libro no se pudo leer (redirección en bucle); SalsaVida (hasta el 10 ene) no lo lista. Sigue en media; descartar el 6 ene si no aparece en la web oficial. 2026-12-29: Ni Oído en Vivo ni la web oficial de Galería Café Libro se pudieron leer hoy (permiso no respondido). La búsqueda no dio otra fuente y la guía de SalsaVida (leída hoy, 29 dic a 10 ene) no lo lista: solo la fiesta de Año Nuevo con Punto Baré. Sigue en media; se mantiene el plazo de descarte anotado. 2026-12-30: Sin fuente nueva: la portada oficial de Galería Café Libro (leída hoy) no lo muestra, /page/eventos y Oído en Vivo no se pudieron leer (permiso no respondido) y la guía de SalsaVida (30 dic a 12 ene, leída hoy) no lo lista. Sigue en media; descartar el 2027-01-06 si no aparece en la agenda oficial u otra fuente. 2026-12-31: Oído en Vivo (releído hoy) lo mantiene. La web oficial de Galería Café Libro (/page/eventos) no se pudo leer (permiso no respondido), SalsaVida (31 dic a 13 ene, leída hoy) no lo lista y la búsqueda no dio otra fuente. Sigue en media; descartar el 2027-01-06 si no aparece otra fuente. 2027-01-01: Oído en Vivo (leído hoy) lo mantiene: sáb 9 ene 2027, 10:30 p. m., Galería Café Libro Bar Restaurante, Salsa. La web oficial (/page/eventos) no se pudo leer (permiso no respondido), la guía de SalsaVida (1 a 14 ene, leída hoy) no lo lista y la búsqueda no dio otra fuente. Sigue en media; descartar el 2027-01-06 si no aparece otra fuente."
   },
   {
     "id": "evento-corraleros-plaza-de-andres-el-retiro-2026-12-31",
@@ -4912,8 +4930,8 @@
     "confianza": "baja",
     "estado": "pendiente",
     "detectado": "2026-12-26",
-    "revisado": "2026-12-26",
-    "motivo": "Es una inferencia por las ediciones anteriores: no hay anuncio de la edición de 2027. Además el festival es sobre todo sinfónico y coral; solo interesaría algún concierto de música andina o colombiana con fecha, hora y lugar. Buscar el anuncio en la primera semana de enero; descartar el 2027-01-09 si no hay anuncio."
+    "revisado": "2027-01-01",
+    "motivo": "Es una inferencia por las ediciones anteriores: no hay anuncio de la edición de 2027. Además el festival es sobre todo sinfónico y coral; solo interesaría algún concierto de música andina o colombiana con fecha, hora y lugar. Buscar el anuncio en la primera semana de enero; descartar el 2027-01-09 si no hay anuncio. 2027-01-01: La búsqueda solo devuelve las ediciones de 2025 y 2026 (quinta, 22-25 ene 2026); no hay anuncio de la sexta. Descartar el 2027-01-09 si no hay anuncio."
   },
   {
     "id": "evento-combo-chimbita-latino-power-2027-01-08",
@@ -4976,8 +4994,8 @@
     "confianza": "baja",
     "estado": "pendiente",
     "detectado": "2026-12-27",
-    "revisado": "2026-12-31",
-    "motivo": "El evento es real (boletería oficial), pero falta el cartel y el género. Queda fuera de la ventana de hoy (27 dic a 26 ene). Buscar el cartel en los próximos días. 2026-12-28: La boletería de Latino Power no se pudo releer (sin permiso) y la búsqueda de «Festival MEDIUM» no dio resultados. Sin cartel ni género. Entra en la ventana el 2026-12-30. Sigue en baja; descartar el 10 ene si no aparece el cartel. 2026-12-29: La boletería de Latino Power no se pudo leer hoy (permiso no respondido) y la búsqueda de «Festival MEDIUM» solo devuelve el MFEST de Santiago de Chile, que no tiene relación. Sin cartel ni género. Sigue en baja; descartar el 10 ene si no aparece el cartel. 2026-12-30: Sin novedades: la búsqueda no dio el cartel. Ya está dentro de la ventana de 30 días, pero sin género no se integra. Descartar el 10 ene si no aparece el cartel. 2026-12-31: La boletería de Latino Power no se pudo leer (permiso no respondido) y la búsqueda de «Festival MEDIUM» solo devolvió festivales ajenos (BAUM, Estéreo Picnic, Cordillera). Sin cartel ni género. Descartar el 10 ene si no aparece."
+    "revisado": "2027-01-01",
+    "motivo": "El evento es real (boletería oficial), pero falta el cartel y el género. Queda fuera de la ventana de hoy (27 dic a 26 ene). Buscar el cartel en los próximos días. 2026-12-28: La boletería de Latino Power no se pudo releer (sin permiso) y la búsqueda de «Festival MEDIUM» no dio resultados. Sin cartel ni género. Entra en la ventana el 2026-12-30. Sigue en baja; descartar el 10 ene si no aparece el cartel. 2026-12-29: La boletería de Latino Power no se pudo leer hoy (permiso no respondido) y la búsqueda de «Festival MEDIUM» solo devuelve el MFEST de Santiago de Chile, que no tiene relación. Sin cartel ni género. Sigue en baja; descartar el 10 ene si no aparece el cartel. 2026-12-30: Sin novedades: la búsqueda no dio el cartel. Ya está dentro de la ventana de 30 días, pero sin género no se integra. Descartar el 10 ene si no aparece el cartel. 2026-12-31: La boletería de Latino Power no se pudo leer (permiso no respondido) y la búsqueda de «Festival MEDIUM» solo devolvió festivales ajenos (BAUM, Estéreo Picnic, Cordillera). Sin cartel ni género. Descartar el 10 ene si no aparece. 2027-01-01: La boletería de Latino Power no se pudo leer (permiso no respondido) y la búsqueda de «Festival MEDIUM» Bogotá 2027 solo devolvió festivales ajenos. Sin cartel ni género. Descartar el 2027-01-10 si no aparece."
   },
   {
     "id": "evento-sonora-extrema-galeria-cafe-libro-2027-01-16",
@@ -5011,6 +5029,12 @@
         "plataforma": "otro",
         "fecha": "2026-12-31",
         "nota": "Oído en Vivo, releído hoy: Sonora Extrema, sáb 16 ene 2027, 10:30 p. m., Galería Café Libro Bar Restaurante, Salsa; sin precio."
+      },
+      {
+        "url": "https://oidoenvivo.com/ciudad/bogota",
+        "plataforma": "otro",
+        "fecha": "2027-01-01",
+        "nota": "Oído en Vivo, releído hoy: Sonora Extrema, sáb 16 ene 2027, 10:30 p. m., Galería Café Libro Bar Restaurante, Salsa; sin precio."
       }
     ],
     "evidencia": [
@@ -5019,8 +5043,8 @@
     "confianza": "media",
     "estado": "pendiente",
     "detectado": "2026-12-28",
-    "revisado": "2026-12-31",
-    "motivo": "Una sola fuente reciente no oficial (Oído en Vivo). La web oficial de Galería Café Libro no se pudo leer hoy (redirección en bucle) y SalsaVida no cubre esa fecha todavía. Falta la sede y el precio. Buscar en la web oficial y en Hard Salsa; descartar el 13 ene si no aparece. 2026-12-29: Ni Oído en Vivo ni la web oficial de Galería Café Libro se pudieron leer hoy (permiso no respondido). La búsqueda no dio otra fuente y la guía de SalsaVida (leída hoy, 29 dic a 10 ene) no lo lista: solo la fiesta de Año Nuevo con Punto Baré. Sigue en media; se mantiene el plazo de descarte anotado. 2026-12-30: Hard Salsa tiene una ficha de «Sonora Extrema en Galería Café Libro», pero es de otra fecha (24 ene 2026, 9 p. m.–3 a. m., Cra. 11A #93-42, $25.000, marcada como caducada). No confirma el 16 ene 2027; solo muestra que la orquesta toca en esa sede. Sigue en media con una sola fuente para la fecha; descartar el 2027-01-13 si no aparece otra. 2026-12-31: Oído en Vivo (releído hoy) lo mantiene. La web oficial no se pudo leer (permiso no respondido) y la búsqueda no dio otra fuente. Sigue en media; descartar el 2027-01-13 si no aparece."
+    "revisado": "2027-01-01",
+    "motivo": "Una sola fuente reciente no oficial (Oído en Vivo). La web oficial de Galería Café Libro no se pudo leer hoy (redirección en bucle) y SalsaVida no cubre esa fecha todavía. Falta la sede y el precio. Buscar en la web oficial y en Hard Salsa; descartar el 13 ene si no aparece. 2026-12-29: Ni Oído en Vivo ni la web oficial de Galería Café Libro se pudieron leer hoy (permiso no respondido). La búsqueda no dio otra fuente y la guía de SalsaVida (leída hoy, 29 dic a 10 ene) no lo lista: solo la fiesta de Año Nuevo con Punto Baré. Sigue en media; se mantiene el plazo de descarte anotado. 2026-12-30: Hard Salsa tiene una ficha de «Sonora Extrema en Galería Café Libro», pero es de otra fecha (24 ene 2026, 9 p. m.–3 a. m., Cra. 11A #93-42, $25.000, marcada como caducada). No confirma el 16 ene 2027; solo muestra que la orquesta toca en esa sede. Sigue en media con una sola fuente para la fecha; descartar el 2027-01-13 si no aparece otra. 2026-12-31: Oído en Vivo (releído hoy) lo mantiene. La web oficial no se pudo leer (permiso no respondido) y la búsqueda no dio otra fuente. Sigue en media; descartar el 2027-01-13 si no aparece. 2027-01-01: Oído en Vivo (leído hoy) lo mantiene (sáb 16 ene, 10:30 p. m., Salsa). La web oficial no se pudo leer (permiso no respondido) y la búsqueda no dio otra fuente. Sigue en media; descartar el 2027-01-13 si no aparece."
   },
   {
     "id": "evento-noches-magicas-usaquen-altablanca-2026-12-30",
@@ -5081,8 +5105,8 @@
     "confianza": "alta",
     "estado": "confirmado",
     "detectado": "2026-12-28",
-    "revisado": "2026-12-31",
-    "motivo": "Fuente oficial (boletería del teatro). Agrupación de referencia del Pacífico. Falta el precio (la lista no lo muestra). Fuera de la ventana: no integrar antes del 2027-02-17. 2026-12-30: La boletería oficial del Teatro Colsubsidio (leída hoy) mantiene HERENCIA DE TIMBIQUÍ el viernes 19 mar 2027 a las 19:30, a la venta. Sin precio. No integrar antes del 2027-02-17. 2026-12-31: La boletería oficial (leída hoy) lo mantiene: 19 mar 2027, 19:30. Sin precio. Fuera de la ventana."
+    "revisado": "2027-01-01",
+    "motivo": "Fuente oficial (boletería del teatro). Agrupación de referencia del Pacífico. Falta el precio (la lista no lo muestra). Fuera de la ventana: no integrar antes del 2027-02-17. 2026-12-30: La boletería oficial del Teatro Colsubsidio (leída hoy) mantiene HERENCIA DE TIMBIQUÍ el viernes 19 mar 2027 a las 19:30, a la venta. Sin precio. No integrar antes del 2027-02-17. 2026-12-31: La boletería oficial (leída hoy) lo mantiene: 19 mar 2027, 19:30. Sin precio. Fuera de la ventana. 2027-01-01: La boletería oficial (leída hoy) mantiene Herencia de Timbiquí el vie 19 mar 2027, 19:30. Sin precio en la lista. No integrar antes del 2027-02-17."
   },
   {
     "id": "evento-lido-pimienta-colsubsidio-2027-03-06",
@@ -5106,8 +5130,8 @@
     "confianza": "alta",
     "estado": "pendiente",
     "detectado": "2026-12-28",
-    "revisado": "2026-12-30",
-    "motivo": "El evento es seguro (fuente oficial), pero el encaje de género es dudoso: es pop experimental con raíces caribeñas y afrocolombianas. Lo decide el director, como con Gato 'e Monte. Falta el precio. Fuera de la ventana: entra el 2027-02-04. 2026-12-30: La boletería oficial del Teatro Colsubsidio (leída hoy) mantiene LIDO PIMIENTA el sábado 6 mar 2027 a las 19:30, a la venta. Sigue pendiente de la decisión de género del director."
+    "revisado": "2027-01-01",
+    "motivo": "El evento es seguro (fuente oficial), pero el encaje de género es dudoso: es pop experimental con raíces caribeñas y afrocolombianas. Lo decide el director, como con Gato 'e Monte. Falta el precio. Fuera de la ventana: entra el 2027-02-04. 2026-12-30: La boletería oficial del Teatro Colsubsidio (leída hoy) mantiene LIDO PIMIENTA el sábado 6 mar 2027 a las 19:30, a la venta. Sigue pendiente de la decisión de género del director. 2027-01-01: La boletería oficial (leída hoy) mantiene el sáb 6 mar 2027, 19:30 (ritmos caribeños con electrónica). Sigue pendiente de la decisión de género del director."
   },
   {
     "id": "el-gato-gris",
@@ -5177,8 +5201,8 @@
     "confianza": "baja",
     "estado": "pendiente",
     "detectado": "2026-12-30",
-    "revisado": "2026-12-30",
-    "motivo": "Las menciones de música de raíz son de 2024 (más de 12 meses) y de reseñas. Falta dirección, cuenta o web propia con agenda y saber si los géneros de la guía son frecuentes. Descartar el 2027-01-13 si no mejora."
+    "revisado": "2027-01-01",
+    "motivo": "Las menciones de música de raíz son de 2024 (más de 12 meses) y de reseñas. Falta dirección, cuenta o web propia con agenda y saber si los géneros de la guía son frecuentes. Descartar el 2027-01-13 si no mejora. 2027-01-01: búsqueda sin fuentes nuevas con agenda ni dirección. Descartar el 2027-01-13 si no mejora."
   },
   {
     "id": "evento-leyenda-vallenata-teatro-mayor-2027-03-19",
@@ -5210,5 +5234,64 @@
     "detectado": "2026-12-30",
     "revisado": "2026-12-30",
     "motivo": "El evento es seguro (boletería oficial), pero falta la hora, el precio y el cartel de 2027. Muy fuera de la ventana: entra el 2027-02-17. Leer la ficha del evento a mediados de febrero; si se confirma vallenato tradicional, pasar a confirmado."
+  },
+  {
+    "id": "evento-billos-filarmonica-teatro-mayor-2027-08-07",
+    "clase": "evento",
+    "nombre": "Billo's Caracas Boys con la Orquesta Filarmónica de Bogotá (Teatro Mayor)",
+    "hipotesis": "Concierto de música tropical bailable de Billo's Caracas Boys con la Orquesta Filarmónica de Bogotá, el 7 y 8 ago 2027 en el Teatro Mayor Julio Mario Santo Domingo; por la fecha, probablemente dentro de la temporada del cumpleaños de Bogotá.",
+    "generos_probables": [
+      "caribe"
+    ],
+    "senales": [
+      {
+        "url": "https://www.canalcapital.gov.co/actualidad/conciertos-bogota-2027-agenda-programacion/",
+        "plataforma": "prensa",
+        "fecha": "2026-12-26",
+        "nota": "Canal Capital (26 dic 2026): Orquesta Filarmónica de Bogotá y Billo's Caracas Boys, 7 y 8 ago 2027, Teatro Mayor Julio Mario Santo Domingo; lo presenta como sonidos tradicionales de las fiestas latinoamericanas."
+      },
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/31/conciertos-en-colombia-para-2027-maluma-tiesto-don-omar-queens-of-the-stone-age-y-el-festival-estereo-picnic-entre-los-destacados/",
+        "plataforma": "prensa",
+        "fecha": "2026-12-31",
+        "nota": "Infobae (31 dic 2026), calendario de 2027: Orquesta Filarmónica de Bogotá y Billo's Caracas Boys, Teatro Julio Mario Santo Domingo, 7 y 8 ago."
+      }
+    ],
+    "evidencia": [
+      "https://www.canalcapital.gov.co/actualidad/conciertos-bogota-2027-agenda-programacion/",
+      "https://www.infobae.com/colombia/2026/12/31/conciertos-en-colombia-para-2027-maluma-tiesto-don-omar-queens-of-the-stone-age-y-el-festival-estereo-picnic-entre-los-destacados/"
+    ],
+    "confianza": "alta",
+    "estado": "pendiente",
+    "detectado": "2027-01-01",
+    "revisado": "2027-01-01",
+    "motivo": "Dos fuentes de prensa recientes coinciden en fecha y lugar, pero faltan la hora, el precio y la ficha oficial (Filarmónica, Teatro Mayor o boletería). Muy fuera de la ventana: entra el 2027-07-08. Retomar a comienzos de julio de 2027; no descartar por edad."
+  },
+  {
+    "id": "evento-candlelight-juan-luis-guerra-maloka-2027-01-09",
+    "clase": "evento",
+    "nombre": "Candlelight: tributo a Juan Luis Guerra (Domo Maloka)",
+    "hipotesis": "Concierto a la luz de las velas con arreglos para cuarteto de cuerdas de canciones de Juan Luis Guerra, sáb 9 ene 2027, 6:00 p. m., Cine Domo Maloka, desde $71.000.",
+    "generos_probables": [],
+    "senales": [
+      {
+        "url": "https://oazis.app/es/planes/bogota/enero-2027",
+        "plataforma": "otro",
+        "fecha": "2027-01-01",
+        "nota": "Oazis (leído hoy): Candlelight tributo a Juan Luis Guerra, sáb 9 ene, 18:00, Cine Domo Maloka, $71.000."
+      },
+      {
+        "url": "https://www.riotimesonline.com/what-to-do-in-bogota-in-january-2027/",
+        "plataforma": "prensa",
+        "fecha": "2027-01-01",
+        "nota": "Rio Times: Candlelight tributo a Juan Luis Guerra en Maloka, desde COP 137.000, en la sección 1-11 ene."
+      }
+    ],
+    "evidencia": [],
+    "confianza": "media",
+    "estado": "descartado",
+    "detectado": "2027-01-01",
+    "revisado": "2027-01-01",
+    "motivo": "Es un concierto sentado, de cuarteto de cuerdas, en un domo de cine: no es un plan de baile ni de música en vivo de los géneros de la guía. Se anota para no volver a evaluarlo."
   }
 ]

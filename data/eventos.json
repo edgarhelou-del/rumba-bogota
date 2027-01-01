@@ -1,39 +1,6 @@
 {
-  "actualizado": "2026-12-31T10:03:59-05:00",
+  "actualizado": "2027-01-01T10:05:19-05:00",
   "eventos": [
-    {
-      "id": "andres-dc-2026-12-31-los-50-de-joselito",
-      "bar_id": "andres-dc",
-      "fecha": "2026-12-31",
-      "hora": "19:00",
-      "titulo": "Fiesta de San Silvestre con Los 50 de Joselito",
-      "artista": "Los 50 de Joselito",
-      "genero": "cumbia",
-      "precio": null,
-      "fuente": "https://visitbogota.co/es/blog/fiesta-de-san-silvestre-en-bogota-te-contamos-donde-celebrar-y-recibir-el-2027"
-    },
-    {
-      "id": "casa-dann-carlton-2026-12-31-matecana-orquesta",
-      "bar_id": "casa-dann-carlton",
-      "fecha": "2026-12-31",
-      "hora": "20:00",
-      "titulo": "Cena y fiesta de San Silvestre con Matecaña Orquesta",
-      "artista": "Matecaña Orquesta",
-      "genero": "salsa",
-      "precio": "$750.000 adultos (incluye cena)",
-      "fuente": "https://hotelesdann.com/2026/10/16/celebra-san-silvestre/"
-    },
-    {
-      "id": "galeria-cafe-libro-parque-93-2026-12-31-punto-bare",
-      "bar_id": "galeria-cafe-libro-parque-93",
-      "fecha": "2026-12-31",
-      "hora": "22:30",
-      "titulo": "Fiesta de Año Nuevo con Punto Baré Orquesta",
-      "artista": "Punto Baré Orquesta",
-      "genero": "salsa",
-      "precio": "$43.000 solo baile | $260.000 con cena",
-      "fuente": "https://www.salsavida.com/event/colombia/bogota/fiesta-de-ano-nuevo-with-punto-bare-orquesta/"
-    },
     {
       "id": "mulenze-2027-01-02-golazo-salsero",
       "bar_id": "mulenze",
